@@ -1,7 +1,7 @@
 # RLSRP_2025
 
 This is the GitHub repository containing all code for the preprint  
-**Reference-based variant detection with varseek**  
+**k-mer-based variant detection with varseek**  
 by *Joseph Matthew Rich, Laura Luebbert, Delaney Sullivan, Reginaldo Rosa, and Lior Pachter*.
 
 **Preprint:** [Reference-based variant detection with varseek](https://doi.org/10.1101/2025.09.03.674039)
@@ -41,6 +41,10 @@ pip install .
 `notebook/`: Jupyter notebooks to reproduce each main and supplemental figure, named according to the figure number.
 `RLSRP_2025/`: Core functions used within notebooks
 `scripts/`: Long scripts for generating variant indices or running variant calling with varseek and other tools
+
+## Reproducing Figures
+
+TODO
 
 ## License  
 This project is licensed under the **BSD 2-Clause License**. See the [LICENSE](LICENSE) file for details.

@@ -1,0 +1,526 @@
+{
+  "meta": {
+    "alignment_split_note": "vk_denovo.bam2vcf_seconds is the variant-calling step only, parsed from varseek's 'bam2vcf: N reads, M records, Ts' log line; alignment_seconds is the bowtie2 remainder. varseek_total_seconds_excl_alignment = bam2vcf + vk ref + vk count, which is the apples-to-apples figure against callers timed on a pre-built BAM.",
+    "cpu_count": 88,
+    "host": "tolva",
+    "note": "single-end R1-only runtime benchmark; read counts above source_reads are fastQpick oversamples with replacement (unique read names)",
+    "parameters": {
+      "k": 41,
+      "vk_count": {
+        "min_counts": 1,
+        "strand": "unstranded",
+        "technology": "dna"
+      },
+      "vk_denovo": {
+        "aligner": "bowtie2",
+        "min_baseq": 20,
+        "min_counts": 3,
+        "min_mapq": 20,
+        "min_vaf": 0.2,
+        "read_length": 148,
+        "technology": "dna",
+        "variant_caller": "bam2vcf"
+      },
+      "vk_ref": {
+        "remove_alignment_to_reference": false
+      },
+      "w": 40
+    },
+    "parity": "single",
+    "read_counts": [
+      1000000,
+      2000000,
+      4000000,
+      8000000,
+      16000000,
+      32000000,
+      64000000,
+      128000000,
+      256000000,
+      512000000,
+      1024000000
+    ],
+    "seed": 42,
+    "source_r1": "data/na12878_chr20/reads/NA12878_chr20_R1.fastq.gz",
+    "source_reads": 6633667,
+    "threads": 16,
+    "updated": "2026-08-11 06:38:07",
+    "varseek_path": "/home/jrich/Desktop/varseek-fresh/varseek",
+    "varseek_version": "0.2.0"
+  },
+  "results": {
+    "1000000": {
+      "fastq": "data/na12878_timing/n1M/reads/NA12878_chr20_R1.fastq.gz",
+      "finished": "2026-08-10 15:56:44",
+      "point_dir": "data/na12878_timing/n1M",
+      "sample": {
+        "actual_reads": 999999,
+        "bytes": 133764182,
+        "fraction": 0.15074618608380552,
+        "peak_rss_bytes": 323735552,
+        "reused": false,
+        "seconds": 27.23488925769925,
+        "verified": true
+      },
+      "source_reads": 6633667,
+      "started": "2026-08-10 15:54:22",
+      "status": "ok",
+      "target_reads": 1000000,
+      "threads": 16,
+      "varseek_peak_rss_bytes": 915668992,
+      "varseek_total_seconds": 113.99229951947927,
+      "varseek_total_seconds_excl_alignment": 58.49649644941091,
+      "vk_count": {
+        "out_bytes": 12262949,
+        "peak_rss_bytes": 788008960,
+        "seconds": 21.00598681345582
+      },
+      "vk_denovo": {
+        "alignment_seconds": 55.49580307006836,
+        "bam2vcf_seconds": 1.3,
+        "bam_bytes": 122086551,
+        "n_candidate_variants": 19227,
+        "out_bytes": 122577450,
+        "peak_rss_bytes": 915668992,
+        "seconds": 56.79580307006836
+      },
+      "vk_ref": {
+        "index_bytes": 3313026,
+        "n_vcrs": 19179,
+        "out_bytes": 7816794,
+        "peak_rss_bytes": 565866496,
+        "seconds": 36.190509635955095
+      }
+    },
+    "1024000000": {
+      "fastq": "data/na12878_timing/n1024M/reads/NA12878_chr20_R1.fastq.gz",
+      "finished": "2026-08-11 06:38:07",
+      "point_dir": "data/na12878_timing/n1024M",
+      "sample": {
+        "actual_reads": null,
+        "bytes": 7081515172,
+        "fraction": 154.36409454981685,
+        "peak_rss_bytes": 13398519808,
+        "reused": false,
+        "seconds": 859.234105207026,
+        "verified": false
+      },
+      "source_reads": 6633667,
+      "started": "2026-08-10 23:38:14",
+      "status": "ok",
+      "target_reads": 1024000000,
+      "threads": 16,
+      "varseek_peak_rss_bytes": 3539841024,
+      "varseek_total_seconds": 24334.21101902798,
+      "varseek_total_seconds_excl_alignment": 3425.5440022207795,
+      "vk_count": {
+        "out_bytes": 6461291737,
+        "peak_rss_bytes": 2863513600,
+        "seconds": 2977.406100295484
+      },
+      "vk_denovo": {
+        "alignment_seconds": 20908.667016807198,
+        "bam2vcf_seconds": 399.7,
+        "bam_bytes": 7026441319,
+        "n_candidate_variants": 102414,
+        "out_bytes": 7029716724,
+        "peak_rss_bytes": 1641447424,
+        "seconds": 21308.3670168072
+      },
+      "vk_ref": {
+        "index_bytes": 19857955,
+        "n_vcrs": 101029,
+        "out_bytes": 43734543,
+        "peak_rss_bytes": 3539841024,
+        "seconds": 48.43790192529559
+      }
+    },
+    "128000000": {
+      "fastq": "data/na12878_timing/n128M/reads/NA12878_chr20_R1.fastq.gz",
+      "finished": "2026-08-10 18:17:19",
+      "point_dir": "data/na12878_timing/n128M",
+      "sample": {
+        "actual_reads": null,
+        "bytes": 1840566499,
+        "fraction": 19.295511818727107,
+        "peak_rss_bytes": 2099642368,
+        "reused": false,
+        "seconds": 164.76882810145617,
+        "verified": false
+      },
+      "source_reads": 6633667,
+      "started": "2026-08-10 17:19:14",
+      "status": "ok",
+      "target_reads": 128000000,
+      "threads": 16,
+      "varseek_peak_rss_bytes": 3523866624,
+      "varseek_total_seconds": 3320.3315895609558,
+      "varseek_total_seconds_excl_alignment": 505.6602420806885,
+      "vk_count": {
+        "out_bytes": 860024023,
+        "peak_rss_bytes": 2695974912,
+        "seconds": 400.2451002113521
+      },
+      "vk_denovo": {
+        "alignment_seconds": 2814.6713474802673,
+        "bam2vcf_seconds": 56.0,
+        "bam_bytes": 1665328050,
+        "n_candidate_variants": 102481,
+        "out_bytes": 1668495308,
+        "peak_rss_bytes": 1620881408,
+        "seconds": 2870.6713474802673
+      },
+      "vk_ref": {
+        "index_bytes": 19839815,
+        "n_vcrs": 101088,
+        "out_bytes": 43732998,
+        "peak_rss_bytes": 3523866624,
+        "seconds": 49.41514186933637
+      }
+    },
+    "16000000": {
+      "fastq": "data/na12878_timing/n16M/reads/NA12878_chr20_R1.fastq.gz",
+      "finished": "2026-08-10 16:26:00",
+      "point_dir": "data/na12878_timing/n16M",
+      "sample": {
+        "actual_reads": 15999999,
+        "bytes": 953265235,
+        "fraction": 2.4119389773408884,
+        "peak_rss_bytes": 662876160,
+        "reused": false,
+        "seconds": 62.398877296596766,
+        "verified": true
+      },
+      "source_reads": 6633667,
+      "started": "2026-08-10 16:13:37",
+      "status": "ok",
+      "target_reads": 16000000,
+      "threads": 16,
+      "varseek_peak_rss_bytes": 3488415744,
+      "varseek_total_seconds": 669.9552087932825,
+      "varseek_total_seconds_excl_alignment": 145.75818626955152,
+      "vk_count": {
+        "out_bytes": 159551701,
+        "peak_rss_bytes": 1085173760,
+        "seconds": 81.98952721059322
+      },
+      "vk_denovo": {
+        "alignment_seconds": 524.197022523731,
+        "bam2vcf_seconds": 11.0,
+        "bam_bytes": 733727289,
+        "n_candidate_variants": 103548,
+        "out_bytes": 736693476,
+        "peak_rss_bytes": 1595379712,
+        "seconds": 535.197022523731
+      },
+      "vk_ref": {
+        "index_bytes": 19901464,
+        "n_vcrs": 102244,
+        "out_bytes": 44049066,
+        "peak_rss_bytes": 3488415744,
+        "seconds": 52.76865905895829
+      }
+    },
+    "2000000": {
+      "fastq": "data/na12878_timing/n2M/reads/NA12878_chr20_R1.fastq.gz",
+      "finished": "2026-08-10 16:00:12",
+      "point_dir": "data/na12878_timing/n2M",
+      "sample": {
+        "actual_reads": 1999999,
+        "bytes": 267541123,
+        "fraction": 0.30149237216761104,
+        "peak_rss_bytes": 386985984,
+        "reused": false,
+        "seconds": 28.082986887544394,
+        "verified": true
+      },
+      "source_reads": 6633667,
+      "started": "2026-08-10 15:56:44",
+      "status": "ok",
+      "target_reads": 2000000,
+      "threads": 16,
+      "varseek_peak_rss_bytes": 3407618048,
+      "varseek_total_seconds": 176.7946894839406,
+      "varseek_total_seconds_excl_alignment": 68.78707609400153,
+      "vk_count": {
+        "out_bytes": 33937474,
+        "peak_rss_bytes": 899362816,
+        "seconds": 26.555851887911558
+      },
+      "vk_denovo": {
+        "alignment_seconds": 108.00761338993907,
+        "bam2vcf_seconds": 2.2,
+        "bam_bytes": 225668837,
+        "n_candidate_variants": 48589,
+        "out_bytes": 226908482,
+        "peak_rss_bytes": 1350586368,
+        "seconds": 110.20761338993907
+      },
+      "vk_ref": {
+        "index_bytes": 8606896,
+        "n_vcrs": 48397,
+        "out_bytes": 19982140,
+        "peak_rss_bytes": 3407618048,
+        "seconds": 40.03122420608997
+      }
+    },
+    "256000000": {
+      "fastq": "data/na12878_timing/n256M/reads/NA12878_chr20_R1.fastq.gz",
+      "finished": "2026-08-10 20:05:07",
+      "point_dir": "data/na12878_timing/n256M",
+      "sample": {
+        "actual_reads": null,
+        "bytes": 2548967087,
+        "fraction": 38.591023637454214,
+        "peak_rss_bytes": 3717308416,
+        "reused": false,
+        "seconds": 251.36179385706782,
+        "verified": false
+      },
+      "source_reads": 6633667,
+      "started": "2026-08-10 18:17:19",
+      "status": "ok",
+      "target_reads": 256000000,
+      "threads": 16,
+      "varseek_peak_rss_bytes": 3520950272,
+      "varseek_total_seconds": 6217.292722642422,
+      "varseek_total_seconds_excl_alignment": 923.5364648908377,
+      "vk_count": {
+        "out_bytes": 1659637223,
+        "peak_rss_bytes": 2850566144,
+        "seconds": 769.9881689362228
+      },
+      "vk_denovo": {
+        "alignment_seconds": 5293.756257751584,
+        "bam2vcf_seconds": 105.1,
+        "bam_bytes": 2478339255,
+        "n_candidate_variants": 102399,
+        "out_bytes": 2481545917,
+        "peak_rss_bytes": 1629495296,
+        "seconds": 5398.856257751584
+      },
+      "vk_ref": {
+        "index_bytes": 19839440,
+        "n_vcrs": 101009,
+        "out_bytes": 43712506,
+        "peak_rss_bytes": 3520950272,
+        "seconds": 48.44829595461488
+      }
+    },
+    "32000000": {
+      "fastq": "data/na12878_timing/n32M/reads/NA12878_chr20_R1.fastq.gz",
+      "finished": "2026-08-10 16:46:36",
+      "point_dir": "data/na12878_timing/n32M",
+      "sample": {
+        "actual_reads": 31999999,
+        "bytes": 1169451030,
+        "fraction": 4.823877954681777,
+        "peak_rss_bytes": 882413568,
+        "reused": false,
+        "seconds": 86.10548833012581,
+        "verified": true
+      },
+      "source_reads": 6633667,
+      "started": "2026-08-10 16:26:00",
+      "status": "ok",
+      "target_reads": 32000000,
+      "threads": 16,
+      "varseek_peak_rss_bytes": 3512274944,
+      "varseek_total_seconds": 1136.9000012390316,
+      "varseek_total_seconds_excl_alignment": 188.5642513565719,
+      "vk_count": {
+        "out_bytes": 260442995,
+        "peak_rss_bytes": 1372917760,
+        "seconds": 122.25098898261786
+      },
+      "vk_denovo": {
+        "alignment_seconds": 948.3357498824596,
+        "bam2vcf_seconds": 17.7,
+        "bam_bytes": 929000875,
+        "n_candidate_variants": 103312,
+        "out_bytes": 932065542,
+        "peak_rss_bytes": 1608085504,
+        "seconds": 966.0357498824596
+      },
+      "vk_ref": {
+        "index_bytes": 19989576,
+        "n_vcrs": 101933,
+        "out_bytes": 44075960,
+        "peak_rss_bytes": 3512274944,
+        "seconds": 48.61326237395406
+      }
+    },
+    "4000000": {
+      "fastq": "data/na12878_timing/n4M/reads/NA12878_chr20_R1.fastq.gz",
+      "finished": "2026-08-10 16:05:53",
+      "point_dir": "data/na12878_timing/n4M",
+      "sample": {
+        "actual_reads": 3999999,
+        "bytes": 535044043,
+        "fraction": 0.6029847443352221,
+        "peak_rss_bytes": 459546624,
+        "reused": false,
+        "seconds": 32.24338411539793,
+        "verified": true
+      },
+      "source_reads": 6633667,
+      "started": "2026-08-10 16:00:12",
+      "status": "ok",
+      "target_reads": 4000000,
+      "threads": 16,
+      "varseek_peak_rss_bytes": 3440824320,
+      "varseek_total_seconds": 303.16160387918353,
+      "varseek_total_seconds_excl_alignment": 85.13482784628869,
+      "vk_count": {
+        "out_bytes": 66368639,
+        "peak_rss_bytes": 1079644160,
+        "seconds": 35.562107391655445
+      },
+      "vk_denovo": {
+        "alignment_seconds": 218.02677603289484,
+        "bam2vcf_seconds": 3.9,
+        "bam_bytes": 417341460,
+        "n_candidate_variants": 80138,
+        "out_bytes": 419449657,
+        "peak_rss_bytes": 1520652288,
+        "seconds": 221.92677603289485
+      },
+      "vk_ref": {
+        "index_bytes": 14604645,
+        "n_vcrs": 79554,
+        "out_bytes": 33332416,
+        "peak_rss_bytes": 3440824320,
+        "seconds": 45.672720454633236
+      }
+    },
+    "512000000": {
+      "fastq": "data/na12878_timing/n512M/reads/NA12878_chr20_R1.fastq.gz",
+      "finished": "2026-08-10 23:38:14",
+      "point_dir": "data/na12878_timing/n512M",
+      "sample": {
+        "actual_reads": null,
+        "bytes": 3827500497,
+        "fraction": 77.18204727490843,
+        "peak_rss_bytes": 6945239040,
+        "reused": false,
+        "seconds": 453.163838211447,
+        "verified": false
+      },
+      "source_reads": 6633667,
+      "started": "2026-08-10 20:05:07",
+      "status": "ok",
+      "target_reads": 512000000,
+      "threads": 16,
+      "varseek_peak_rss_bytes": 3523751936,
+      "varseek_total_seconds": 12333.358656816185,
+      "varseek_total_seconds_excl_alignment": 1754.3043884240092,
+      "vk_count": {
+        "out_bytes": 3260456766,
+        "peak_rss_bytes": 2853769216,
+        "seconds": 1503.6886201575398
+      },
+      "vk_denovo": {
+        "alignment_seconds": 10579.054268392176,
+        "bam2vcf_seconds": 201.9,
+        "bam_bytes": 4002738308,
+        "n_candidate_variants": 102448,
+        "out_bytes": 4005983343,
+        "peak_rss_bytes": 1633927168,
+        "seconds": 10780.954268392175
+      },
+      "vk_ref": {
+        "index_bytes": 19856280,
+        "n_vcrs": 101061,
+        "out_bytes": 43741362,
+        "peak_rss_bytes": 3523751936,
+        "seconds": 48.71576826646924
+      }
+    },
+    "64000000": {
+      "fastq": "data/na12878_timing/n64M/reads/NA12878_chr20_R1.fastq.gz",
+      "finished": "2026-08-10 17:19:14",
+      "point_dir": "data/na12878_timing/n64M",
+      "sample": {
+        "actual_reads": null,
+        "bytes": 1413305822,
+        "fraction": 9.647755909363553,
+        "peak_rss_bytes": 1301123072,
+        "reused": false,
+        "seconds": 100.42069825530052,
+        "verified": false
+      },
+      "source_reads": 6633667,
+      "started": "2026-08-10 16:46:36",
+      "status": "ok",
+      "target_reads": 64000000,
+      "threads": 16,
+      "varseek_peak_rss_bytes": 3538137088,
+      "varseek_total_seconds": 1857.1274046339095,
+      "varseek_total_seconds_excl_alignment": 326.59121583923695,
+      "vk_count": {
+        "out_bytes": 460237609,
+        "peak_rss_bytes": 1088724992,
+        "seconds": 242.71228121593595
+      },
+      "vk_denovo": {
+        "alignment_seconds": 1530.5361887946724,
+        "bam2vcf_seconds": 30.9,
+        "bam_bytes": 1200585476,
+        "n_candidate_variants": 102639,
+        "out_bytes": 1203701128,
+        "peak_rss_bytes": 1618108416,
+        "seconds": 1561.4361887946725
+      },
+      "vk_ref": {
+        "index_bytes": 19857821,
+        "n_vcrs": 101257,
+        "out_bytes": 43787629,
+        "peak_rss_bytes": 3538137088,
+        "seconds": 52.97893462330103
+      }
+    },
+    "8000000": {
+      "fastq": "data/na12878_timing/n8M/reads/NA12878_chr20_R1.fastq.gz",
+      "finished": "2026-08-10 16:13:37",
+      "point_dir": "data/na12878_timing/n8M",
+      "sample": {
+        "actual_reads": 7999999,
+        "bytes": 681393058,
+        "fraction": 1.2059694886704442,
+        "peak_rss_bytes": 538337280,
+        "reused": false,
+        "seconds": 53.53484034910798,
+        "verified": true
+      },
+      "source_reads": 6633667,
+      "started": "2026-08-10 16:05:53",
+      "status": "ok",
+      "target_reads": 8000000,
+      "threads": 16,
+      "varseek_peak_rss_bytes": 3465965568,
+      "varseek_total_seconds": 403.7341587767005,
+      "varseek_total_seconds_excl_alignment": 103.8936230249703,
+      "vk_count": {
+        "out_bytes": 105130208,
+        "peak_rss_bytes": 1039691776,
+        "seconds": 48.924528673291206
+      },
+      "vk_denovo": {
+        "alignment_seconds": 299.8405357517302,
+        "bam2vcf_seconds": 6.2,
+        "bam_bytes": 527588542,
+        "n_candidate_variants": 100570,
+        "out_bytes": 530346717,
+        "peak_rss_bytes": 1517002752,
+        "seconds": 306.0405357517302
+      },
+      "vk_ref": {
+        "index_bytes": 18944622,
+        "n_vcrs": 99519,
+        "out_bytes": 42413390,
+        "peak_rss_bytes": 3465965568,
+        "seconds": 48.76909435167909
+      }
+    }
+  }
+}

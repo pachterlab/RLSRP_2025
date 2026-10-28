@@ -31,7 +31,17 @@ parser.add_argument("--out", default="out", help="Path to out folder")
 # Parameters
 parser.add_argument("--threads", default=2, help="Number of threads")
 parser.add_argument("--read_length", default=150, help="Read length")
+parser.add_argument("--dna", action="store_true", help="DNA mode: consume a pre-aligned BAM (--aligned_bam, e.g. bowtie2) instead of aligning with STAR, pile up the whole genome rather than restricting to exons, and default the mpileup2cns thresholds to VarScan's documented germline-DNA settings instead of the ultra-permissive RNA-seq ones.")
 parser.add_argument("--skip_accuracy_analysis", action="store_true", help="Skip accuracy analysis (beyond simple time and memory benchmarking)")
+
+# VarScan mpileup2cns thresholds. Defaults are resolved after parsing: the RNA-seq benchmark
+# keeps its maximally permissive settings, --dna gets VarScan's own germline defaults.
+parser.add_argument("--min_coverage", type=int, default=None, help="mpileup2cns --min-coverage (default: 1 for RNA, 8 for --dna)")
+parser.add_argument("--min_reads2", type=int, default=None, help="mpileup2cns --min-reads2 (default: 1 for RNA, 2 for --dna)")
+parser.add_argument("--min_var_freq", type=float, default=None, help="mpileup2cns --min-var-freq (default: 0.01 for RNA, 0.20 for --dna)")
+parser.add_argument("--min_avg_qual", type=int, default=None, help="mpileup2cns --min-avg-qual (default: VarScan's 15)")
+parser.add_argument("--strand_filter", type=int, default=None, help="mpileup2cns --strand-filter (default: 0 for RNA, 1 for --dna)")
+parser.add_argument("--mpileup_min_mapq", type=int, default=None, help="samtools mpileup -q (default: unset for RNA, 1 for --dna, as VarScan recommends)")
 
 # Executables
 parser.add_argument("--STAR", default="STAR", help="Path to STAR executable")
@@ -56,6 +66,22 @@ synthetic_read_fastq = args.synthetic_read_fastq
 aligned_bam = args.aligned_bam
 reference_genome_gtf_cleaned = args.reference_genome_gtf_cleaned
 exons_bed = args.exons_bed
+dna = args.dna
+if dna and not aligned_bam:
+    raise ValueError("--dna requires --aligned_bam (a pre-aligned DNA BAM, e.g. bowtie2).")
+if dna and exons_bed:
+    print("--dna: ignoring --exons_bed (exon restriction is an RNA-seq-specific step)")
+    exons_bed = ""
+
+def _default(value, rna_default, dna_default):
+    return (dna_default if dna else rna_default) if value is None else value
+
+min_coverage = _default(args.min_coverage, 1, 8)
+min_reads2 = _default(args.min_reads2, 1, 2)
+min_var_freq = _default(args.min_var_freq, 0.01, 0.20)
+min_avg_qual = _default(args.min_avg_qual, 15, 15)
+strand_filter = _default(args.strand_filter, 0, 1)
+mpileup_min_mapq = _default(args.mpileup_min_mapq, None, 1)
 
 STAR = args.STAR
 VARSCAN_INSTALL_PATH = args.VARSCAN_INSTALL_PATH
@@ -64,12 +90,14 @@ cosmic_tsv = args.cosmic_tsv
 unique_mcrs_df_path = args.unique_mcrs_df_path
 cosmic_version = args.cosmic_version
 
-for name, path in {"STAR": STAR, "VARSCAN_INSTALL_PATH": VARSCAN_INSTALL_PATH}.items():
+executables = {"VARSCAN_INSTALL_PATH": VARSCAN_INSTALL_PATH} if dna else {"STAR": STAR, "VARSCAN_INSTALL_PATH": VARSCAN_INSTALL_PATH}
+for name, path in executables.items():
     if not os.path.exists(path) and not shutil.which(path):
         raise FileNotFoundError(f"{name} not found or installed properly.")
 
 os.makedirs(varscan_output_dir, exist_ok=True)
-os.makedirs(star_genome_dir, exist_ok=True)
+if not dna:
+    os.makedirs(star_genome_dir, exist_ok=True)
 
 
 alignment_folder = f"{varscan_output_dir}/alignment"
@@ -92,7 +120,7 @@ star_build_command = [
     "--sjdbGTFfile", reference_genome_gtf,
     "--sjdbOverhang", str(read_length_minus_one),
 ]
-if len(os.listdir(star_genome_dir)) == 0:
+if not dna and len(os.listdir(star_genome_dir)) == 0:
     run_command_with_error_logging(star_build_command)
 
 #* Reference genome index file
@@ -111,7 +139,7 @@ star_align_command = [
     "--outSAMmapqUnique", "60",
     "--twopassMode", "Basic"
 ]
-if not os.path.exists(aligned_bam):
+if not dna and not os.path.exists(aligned_bam):
     os.makedirs(alignment_folder, exist_ok=True)
     run_command_with_error_logging(star_align_command)
 
@@ -135,7 +163,8 @@ if exons_bed and not os.path.isfile(exons_bed):
     run_command_with_error_logging(exon_bed_command)
 
 #* Samtools mpileup
-samtools_mpileup_command = f"samtools mpileup -B -f {reference_genome_fasta} {aligned_bam} > {data_pileup_file}"
+mpileup_mapq_flag = f"-q {mpileup_min_mapq} " if mpileup_min_mapq is not None else ""
+samtools_mpileup_command = f"samtools mpileup -B {mpileup_mapq_flag}-f {reference_genome_fasta} {aligned_bam} > {data_pileup_file}"
 if exons_bed:
     samtools_mpileup_command = samtools_mpileup_command.replace(aligned_bam, f"-l {exons_bed} {aligned_bam}")
 if not os.path.isfile(data_pileup_file):
@@ -143,7 +172,9 @@ if not os.path.isfile(data_pileup_file):
     run_command_with_error_logging(samtools_mpileup_command)
 
 #* Varscan variant calling
-varscan_command = f"java -jar {VARSCAN_INSTALL_PATH} mpileup2cns {data_pileup_file} --output-vcf 1 --variants 1 --min-coverage 1 --min-reads2 1 --min-var-freq 0.01 --strand-filter 0 > {vcf_file}"
+varscan_command = (f"java -jar {VARSCAN_INSTALL_PATH} mpileup2cns {data_pileup_file} --output-vcf 1 --variants 1 "
+                   f"--min-coverage {min_coverage} --min-reads2 {min_reads2} --min-var-freq {min_var_freq} "
+                   f"--min-avg-qual {min_avg_qual} --strand-filter {strand_filter} > {vcf_file}")
 if not os.path.isfile(vcf_file):
     print("Running varscan")
     run_command_with_error_logging(varscan_command)

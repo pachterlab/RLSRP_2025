@@ -34,10 +34,12 @@ parser.add_argument("--out", default="out", help="Path to out folder")
 parser.add_argument("--threads", default=2, help="Number of threads")
 parser.add_argument("--read_length", default=150, help="Read length")
 parser.add_argument("--min_coverage", default=3, help="Min coverage. Set to 1 to forgo this filtering")
+parser.add_argument("--dna_model_type", default="", help="If set (e.g. WGS or WES), run DeepVariant's standard DNA model of that type using the model baked into the container, instead of the customized RNA-seq model. Also drops the RNA-specific make_examples args (split_skip_reads/channels) and the coverage-regions restriction. Use for DNA (e.g. WGS) inputs.")
 parser.add_argument("--skip_accuracy_analysis", action="store_true", help="Skip accuracy analysis (beyond simple time and memory benchmarking)")
 
 # Executables
 parser.add_argument("--STAR", default="STAR", help="Path to STAR executable")
+parser.add_argument("--docker", default="docker", help="Path to docker executable")
 
 # Just for accuracy analysis
 parser.add_argument("--cosmic_tsv", help="Path to COSMIC tsv")
@@ -54,12 +56,19 @@ reference_genome_gtf = args.reference_genome_gtf
 threads = args.threads
 read_length_minus_one = int(args.read_length) - 1
 min_coverage = args.min_coverage
+dna_model_type = args.dna_model_type  # "" -> RNA-seq customized model (default); e.g. "WGS" -> standard DNA model
 skip_accuracy_analysis = args.skip_accuracy_analysis
 synthetic_read_fastq = args.synthetic_read_fastq
 aligned_bam = args.aligned_bam
 deepvariant_model = args.model_dir
 
 STAR = args.STAR
+docker = args.docker
+
+# DNA (e.g. WGS) inputs use DeepVariant's standard model on the full alignment; the
+# RNA-specific low-coverage-region restriction does not apply.
+if dna_model_type:
+    min_coverage = 1
 
 cosmic_tsv = args.cosmic_tsv
 unique_mcrs_df_path = args.unique_mcrs_df_path
@@ -96,6 +105,7 @@ for name, path in {"STAR": STAR}.items():
         raise FileNotFoundError(f"{name} not found or installed properly.")
 
 #* File download
+os.makedirs(deepvariant_model, exist_ok=True)
 model_checkpoint_data_path = os.path.join(deepvariant_model, "model.ckpt.data-00000-of-00001")
 model_checkpoint_example_path = os.path.join(deepvariant_model, "model.ckpt.example_info.json")
 model_checkpoint_index_path = os.path.join(deepvariant_model, "model.ckpt.index")
@@ -140,6 +150,8 @@ star_align_command = [
     "--outSAMmapqUnique", "60",
     "--twopassMode", "Basic"
 ]
+if synthetic_read_fastq.endswith(".gz"):
+    star_align_command.extend(["--readFilesCommand", "zcat"])
 if not os.path.exists(aligned_bam):
     os.makedirs(alignment_folder, exist_ok=True)
     run_command_with_error_logging(star_align_command)
@@ -151,21 +163,21 @@ if not os.path.exists(bam_index_file):
 
 #* Filtering by 3x coverage regions of BAM file
 generate_3x_coverage_files = [
-    "docker", "run", "--rm",
+    docker, "run", "--rm",
     "-v", f"{os.getcwd()}:{os.getcwd()}",
     "-v", f"{intermediate_results}:{intermediate_results}",
     "-v", f"{os.path.dirname(aligned_bam)}:{os.path.dirname(aligned_bam)}",
     "-w", os.getcwd(),
     "-it", "quay.io/biocontainers/mosdepth:0.3.1--h4dc83fb_1",
     "mosdepth",
-    "--threads", threads,
+    "--threads", str(threads),
     f"{intermediate_results}/data_coverage",
     aligned_bam
 ]
 if min_coverage > 1 and not os.path.isfile(above_min_coverage_bed_file):
     if not os.path.exists(f"{intermediate_results}/data_coverage.per-base.bed.gz"):
         run_command_with_error_logging(generate_3x_coverage_files)
-    run_command_with_error_logging(["bash", f"{scripts_dir}/run_bedtools.sh", intermediate_results, str(min_coverage)])
+    run_command_with_error_logging(["bash", f"{scripts_dir}/run_bedtools.sh", intermediate_results, str(min_coverage), docker])
 
 
 def find_independent_parents(paths):
@@ -188,21 +200,38 @@ def find_independent_parents(paths):
 
 
 #* DeepVariant variant calling
-deepvariant_command = [
-    "docker", "run", "--rm",
-    # "-v", f"{os.getcwd()}:{os.getcwd()}",  # Added later
-    "-w", os.getcwd(),
-    f"google/deepvariant:{BIN_VERSION}",
-    "run_deepvariant",
-    "--model_type=WES",
-    f"--customized_model={deepvariant_model}/model.ckpt",
-    f"--ref={reference_genome_fasta}",
-    f"--reads={aligned_bam}",
-    f"--output_vcf={deepvariant_vcf}",
-    f"--num_shards={os.cpu_count()}",
-    "--make_examples_extra_args=split_skip_reads=true,channels=''",
-    "--intermediate_results_dir", intermediate_results
-]
+if dna_model_type:
+    # Standard DNA model (baked into the container) for DNA inputs, e.g. WGS. No
+    # customized RNA-seq checkpoint and no RNA-specific make_examples args.
+    deepvariant_command = [
+        docker, "run", "--rm",
+        # "-v", f"{os.getcwd()}:{os.getcwd()}",  # Added later
+        "-w", os.getcwd(),
+        f"google/deepvariant:{BIN_VERSION}",
+        "run_deepvariant",
+        f"--model_type={dna_model_type}",
+        f"--ref={reference_genome_fasta}",
+        f"--reads={aligned_bam}",
+        f"--output_vcf={deepvariant_vcf}",
+        f"--num_shards={os.cpu_count()}",
+        "--intermediate_results_dir", intermediate_results
+    ]
+else:
+    deepvariant_command = [
+        docker, "run", "--rm",
+        # "-v", f"{os.getcwd()}:{os.getcwd()}",  # Added later
+        "-w", os.getcwd(),
+        f"google/deepvariant:{BIN_VERSION}",
+        "run_deepvariant",
+        "--model_type=WES",
+        f"--customized_model={deepvariant_model}/model.ckpt",
+        f"--ref={reference_genome_fasta}",
+        f"--reads={aligned_bam}",
+        f"--output_vcf={deepvariant_vcf}",
+        f"--num_shards={os.cpu_count()}",
+        "--make_examples_extra_args=split_skip_reads=true,channels=''",
+        "--intermediate_results_dir", intermediate_results
+    ]
 
 directories_to_mount = find_independent_parents([os.path.dirname(reference_genome_fasta), os.path.dirname(deepvariant_model), os.path.dirname(aligned_bam), os.path.dirname(deepvariant_vcf), intermediate_results])
 for directory in directories_to_mount:

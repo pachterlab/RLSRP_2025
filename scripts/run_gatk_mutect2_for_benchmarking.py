@@ -26,6 +26,8 @@ parser.add_argument("--reference_genome_gtf", help="Path to reference genome GTF
 parser.add_argument("--genomes1000_vcf", default="1000GENOMES-phase_3.vcf", help="Path to 1000 genomes vcf file")
 parser.add_argument("--star_genome_dir", default="", help="Path to star_genome_dir")
 parser.add_argument("--aligned_and_unmapped_bam", default="", help="Path to aligned_and_unmapped_bam. If not provided, will be created")
+parser.add_argument("--aligned_bam", default="", help="Path to a pre-aligned, coordinate-sorted BAM (e.g. bowtie2 for DNA). Used with --dna to bypass STAR alignment.")
+parser.add_argument("--dna", action="store_true", help="DNA mode: align with a pre-made bowtie2 BAM (--aligned_bam) instead of STAR, and skip the RNA-seq-specific steps (SplitNCigarReads and --dont-use-soft-clipped-bases).")
 parser.add_argument("--out", default="out", help="Path to out folder")
 parser.add_argument("--tmp_dir", default=None, help="Path to tmp folder")
 
@@ -67,6 +69,10 @@ skip_accuracy_analysis = args.skip_accuracy_analysis
 synthetic_read_fastq = args.synthetic_read_fastq
 synthetic_read_fastq2 = args.synthetic_read_fastq2
 aligned_and_unmapped_bam = args.aligned_and_unmapped_bam
+aligned_bam = args.aligned_bam
+dna = args.dna
+if dna and not aligned_bam:
+    raise ValueError("--dna requires --aligned_bam (a pre-aligned bowtie2 BAM).")
 limitSjdbInsertNsj = str(args.limitSjdbInsertNsj)
 limitBAMsortRAM = str(args.limitBAMsortRAM)
 
@@ -80,7 +86,10 @@ unique_mcrs_df_path = args.unique_mcrs_df_path
 cosmic_version = args.cosmic_version
 
 
-for name, path in {"STAR": STAR, "java": java, "picard_jar": picard_jar, "gatk": gatk}.items():
+required_executables = {"java": java, "picard_jar": picard_jar, "gatk": gatk}
+if not dna:
+    required_executables["STAR"] = STAR  # STAR only needed for the RNA (STAR-align) path
+for name, path in required_executables.items():
     if not os.path.exists(path) and not shutil.which(path):
         raise FileNotFoundError(f"{name} not found or installed properly.")
 
@@ -113,6 +122,7 @@ aligned_only_bam = f"{alignment_folder}/aligned_only.bam"
 unmapped_bam = f"{alignment_folder}/unmapped.bam"
 merged_bam = f"{alignment_folder}/merged.bam"
 
+rg_bam = f"{alignment_folder}/with_rg.bam"  # DNA mode: bowtie2 BAM + read groups
 marked_duplicates_bam = f"{alignment_folder}/marked_duplicates.bam"
 marked_dup_metrics_txt = f"{alignment_folder}/marked_dup_metrics.txt"
 
@@ -169,7 +179,7 @@ star_build_command = [
     "--sjdbGTFfile", reference_genome_gtf,
     "--sjdbOverhang", str(read_length_minus_one),
 ]
-if len(os.listdir(star_genome_dir)) == 0:
+if not dna and len(os.listdir(star_genome_dir)) == 0:
     run_command_with_error_logging(star_build_command)
 
 #* Reference genome index file
@@ -199,7 +209,7 @@ if synthetic_read_fastq2 is not None:
     star_align_command.insert(idx + 1, synthetic_read_fastq2)
 if not aligned_and_unmapped_bam:
     aligned_and_unmapped_bam = f"{out_file_name_prefix}Aligned.sortedByCoord.out.bam"
-if not os.path.exists(aligned_and_unmapped_bam):
+if not dna and not os.path.exists(aligned_and_unmapped_bam):
     run_command_with_error_logging(star_align_command)
 
 #* FASTQ to SAM
@@ -218,7 +228,7 @@ if synthetic_read_fastq2 is not None:
     fastq_to_sam_command += ["-FASTQ2", synthetic_read_fastq2]
 if tmp_dir:
     fastq_to_sam_command += ["-TMP_DIR", tmp_dir]
-if not os.path.exists(unmapped_bam):
+if not dna and not os.path.exists(unmapped_bam):
     run_command_with_error_logging(fastq_to_sam_command)
 
 #* CreateSequenceDictionary
@@ -243,13 +253,40 @@ merge_bam_alignment_command = [
 ]
 if tmp_dir:
     merge_bam_alignment_command += ["--TMP_DIR", tmp_dir]
-if not os.path.exists(merged_bam):
+if not dna and not os.path.exists(merged_bam):
     run_command_with_error_logging(merge_bam_alignment_command)
+
+#* AddOrReplaceReadGroups (DNA mode): the bowtie2 BAM carries no @RG, which GATK
+#  requires. Add one, keeping coordinate sort. Sets the inputs for the shared
+#  MarkDuplicates -> BQSR steps below and skips the RNA-only SplitNCigarReads.
+if dna:
+    add_read_groups_command = [
+        java, "-jar", picard_jar, "AddOrReplaceReadGroups",
+        "-I", aligned_bam,
+        "-O", rg_bam,
+        "-RGID", "rg1",
+        "-RGLB", "lib1",
+        "-RGPL", "ILLUMINA",
+        "-RGPU", "unit1",
+        "-RGSM", "sample1",
+        "-SORT_ORDER", "coordinate",
+        "-CREATE_INDEX", "true",
+        "-VALIDATION_STRINGENCY", "SILENT",
+    ]
+    if tmp_dir:
+        add_read_groups_command += ["-TMP_DIR", tmp_dir]
+    if not os.path.exists(rg_bam):
+        run_command_with_error_logging(add_read_groups_command)
+    mark_dup_input_bam = rg_bam
+    bqsr_input_bam = marked_duplicates_bam  # no SplitNCigarReads for DNA
+else:
+    mark_dup_input_bam = merged_bam
+    bqsr_input_bam = split_n_cigar_reads_bam
 
 #* MarkDuplicates
 mark_duplicates_command = [
     java, "-jar", picard_jar, "MarkDuplicates",
-    "--INPUT", merged_bam,
+    "--INPUT", mark_dup_input_bam,
     "--OUTPUT", marked_duplicates_bam,
     "--METRICS_FILE", marked_dup_metrics_txt,
     "--CREATE_INDEX", "true",
@@ -269,7 +306,7 @@ split_n_cigar_reads_command = [
 ]
 if tmp_dir:
     split_n_cigar_reads_command += ["--tmp-dir", tmp_dir]
-if not os.path.exists(split_n_cigar_reads_bam):
+if not dna and not os.path.exists(split_n_cigar_reads_bam):
     run_command_with_error_logging(split_n_cigar_reads_command)
 
 #* IndexFeatureFile
@@ -283,7 +320,7 @@ if not os.path.exists(f"{genomes1000_vcf}.idx"):
 #* BaseRecalibrator
 base_recalibrator_command = [
     gatk, "BaseRecalibrator",
-    "-I", split_n_cigar_reads_bam,
+    "-I", bqsr_input_bam,
     "-R", reference_genome_fasta,
     "--use-original-qualities",
     "--known-sites", genomes1000_vcf,
@@ -299,7 +336,7 @@ apply_bqsr_command = [
     gatk, "ApplyBQSR",
     "--add-output-sam-program-record",
     "-R", reference_genome_fasta,
-    "-I", split_n_cigar_reads_bam,
+    "-I", bqsr_input_bam,
     "--use-original-qualities",
     "--bqsr-recal-file", recal_data_table,
     "-O", recalibrated_bam
@@ -322,10 +359,12 @@ mutect2_command = [
     "-R", reference_genome_fasta,
     "-I", recalibrated_bam,
     "-O", mutect2_unfiltered_vcf,
-    "--dont-use-soft-clipped-bases",
     "--min-base-quality-score", "10",
     "--native-pair-hmm-threads", str(threads)
 ]
+if not dna:
+    # RNA-seq recommendation; for DNA, soft-clipped bases are informative and kept.
+    mutect2_command.insert(mutect2_command.index("-O"), "--dont-use-soft-clipped-bases")
 if disable_tool_default_read_filters:
     mutect2_command += ["--disable-tool-default-read-filters"]
 if tmp_dir:

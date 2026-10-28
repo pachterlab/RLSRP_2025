@@ -1,0 +1,4 @@
+panel	variant	chrom	pos_GRCh37	simulated_mutant_reads	simulated_wt_reads	aligned_primary	aligned_within_1kb	mutant_aligned_within_1kb	bam
+Supp10a	ENST00000329758:c.677del	11	89537290	256	4	260	124	122	/home/jrich/Desktop/RLSRP_2025/data/Supp10/ENST00000329758_c_677del/reads_sorted.bam
+Supp10b	ENST00000300305:c.975_977dup	21	36231856	128	32	160	160	128	/home/jrich/Desktop/RLSRP_2025/data/Supp10/ENST00000300305_c_975_977dup/reads_sorted.bam
+Supp10c	ENST00000372991:c.995_996insTCCAGCCCAGC	6	41903760	128	64	192	192	128	/home/jrich/Desktop/RLSRP_2025/data/Supp10/ENST00000372991_c_995_996insTCCAGCCCAGC/reads_sorted.bam

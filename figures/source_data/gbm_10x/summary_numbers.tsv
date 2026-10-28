@@ -1,0 +1,24 @@
+quantity	recomputed	manuscript
+vk denovo candidates	523105	523,105
+A>G + T>C share of SNV calls (%)	55.5	55.5
+Ti/Tv of SNV calls	3.12	3.12
+VCRSs detected (vk count matrix columns)	232041	232,041
+median VCRSs detected per cell (all cells)	427	427
+cells in vk count matrix (Cell Ranger on-list)	5604	5,604
+cells passing expression QC	5258	5,258
+marker / inferred-CNV label agreement (%)	70.6	70.6
+high-confidence malignant cells	1378	1,378
+high-confidence non-malignant cells	1477	1,477
+median UMIs, malignant hi-conf	15949.5	15,950
+median UMIs, non-malignant hi-conf	5388.0	5,388
+malignant-specific VCRSs (draw 0, BH q<0.05)	822	822
+  other SNV / editing-like / indel	473/181/168	473/181/168
+chr7: median OR all draws | median OR sig draws | n draws sig	1.920|1.920|20	OR 1.92, 20/20
+chr10: median OR all draws | median OR sig draws | n draws sig	0.379|0.370|17	OR 0.37, 17/20
+chr6: median OR all draws | median OR sig draws | n draws sig	0.596|0.575|14	OR 0.58, 14/20
+chr15: median OR all draws | median OR sig draws | n draws sig	0.332|0.240|10	10/20
+max frac of draws significant, other chromosomes	0.05	<= 0.05
+top genes, all 822	SEC61G 10, PCDH9 7, EGFR 6, PTN 6, TNC 6, LANCL2 6, IGFBP5 6	SEC61G 10, PCDH9 7, PTN/EGFR/LANCL2/IGFBP5/TNC 6
+top genes, stable (panel b)	SEC61G 10, IGFBP5 6, PCDH9 6, EGFR 6, LANCL2 6, PTN 6, PDE4B 5	(Fig. 3b)
+myeloid vs oligodendrocyte chr6 OR	2.75	2.75
+permutations: max sig VCRSs | max chromosomes q<0.05	4|0	negative (none)

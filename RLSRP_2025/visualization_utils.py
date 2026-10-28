@@ -11,14 +11,14 @@ import numpy as np
 import pandas as pd
 import math
 import seaborn as sns
-from rich.console import Console
+# from rich.console import Console
 from matplotlib.ticker import FuncFormatter, LogLocator, ScalarFormatter
 from scipy import stats
 from scipy.stats import t, ttest_rel
 from statsmodels.stats.contingency_tables import mcnemar
 from statsmodels.nonparametric.smoothers_lowess import lowess
 
-console = Console()
+# console = Console()
 
 # Set global settings
 plt.rcParams.update(
@@ -1040,7 +1040,7 @@ def plot_frequency_histogram(unique_mcrs_df, column_base, tools, fraction=False,
     plt.close()
 
 
-def plot_time_and_memory_benchmarking(df, metric_name, units=None, log_x=False, log_y=False, x_col="Reads", x_col_units="millions", y_col="Value_total", y_thresholds=None, y_min=None, title=None, plot_extrapolated=False, output_file=None, show=True):
+def plot_time_and_memory_benchmarking(df, metric_name, units=None, log_x=False, log_y=False, x_col="Reads", x_col_units="millions", y_col="Value_total", y_thresholds=None, y_min=None, title=None, plot_extrapolated=False, tool_colors=None, output_file=None, show=True):
     df = df.copy()  # make a copy to avoid modifying the original DataFrame
     df = df.loc[df["Metric"] == metric_name]
 
@@ -1048,7 +1048,7 @@ def plot_time_and_memory_benchmarking(df, metric_name, units=None, log_x=False, 
         df["Extrapolated"] = False
        
     tools = df["Tool"].unique()
-    tool_colors = {tool: color_map_20[i % len(color_map_20)] for i, tool in enumerate(tools)}
+    tool_colors = {**{tool: color_map_20[i % len(color_map_20)] for i, tool in enumerate(tools)}, **(tool_colors or {})}  # tool_colors argument overrides the default color for the tools it specifies
 
     if x_col_units is None:
         pass

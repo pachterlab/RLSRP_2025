@@ -1,0 +1,12 @@
+control	n_a	n_b	n_sig	n_chrom_q05	chrom_hits
+permutation_0	1234	1336	2	0	{}
+permutation_1	1252	1318	2	0	{}
+permutation_2	1249	1321	3	0	{}
+permutation_3	1234	1336	4	0	{}
+permutation_4	1244	1326	2	0	{}
+permutation_5	1253	1317	2	0	{}
+permutation_6	1219	1351	1	0	{}
+permutation_7	1223	1347	3	0	{}
+permutation_8	1245	1325	1	0	{}
+permutation_9	1241	1329	2	0	{}
+myeloid_vs_oligodendrocyte	1191	787	360	2	{'6': (2.75, 1.609235634691286e-08), '7': (0.44, 0.019985305708309593)}

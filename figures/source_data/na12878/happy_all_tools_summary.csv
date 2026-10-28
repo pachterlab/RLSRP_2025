@@ -1,0 +1,22 @@
+tool,label,type,TP,FP,FN,precision_%,recall_%,F1
+varseek,varseek_denovo,SNP,66230,773,2980,98.85,95.69,0.9724
+varseek,varseek_denovo,INDEL,9790,186,714,98.14,93.2,0.9561
+varseek,varseek_denovo,ALL,76020,959,3694,98.75,95.37,0.9703
+varseek_cosmic,varseek_genotyping (cosmic),SNP,439,2,30,99.55,93.6,0.9648
+varseek_cosmic,varseek_genotyping (cosmic),INDEL,5,0,4,100.0,55.56,0.7143
+varseek_cosmic,varseek_genotyping (cosmic),ALL,444,2,34,99.55,92.89,0.961
+haplotypecaller,gatk_haplotypecaller,SNP,67584,1007,1626,98.53,97.65,0.9809
+haplotypecaller,gatk_haplotypecaller,INDEL,10317,84,187,99.19,98.22,0.987
+haplotypecaller,gatk_haplotypecaller,ALL,77901,1091,1813,98.62,97.73,0.9817
+mutect2,gatk_mutect2,SNP,56656,452,12554,99.21,81.86,0.897
+mutect2,gatk_mutect2,INDEL,7261,9,3243,99.88,69.13,0.817
+mutect2,gatk_mutect2,ALL,63917,461,15797,99.28,80.18,0.8872
+strelka2,strelka2,SNP,65152,83,4058,99.87,94.14,0.9692
+strelka2,strelka2,INDEL,10078,137,426,98.66,95.94,0.9728
+strelka2,strelka2,ALL,75230,220,4484,99.71,94.37,0.9697
+varscan,varscan,SNP,65623,2447,3587,96.41,94.82,0.956
+varscan,varscan,INDEL,9017,108,1487,98.82,85.84,0.9187
+varscan,varscan,ALL,74640,2555,5074,96.69,93.63,0.9514
+deepvariant,deepvariant,SNP,67115,98,2095,99.85,96.97,0.9839
+deepvariant,deepvariant,INDEL,10294,69,210,99.33,98.0,0.9866
+deepvariant,deepvariant,ALL,77409,167,2305,99.78,97.11,0.9843

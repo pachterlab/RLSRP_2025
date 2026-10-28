@@ -1,0 +1,5259 @@
+barcode	reference
+AAACCCAAGGCGATAC	normal (hi-conf)
+AAACCCACAAGTCCCG	malignant (hi-conf)
+AAACCCACAGATGCGA	normal (hi-conf)
+AAACCCACAGGTGAGT	ambiguous
+AAACCCAGTCTTGCGG	ambiguous
+AAACCCATCGATAACC	normal (hi-conf)
+AAACGAAAGACTCAAA	normal (hi-conf)
+AAACGAAAGTAATCCC	normal (hi-conf)
+AAACGAAAGTATGCAA	malignant (hi-conf)
+AAACGAACACCACATA	ambiguous
+AAACGAACAGGACAGT	ambiguous
+AAACGAAGTGTGTGTT	ambiguous
+AAACGAATCTAAGCCA	malignant (hi-conf)
+AAACGCTAGCATCCTA	normal (hi-conf)
+AAACGCTAGGTACCTT	ambiguous
+AAACGCTAGTTAGTAG	malignant (hi-conf)
+AAACGCTGTAGTATAG	normal (hi-conf)
+AAACGCTGTCAACCTA	ambiguous
+AAACGCTGTCTTACTT	ambiguous
+AAACGCTGTTAGTTCG	ambiguous
+AAACGCTGTTGTTGTG	ambiguous
+AAACGCTTCTGCTTTA	ambiguous
+AAAGAACCAAGGTCGA	ambiguous
+AAAGAACGTAGATCGG	normal (hi-conf)
+AAAGAACGTCCAGCGT	normal (hi-conf)
+AAAGAACGTGGCGCTT	ambiguous
+AAAGAACTCAAGCTGT	ambiguous
+AAAGAACTCATTCTTG	ambiguous
+AAAGAACTCGACACTA	ambiguous
+AAAGGATGTCTCCTGT	malignant (hi-conf)
+AAAGGATGTGGTAACG	malignant (hi-conf)
+AAAGGATGTTAGGCCC	ambiguous
+AAAGGATGTTCCACGG	malignant (hi-conf)
+AAAGGGCAGGTTAGTA	ambiguous
+AAAGGGCCAGATTAAG	malignant (hi-conf)
+AAAGGGCCATGTGACT	ambiguous
+AAAGGGCGTCCAAGAG	malignant (hi-conf)
+AAAGGGCTCGTAGGGA	ambiguous
+AAAGGTAAGACCATAA	malignant (hi-conf)
+AAAGGTAAGTATGCAA	malignant (hi-conf)
+AAAGGTATCCGAACGC	ambiguous
+AAAGGTATCCTTCAGC	ambiguous
+AAAGGTATCGCTTTAT	ambiguous
+AAAGGTATCGTACCTC	ambiguous
+AAAGTCCAGCGACTTT	malignant (hi-conf)
+AAAGTCCGTCGCTCGA	normal (hi-conf)
+AAAGTCCGTGCGCTCA	normal (hi-conf)
+AAAGTCCTCGCTTTAT	ambiguous
+AAAGTCCTCGGATACT	malignant (hi-conf)
+AAAGTGACACCAGGTC	malignant (hi-conf)
+AAAGTGACACCTGCGA	malignant (hi-conf)
+AAAGTGACAGAAGTTA	ambiguous
+AAAGTGATCCAACTAG	malignant (hi-conf)
+AAAGTGATCCGGTAGC	ambiguous
+AAAGTGATCTGTTGGA	ambiguous
+AAATGGAAGGACTAAT	normal (hi-conf)
+AAATGGACAAGTGCTT	malignant (hi-conf)
+AAATGGACACAATGTC	ambiguous
+AAATGGATCAAAGGAT	malignant (hi-conf)
+AAATGGATCCACCCTA	normal (hi-conf)
+AACAAAGAGCATGCGA	ambiguous
+AACAAAGAGCCTTCTC	malignant (hi-conf)
+AACAAAGAGGATATGT	ambiguous
+AACAAAGGTCGCCACA	malignant (hi-conf)
+AACAAAGGTTCCGGTG	normal (hi-conf)
+AACAAAGTCGGCTGGT	ambiguous
+AACAAAGTCTATTCGT	normal (hi-conf)
+AACAACCAGATAGCAT	ambiguous
+AACAACCAGCGACTAG	normal (hi-conf)
+AACAAGAAGGTGATCG	ambiguous
+AACAAGAGTAGTGATA	malignant (hi-conf)
+AACAAGATCCCAGGCA	malignant (hi-conf)
+AACACACCAGACGGAT	malignant (hi-conf)
+AACACACGTAGCTGCC	ambiguous
+AACACACGTCGCACAC	ambiguous
+AACACACGTGATGGCA	normal (hi-conf)
+AACACACTCTTGCAAG	ambiguous
+AACAGGGAGCACTCGC	normal (hi-conf)
+AACAGGGGTACCTATG	ambiguous
+AACCAACAGTTGGCGA	ambiguous
+AACCAACGTCCTTGTC	normal (hi-conf)
+AACCAACGTTTACACG	normal (hi-conf)
+AACCACAAGCGCCTAC	ambiguous
+AACCACAAGCGTTGTT	malignant (hi-conf)
+AACCACAAGGACCCAA	ambiguous
+AACCACAAGGCGTTGA	ambiguous
+AACCACACAGAGTAAT	normal (hi-conf)
+AACCACAGTAGCACGA	ambiguous
+AACCACAGTCAGTCTA	normal (hi-conf)
+AACCACATCTGTGTGA	ambiguous
+AACCATGAGCAAGTCG	ambiguous
+AACCATGGTCGTTTCC	normal (hi-conf)
+AACCATGTCACCGGTG	ambiguous
+AACCATGTCGTAGTCA	normal (hi-conf)
+AACCCAAAGACCAACG	malignant (hi-conf)
+AACCCAAAGCAGGCAT	malignant (hi-conf)
+AACCCAAAGGGAGTTC	ambiguous
+AACCCAACAAGGATGC	malignant (hi-conf)
+AACCCAACATTGACTG	normal (hi-conf)
+AACCCAAGTGAGTCAG	ambiguous
+AACCCAATCTGATTCT	ambiguous
+AACCCAATCTTTCCAA	ambiguous
+AACCTGAAGACTCATC	normal (hi-conf)
+AACCTGAAGCATGAAT	ambiguous
+AACCTGAAGGCAGGTT	ambiguous
+AACCTGAAGGGTCAAC	normal (hi-conf)
+AACCTGACAATGTCAC	malignant (hi-conf)
+AACCTGACACCTATCC	normal (hi-conf)
+AACCTGACAGATCACT	malignant (hi-conf)
+AACCTGAGTTAACCTG	malignant (hi-conf)
+AACCTTTAGACTGGGT	malignant (hi-conf)
+AACCTTTAGTAAGCAT	ambiguous
+AACCTTTCAAGCCCAC	malignant (hi-conf)
+AACCTTTCATCATTTC	malignant (hi-conf)
+AACCTTTGTCCTGGGT	ambiguous
+AACCTTTGTCGTTGCG	normal (hi-conf)
+AACCTTTTCAGCATTG	normal (hi-conf)
+AACCTTTTCATACAGC	malignant (hi-conf)
+AACCTTTTCATCTATC	malignant (hi-conf)
+AACCTTTTCTGGCTGG	ambiguous
+AACGAAAAGAGGGTGG	ambiguous
+AACGAAAAGCGATCGA	ambiguous
+AACGAAACAGACAAGC	malignant (hi-conf)
+AACGAAACAGTGTATC	ambiguous
+AACGAAACATTACGGT	malignant (hi-conf)
+AACGAAACATTCAGGT	ambiguous
+AACGAAAGTCCACAGC	normal (hi-conf)
+AACGAAAGTTGCCGAC	ambiguous
+AACGAAATCGTTCTCG	ambiguous
+AACGGGAAGTCACACT	malignant (hi-conf)
+AACGGGAGTCAAACGG	normal (hi-conf)
+AACGGGAGTTTGTTGG	ambiguous
+AACGGGATCCTGTAAG	malignant (hi-conf)
+AACGGGATCGTAACAC	ambiguous
+AACGTCAAGACCTCAT	ambiguous
+AACGTCAAGGAATTAC	ambiguous
+AACGTCAAGGAGAGTA	ambiguous
+AACGTCACAACACAGG	malignant (hi-conf)
+AACGTCACACGACAGA	ambiguous
+AACGTCACACTAGAGG	normal (hi-conf)
+AACGTCAGTACCGGCT	ambiguous
+AACGTCAGTGTCCAAT	malignant (hi-conf)
+AACTTCTAGATGCTTC	ambiguous
+AACTTCTAGGGATCTG	malignant (hi-conf)
+AACTTCTAGTTACGTC	normal (hi-conf)
+AACTTCTCAACCGCTG	ambiguous
+AACTTCTTCAGCATTG	normal (hi-conf)
+AAGAACAAGACTACGG	ambiguous
+AAGAACAAGGACAACC	normal (hi-conf)
+AAGACAAAGCCTATCA	malignant (hi-conf)
+AAGACAAAGTGGTTGG	malignant (hi-conf)
+AAGACAATCACCTGGG	malignant (hi-conf)
+AAGACTCAGGATATGT	ambiguous
+AAGACTCCACAACATC	ambiguous
+AAGACTCCACACGTGC	normal (hi-conf)
+AAGACTCCAGACACCC	malignant (hi-conf)
+AAGACTCGTTAGCTAC	malignant (hi-conf)
+AAGACTCTCAACTGGT	ambiguous
+AAGACTCTCCCATAGA	malignant (hi-conf)
+AAGACTCTCGGTAGGA	ambiguous
+AAGATAGAGCATGCGA	ambiguous
+AAGATAGAGTCTAGCT	ambiguous
+AAGATAGAGTTTGTCG	ambiguous
+AAGATAGTCCCTCGAT	normal (hi-conf)
+AAGATAGTCGAACACT	normal (hi-conf)
+AAGCATCCAAACACCT	malignant (hi-conf)
+AAGCATCCAACTCCAA	normal (hi-conf)
+AAGCATCCACACAGAG	malignant (hi-conf)
+AAGCATCGTCCGGTCA	ambiguous
+AAGCATCTCGTGGACC	malignant (hi-conf)
+AAGCCATAGCTGGAGT	malignant (hi-conf)
+AAGCCATAGGTTCTTG	normal (hi-conf)
+AAGCCATCACAAGGTG	normal (hi-conf)
+AAGCCATCACCGTCTT	ambiguous
+AAGCCATGTAGCGAGT	ambiguous
+AAGCCATGTTGCCATA	normal (hi-conf)
+AAGCCATTCAACTTTC	ambiguous
+AAGCCATTCCATGCAA	ambiguous
+AAGCGAGCAAACGGCA	ambiguous
+AAGCGAGCAAGAGATT	malignant (hi-conf)
+AAGCGAGCACTACAGT	malignant (hi-conf)
+AAGCGAGCAGGACAGT	normal (hi-conf)
+AAGCGAGCATAACAGA	ambiguous
+AAGCGAGGTCGAATTC	ambiguous
+AAGCGTTAGAAGAACG	malignant (hi-conf)
+AAGCGTTAGCTAATGA	malignant (hi-conf)
+AAGCGTTCATCCAACA	ambiguous
+AAGCGTTGTACAGCGA	malignant (hi-conf)
+AAGCGTTGTACGGATG	ambiguous
+AAGCGTTGTCAATGGG	normal (hi-conf)
+AAGCGTTGTTGCACGC	ambiguous
+AAGCGTTTCAAGCGTT	normal (hi-conf)
+AAGCGTTTCCGTGCGA	ambiguous
+AAGCGTTTCGCAGTGC	ambiguous
+AAGGAATCAACATCGT	normal (hi-conf)
+AAGGAATCACCGTGCA	normal (hi-conf)
+AAGGAATGTCGAAACG	ambiguous
+AAGGAATGTGTCCATA	ambiguous
+AAGGAATTCACAAGGG	malignant (hi-conf)
+AAGGTAAAGGGCAGTT	ambiguous
+AAGGTAAAGTCGAGGT	ambiguous
+AAGGTAAGTATCCCAA	normal (hi-conf)
+AAGGTAAGTGACACAG	malignant (hi-conf)
+AAGGTAAGTGATAGAT	normal (hi-conf)
+AAGGTAAGTTAGAGTA	ambiguous
+AAGGTAAGTTTCGTGA	malignant (hi-conf)
+AAGGTAATCTGCGATA	normal (hi-conf)
+AAGTACCAGATCCCGC	malignant (hi-conf)
+AAGTACCCACAGTCGC	normal (hi-conf)
+AAGTACCGTACCCAGC	ambiguous
+AAGTACCGTTTGTTGG	normal (hi-conf)
+AAGTACCTCCTTGAAG	normal (hi-conf)
+AAGTCGTCACTCCCTA	malignant (hi-conf)
+AAGTCGTGTTGTGCAT	normal (hi-conf)
+AAGTCGTTCAGGTAAA	normal (hi-conf)
+AAGTCGTTCCGTCACT	ambiguous
+AAGTGAAAGACATCAA	ambiguous
+AAGTGAAAGACATGCG	malignant (hi-conf)
+AAGTGAAAGGCGTTGA	ambiguous
+AAGTGAACAAGGAGTC	malignant (hi-conf)
+AAGTGAACATAGTCAC	malignant (hi-conf)
+AAGTGAAGTTCTCTCG	malignant (hi-conf)
+AAGTGAATCCTTATAC	normal (hi-conf)
+AAGTTCGAGACCTCCG	ambiguous
+AAGTTCGCAGCTGAAG	ambiguous
+AAGTTCGCATATACCG	normal (hi-conf)
+AAGTTCGGTAGCGAGT	ambiguous
+AAGTTCGGTCACCACG	malignant (hi-conf)
+AATAGAGCAATGGCCC	ambiguous
+AATAGAGTCACCTTGC	ambiguous
+AATAGAGTCAGACCGC	ambiguous
+AATAGAGTCCTACAAG	malignant (hi-conf)
+AATCACGAGGAATCGC	malignant (hi-conf)
+AATCACGCACTTCTCG	ambiguous
+AATCACGCAGCGAACA	malignant (hi-conf)
+AATCACGGTGCTAGCC	ambiguous
+AATCACGTCTATACTC	ambiguous
+AATCGACAGACTCTTG	malignant (hi-conf)
+AATCGACAGATGAATC	normal (hi-conf)
+AATCGACAGGTTGACG	malignant (hi-conf)
+AATCGACGTGGATCGA	malignant (hi-conf)
+AATCGACTCGACACCG	ambiguous
+AATCGACTCTCCGTGT	ambiguous
+AATCGTGAGCGGGTAT	ambiguous
+AATCGTGAGGGACACT	normal (hi-conf)
+AATCGTGCACTGCATA	ambiguous
+AATCGTGGTGCATTTG	normal (hi-conf)
+AATCGTGTCCGTGCGA	malignant (hi-conf)
+AATGAAGAGAATTTGG	ambiguous
+AATGAAGAGCCAGTAG	malignant (hi-conf)
+AATGAAGCAACCGACC	ambiguous
+AATGAAGCAATTCGTG	ambiguous
+AATGAAGCATCGGAGA	normal (hi-conf)
+AATGAAGGTCTTGAAC	malignant (hi-conf)
+AATGAAGGTGTGATGG	normal (hi-conf)
+AATGAAGGTTGTTGAC	ambiguous
+AATGAAGTCACTCTTA	malignant (hi-conf)
+AATGAAGTCATCACAG	malignant (hi-conf)
+AATGAAGTCTGTAACG	malignant (hi-conf)
+AATGACCAGTATTCCG	ambiguous
+AATGACCAGTCACTAC	ambiguous
+AATGACCGTCTTCAAG	malignant (hi-conf)
+AATGACCGTGGCCACT	normal (hi-conf)
+AATGACCGTTGGATCT	ambiguous
+AATGACCGTTGTGTAC	malignant (hi-conf)
+AATGACCTCCAGTACA	ambiguous
+AATGCCAAGGTTCCAT	ambiguous
+AATGCCAAGTGGACTG	malignant (hi-conf)
+AATGCCACAACCGCTG	normal (hi-conf)
+AATGCCACACCTGCTT	malignant (hi-conf)
+AATGCCACACGAGGAT	normal (hi-conf)
+AATGCCACAGCTATTG	normal (hi-conf)
+AATGCCAGTCCGGATC	ambiguous
+AATGCCAGTTAGTTCG	ambiguous
+AATGCCATCGGTTAGT	ambiguous
+AATGGAAGTGCTCGTG	ambiguous
+AATGGAAGTGGGAGAG	ambiguous
+AATGGAATCTTAGTTC	normal (hi-conf)
+AATGGCTAGGCCACCT	ambiguous
+AATGGCTAGTGGATTA	malignant (hi-conf)
+AATGGCTCACCCTAGG	malignant (hi-conf)
+AATGGCTCACTTCAGA	ambiguous
+AATGGCTGTGACCGAA	ambiguous
+AATGGCTGTGTCATCA	ambiguous
+AATGGCTTCCATCGTC	ambiguous
+AATGGCTTCGCTGTCT	ambiguous
+AATGGCTTCTCGGTAA	normal (hi-conf)
+AATTCCTAGACGGTCA	normal (hi-conf)
+AATTCCTAGCACCGTC	normal (hi-conf)
+AATTCCTGTATTGACC	ambiguous
+AATTCCTGTCGGCACT	malignant (hi-conf)
+AATTCCTTCGTAGCTA	ambiguous
+AATTCCTTCGTCCATC	ambiguous
+AATTCCTTCTACTTCA	ambiguous
+AATTCCTTCTGTGCGG	ambiguous
+AATTTCCAGAGCCTGA	ambiguous
+AATTTCCCAAGAGTAT	normal (hi-conf)
+AATTTCCGTGTATTCG	normal (hi-conf)
+AATTTCCTCATAGCAC	ambiguous
+ACAAAGAAGGACAAGA	ambiguous
+ACAAAGACAGATCATC	ambiguous
+ACAAAGAGTACCTAGT	ambiguous
+ACAAAGATCAAGATAG	malignant (hi-conf)
+ACAAAGATCTAAGGAA	malignant (hi-conf)
+ACAACCAAGATTGTGA	ambiguous
+ACAACCAAGTAACGAT	ambiguous
+ACAACCACAACCAGAG	normal (hi-conf)
+ACAACCACACAAGCAG	ambiguous
+ACAACCACAGTCCCGA	ambiguous
+ACAACCACAGTCGGAA	malignant (hi-conf)
+ACAACCAGTATCGCTA	ambiguous
+ACAACCAGTCGCTCGA	ambiguous
+ACAACCATCATCGCCT	ambiguous
+ACAACCATCTGGTCAA	ambiguous
+ACAAGCTCAGTCAGAG	ambiguous
+ACAAGCTGTCGGTAAG	normal (hi-conf)
+ACAAGCTTCTTCGTAT	malignant (hi-conf)
+ACACAGTAGCATGATA	malignant (hi-conf)
+ACACAGTAGTCATACC	normal (hi-conf)
+ACACAGTAGTTCCAGT	normal (hi-conf)
+ACACAGTCACCGCTAG	ambiguous
+ACACAGTCAGTCTGGC	normal (hi-conf)
+ACACAGTTCCAGTGTA	malignant (hi-conf)
+ACACCAAAGAGAGAAC	malignant (hi-conf)
+ACACCAAAGTTAACGA	ambiguous
+ACACCAACACGGCACT	normal (hi-conf)
+ACACCAATCATCGCTC	normal (hi-conf)
+ACACCAATCATTTCGT	ambiguous
+ACACCAATCGTTAGAC	normal (hi-conf)
+ACACCAATCTACACTT	malignant (hi-conf)
+ACACCAATCTCCTACG	malignant (hi-conf)
+ACACGCGGTATGCTTG	normal (hi-conf)
+ACACGCGGTCTGTGGC	ambiguous
+ACACGCGGTGGCTTAT	normal (hi-conf)
+ACACGCGTCTGCGGCA	normal (hi-conf)
+ACACGCGTCTTCTGTA	ambiguous
+ACACTGAAGGGATCAC	ambiguous
+ACACTGAAGGTAATCA	malignant (hi-conf)
+ACACTGAAGTGCCAGA	normal (hi-conf)
+ACACTGAAGTGCTAGG	ambiguous
+ACACTGACACAGCATT	normal (hi-conf)
+ACAGAAACACCTCTAC	malignant (hi-conf)
+ACAGAAACAGCTTTCC	malignant (hi-conf)
+ACAGAAACAGTAGTTC	normal (hi-conf)
+ACAGAAAGTCAAGCCC	ambiguous
+ACAGAAAGTCCGGTCA	ambiguous
+ACAGAAAGTCGCACAC	normal (hi-conf)
+ACAGAAATCTAGTGAC	normal (hi-conf)
+ACAGCCGCAGTCTTCC	malignant (hi-conf)
+ACAGCCGTCAGCGGAA	ambiguous
+ACAGCCGTCATTGCTT	ambiguous
+ACAGCCGTCCAATCCC	malignant (hi-conf)
+ACAGCCGTCCAGCTCT	ambiguous
+ACAGCCGTCTTGGCTC	malignant (hi-conf)
+ACAGGGAAGCCACAAG	normal (hi-conf)
+ACAGGGAAGCCGAACA	normal (hi-conf)
+ACAGGGAAGGGTTAAT	normal (hi-conf)
+ACAGGGACAAAGAACT	malignant (hi-conf)
+ACAGGGACACCGCTAG	ambiguous
+ACAGGGACACGCGCTA	ambiguous
+ACAGGGAGTAAGCAAT	normal (hi-conf)
+ACAGGGAGTGAATGTA	malignant (hi-conf)
+ACAGGGAGTTCAGTAC	malignant (hi-conf)
+ACAGGGATCTCTATAC	malignant (hi-conf)
+ACATCCCAGTGTAGAT	ambiguous
+ACATCCCCAAGTGGAC	ambiguous
+ACATCCCCACCAGCTG	normal (hi-conf)
+ACATCCCGTGCCGGTT	normal (hi-conf)
+ACATCCCTCTAGCCTC	malignant (hi-conf)
+ACATCGAAGTATTCCG	ambiguous
+ACATCGACACAATCTG	normal (hi-conf)
+ACATCGAGTACGATTC	ambiguous
+ACATCGAGTGTTGAGG	normal (hi-conf)
+ACATCGATCTTGAACG	malignant (hi-conf)
+ACATGCAGTCGATTAC	normal (hi-conf)
+ACATGCAGTGGCAGAT	malignant (hi-conf)
+ACATGCAGTTAGAGTA	ambiguous
+ACATGCATCACGTCCT	malignant (hi-conf)
+ACATTTCAGCTCTTCC	ambiguous
+ACATTTCGTACGGATG	malignant (hi-conf)
+ACATTTCGTCTTCAAG	normal (hi-conf)
+ACATTTCGTTGCGGCT	ambiguous
+ACATTTCTCTGGTCAA	malignant (hi-conf)
+ACCAAACAGGCTCCCA	ambiguous
+ACCAAACAGTACAGCG	normal (hi-conf)
+ACCAAACCAAGGGTCA	ambiguous
+ACCAAACCACAAAGTA	malignant (hi-conf)
+ACCAAACCATACAGAA	malignant (hi-conf)
+ACCAAACGTTCGTAAC	ambiguous
+ACCAAACTCGCTGTCT	normal (hi-conf)
+ACCAACAAGGACCCAA	normal (hi-conf)
+ACCAACAAGGTCGCCT	ambiguous
+ACCAACAAGTAAGCAT	ambiguous
+ACCAACACAGGCATTT	normal (hi-conf)
+ACCAACACAGTCACGC	ambiguous
+ACCAACAGTCATATGC	ambiguous
+ACCAACAGTCCACACG	malignant (hi-conf)
+ACCAACATCACTTTGT	ambiguous
+ACCAACATCCAAAGGG	normal (hi-conf)
+ACCAACATCCTCGATC	ambiguous
+ACCAACATCTACGCAA	normal (hi-conf)
+ACCACAAAGATGCTAA	ambiguous
+ACCACAAAGCGGTAAC	ambiguous
+ACCACAAAGGAACGCT	malignant (hi-conf)
+ACCACAAGTATGCGTT	normal (hi-conf)
+ACCACAAGTGAACGGT	ambiguous
+ACCATTTAGCGTCAGA	normal (hi-conf)
+ACCATTTCACCCTTGT	normal (hi-conf)
+ACCATTTCAGCGTAGA	malignant (hi-conf)
+ACCATTTGTGACTGTT	malignant (hi-conf)
+ACCATTTTCCTAGCTC	malignant (hi-conf)
+ACCCAAAAGTATGAGT	ambiguous
+ACCCAAAAGTCACTCA	normal (hi-conf)
+ACCCAAACACGGCTAC	normal (hi-conf)
+ACCCAAACAGTCTCTC	normal (hi-conf)
+ACCCAAAGTGATTAGA	malignant (hi-conf)
+ACCCAAAGTGATTCTG	malignant (hi-conf)
+ACCCTCAAGTAGTCAA	normal (hi-conf)
+ACCCTCACAGGAATAT	ambiguous
+ACCCTCAGTACGACAG	malignant (hi-conf)
+ACCCTCAGTCAGGTAG	ambiguous
+ACCCTCAGTTACCGTA	ambiguous
+ACCCTTGAGAAGCGAA	malignant (hi-conf)
+ACCCTTGAGAATAGTC	ambiguous
+ACCCTTGAGCATAGGC	normal (hi-conf)
+ACCCTTGCAATACCTG	malignant (hi-conf)
+ACCCTTGCACACACGC	normal (hi-conf)
+ACCCTTGTCGCACGAC	malignant (hi-conf)
+ACCCTTGTCGCTTAAG	ambiguous
+ACCGTTCCAGGGATAC	malignant (hi-conf)
+ACCGTTCCAGTTAGGG	normal (hi-conf)
+ACCGTTCGTAGTGCGA	ambiguous
+ACCGTTCGTATCTCGA	malignant (hi-conf)
+ACCGTTCGTGTCATCA	malignant (hi-conf)
+ACCGTTCTCCGCTTAC	malignant (hi-conf)
+ACCGTTCTCGCCTAGG	normal (hi-conf)
+ACCTACCAGCCTATTG	normal (hi-conf)
+ACCTACCAGTGTCATC	normal (hi-conf)
+ACCTACCCAAGAGCTG	normal (hi-conf)
+ACCTACCCAGGGCTTC	ambiguous
+ACCTACCCATCGTGGC	malignant (hi-conf)
+ACCTACCTCTGGGAGA	normal (hi-conf)
+ACCTGAAAGGAAACGA	normal (hi-conf)
+ACCTGAACAGAATCGG	ambiguous
+ACCTGAAGTAAGTAGT	normal (hi-conf)
+ACCTGAAGTGGTTTGT	normal (hi-conf)
+ACCTGAAGTTTACACG	ambiguous
+ACCTGAATCAACTGAC	malignant (hi-conf)
+ACCTGAATCATGAGTC	normal (hi-conf)
+ACCTGAATCGGAGCAA	ambiguous
+ACCTGAATCGGTCGGT	malignant (hi-conf)
+ACCTGAATCTAGCAAC	malignant (hi-conf)
+ACCTGTCAGCGTGCCT	normal (hi-conf)
+ACCTGTCCACGTAGAG	malignant (hi-conf)
+ACCTGTCCACTCCTGT	ambiguous
+ACCTGTCCATCCTGTC	normal (hi-conf)
+ACCTGTCGTGTTAACC	normal (hi-conf)
+ACCTGTCTCCATATGG	ambiguous
+ACCTGTCTCGGACGTC	normal (hi-conf)
+ACGATCAAGGAACATT	ambiguous
+ACGATCACACTCAGAT	malignant (hi-conf)
+ACGATCACATCCTCAC	ambiguous
+ACGATCACATTACGGT	ambiguous
+ACGATGTAGACGAGCT	malignant (hi-conf)
+ACGATGTTCCGTTTCG	normal (hi-conf)
+ACGATGTTCTCAGTCC	ambiguous
+ACGCACGAGGTGCTTT	ambiguous
+ACGCACGCACTACTTT	malignant (hi-conf)
+ACGCACGCACTGAATC	ambiguous
+ACGCACGCATGGGTCC	normal (hi-conf)
+ACGCACGGTCGGAACA	ambiguous
+ACGCACGTCGCCAACG	normal (hi-conf)
+ACGGAAGAGACCTCCG	normal (hi-conf)
+ACGGAAGAGACGCCCT	normal (hi-conf)
+ACGGAAGGTGATCATC	normal (hi-conf)
+ACGGAAGGTGTCCTAA	malignant (hi-conf)
+ACGGAAGTCCGACATA	normal (hi-conf)
+ACGGAAGTCTGTCAGA	normal (hi-conf)
+ACGGGTCAGAGCAGAA	ambiguous
+ACGGGTCAGCCTCAGC	ambiguous
+ACGGGTCAGCGCCTTG	normal (hi-conf)
+ACGGGTCAGGGACAGG	ambiguous
+ACGGGTCCAACGACAG	ambiguous
+ACGGGTCCACAATGAA	normal (hi-conf)
+ACGGGTCTCAAGTTGC	ambiguous
+ACGGTCGAGGTCGCCT	normal (hi-conf)
+ACGGTCGCATCATCTT	ambiguous
+ACGGTCGTCTATGCCC	ambiguous
+ACGGTTACAACGACAG	normal (hi-conf)
+ACGGTTACAGTTGTTG	ambiguous
+ACGGTTACATAATCCG	ambiguous
+ACGGTTAGTCACGTGC	ambiguous
+ACGGTTAGTGACGTCC	malignant (hi-conf)
+ACGGTTAGTGTGTCCG	malignant (hi-conf)
+ACGGTTAGTTAATCGC	malignant (hi-conf)
+ACGGTTATCATTTGGG	normal (hi-conf)
+ACGTAACAGTCTAGCT	malignant (hi-conf)
+ACGTAACAGTGAACAT	normal (hi-conf)
+ACGTAACCAGGTCAAG	malignant (hi-conf)
+ACGTAACGTTCCTAAG	normal (hi-conf)
+ACGTACAAGCGTGCTC	normal (hi-conf)
+ACGTACACACATCCCT	normal (hi-conf)
+ACGTACACACTCAGAT	malignant (hi-conf)
+ACGTACACATAGAATG	normal (hi-conf)
+ACGTAGTAGCGCCCAT	malignant (hi-conf)
+ACGTAGTCAAGATGGC	normal (hi-conf)
+ACGTAGTGTCAATGGG	normal (hi-conf)
+ACGTAGTGTGATTAGA	ambiguous
+ACGTAGTTCCCAAGCG	ambiguous
+ACGTAGTTCGATGCTA	ambiguous
+ACGTAGTTCGTAACTG	malignant (hi-conf)
+ACGTCCTAGACCACGA	normal (hi-conf)
+ACGTCCTAGAGTCTTC	malignant (hi-conf)
+ACGTCCTCAACTTGCA	ambiguous
+ACGTCCTCACAGCATT	ambiguous
+ACGTCCTGTATAATGG	ambiguous
+ACGTCCTGTATTTCGG	normal (hi-conf)
+ACGTCCTTCATCCTAT	ambiguous
+ACGTCCTTCATGCCGG	malignant (hi-conf)
+ACGTCCTTCGAACCTA	ambiguous
+ACGTCCTTCGATTTCT	normal (hi-conf)
+ACGTCCTTCTACTCAT	ambiguous
+ACGTTCCCAAAGACTA	ambiguous
+ACGTTCCCACAAGCTT	ambiguous
+ACGTTCCCAGTCGCTG	ambiguous
+ACGTTCCTCGTCGATA	malignant (hi-conf)
+ACTACGACAAGTTCGT	malignant (hi-conf)
+ACTACGACAGCGACCT	ambiguous
+ACTACGAGTCCACTCT	ambiguous
+ACTACGATCACACGAT	normal (hi-conf)
+ACTACGATCGTAACAC	malignant (hi-conf)
+ACTACGATCGTGTGAT	malignant (hi-conf)
+ACTATCTCAAGTATCC	malignant (hi-conf)
+ACTATCTCATCAGCGC	normal (hi-conf)
+ACTATCTGTCCTGTTC	normal (hi-conf)
+ACTATCTGTTCTATCT	normal (hi-conf)
+ACTATCTTCAAGTTGC	ambiguous
+ACTATCTTCCTTTAGT	malignant (hi-conf)
+ACTATGGAGATGGTCG	ambiguous
+ACTATGGCAGCTGAAG	ambiguous
+ACTATGGGTGTGTCCG	ambiguous
+ACTATGGTCAAACGAA	normal (hi-conf)
+ACTATTCAGCGACTAG	ambiguous
+ACTATTCCAGGTCTCG	malignant (hi-conf)
+ACTATTCCATGTTACG	normal (hi-conf)
+ACTATTCGTTGCCGAC	ambiguous
+ACTATTCGTTGCCTAA	ambiguous
+ACTATTCTCACGATCA	normal (hi-conf)
+ACTATTCTCGGTGCAC	ambiguous
+ACTCCCAAGAACAGGA	ambiguous
+ACTCCCACAAACCGGA	normal (hi-conf)
+ACTCCCAGTCGCTGCA	ambiguous
+ACTCCCAGTGCTCCGA	normal (hi-conf)
+ACTCTCGCAGAAGCTG	ambiguous
+ACTCTCGGTAACTAAG	normal (hi-conf)
+ACTCTCGGTCAATCTG	malignant (hi-conf)
+ACTCTCGTCGCGTGAC	ambiguous
+ACTCTCGTCTTACCGC	normal (hi-conf)
+ACTGATGAGACTTCGT	malignant (hi-conf)
+ACTGATGAGATACAGT	normal (hi-conf)
+ACTGATGAGATAGTCA	ambiguous
+ACTGATGAGTTGCTGT	normal (hi-conf)
+ACTGATGCAGTGTGGA	malignant (hi-conf)
+ACTGATGCATAGATCC	malignant (hi-conf)
+ACTGATGCATGAATCC	normal (hi-conf)
+ACTGATGGTACCAGAG	ambiguous
+ACTGATGGTGAGGATC	ambiguous
+ACTGATGGTTTACCAG	ambiguous
+ACTGATGTCATGGCCG	normal (hi-conf)
+ACTGATGTCTGGAGAG	normal (hi-conf)
+ACTGCAAAGAAGTATC	normal (hi-conf)
+ACTGCAAAGAGCAGAA	malignant (hi-conf)
+ACTGCAAAGCTAGAAT	ambiguous
+ACTGCAAAGTCCGCGT	normal (hi-conf)
+ACTGCAACAACCCGCA	malignant (hi-conf)
+ACTGCAATCCTACGAA	ambiguous
+ACTGCAATCCTTATAC	normal (hi-conf)
+ACTGCAATCGGTCACG	normal (hi-conf)
+ACTGTCCAGAACCGCA	malignant (hi-conf)
+ACTGTCCCAAGTGCTT	malignant (hi-conf)
+ACTGTCCCATACAGGG	ambiguous
+ACTGTCCGTTCAAACC	malignant (hi-conf)
+ACTGTCCTCCACACAA	ambiguous
+ACTGTGAAGAGCAGCT	normal (hi-conf)
+ACTGTGAAGTATTAGG	malignant (hi-conf)
+ACTGTGAGTAAGTTAG	ambiguous
+ACTGTGAGTGCATTTG	ambiguous
+ACTGTGAGTTACCTGA	normal (hi-conf)
+ACTGTGAGTTCGGCTG	normal (hi-conf)
+ACTGTGATCGTGCGAC	malignant (hi-conf)
+ACTTAGGAGTTCTCTT	malignant (hi-conf)
+ACTTAGGCAGCAGTGA	normal (hi-conf)
+ACTTAGGCATGTCAGT	ambiguous
+ACTTAGGGTTCAACGT	ambiguous
+ACTTAGGGTTGGCCTG	normal (hi-conf)
+ACTTAGGTCGCCTCTA	ambiguous
+ACTTAGGTCTTCGCTG	ambiguous
+ACTTATCAGGTTATAG	ambiguous
+ACTTATCGTCCAGGTC	normal (hi-conf)
+ACTTATCTCTGCTCTG	malignant (hi-conf)
+ACTTCCGCAAAGCACG	ambiguous
+ACTTCCGCACGTACAT	malignant (hi-conf)
+ACTTCCGCAGGGTTGA	ambiguous
+ACTTCCGCAGTTCCAA	normal (hi-conf)
+ACTTCCGGTCACTGAT	ambiguous
+ACTTCCGTCATGCGGC	ambiguous
+ACTTCCGTCTGTGCGG	ambiguous
+ACTTCGCAGGATATAC	ambiguous
+ACTTCGCAGGTAGACC	malignant (hi-conf)
+ACTTCGCCACCACTGG	ambiguous
+ACTTCGCCACTCAGAT	normal (hi-conf)
+ACTTCGCCAGAAGTTA	ambiguous
+ACTTCGCCATCCTTCG	malignant (hi-conf)
+ACTTTCAAGCGCCCAT	normal (hi-conf)
+ACTTTCAAGCTCGAAG	normal (hi-conf)
+ACTTTCAAGGCATGCA	normal (hi-conf)
+ACTTTCAAGTCTCGTA	ambiguous
+ACTTTCACAACCCTAA	ambiguous
+ACTTTCACAGAACTTC	malignant (hi-conf)
+ACTTTCACAGCAGTCC	ambiguous
+ACTTTCACAGGTGAGT	malignant (hi-conf)
+ACTTTCAGTCTTGAAC	ambiguous
+ACTTTCATCTCCGTGT	normal (hi-conf)
+ACTTTGTAGGTGCCTC	ambiguous
+ACTTTGTCAATTTCTC	normal (hi-conf)
+ACTTTGTCATAGGTTC	ambiguous
+ACTTTGTGTACGGATG	ambiguous
+ACTTTGTGTATCACCA	ambiguous
+ACTTTGTTCCAGTACA	ambiguous
+AGAAATGAGATAGTGT	malignant (hi-conf)
+AGAAATGAGTGATAGT	malignant (hi-conf)
+AGAAATGCATGGGAAC	ambiguous
+AGAAATGGTCGTACAT	ambiguous
+AGAAATGGTCTCACGG	ambiguous
+AGAAATGGTCTTCCGT	malignant (hi-conf)
+AGAAATGTCCAACTGA	ambiguous
+AGAACAAAGCTCGGCT	ambiguous
+AGAACAAAGGTTGACG	normal (hi-conf)
+AGAACAACAAGTGGAC	malignant (hi-conf)
+AGAACAACACAAGTGG	malignant (hi-conf)
+AGAACAACATACATCG	ambiguous
+AGAACCTAGACCTGGA	malignant (hi-conf)
+AGAACCTAGCCAGAGT	ambiguous
+AGAACCTAGCCATATC	ambiguous
+AGAACCTAGTGAACAT	ambiguous
+AGAACCTCATGGTGGA	normal (hi-conf)
+AGAACCTCATGTCAGT	normal (hi-conf)
+AGAACCTGTTACCGTA	ambiguous
+AGAACCTTCAAGCTTG	normal (hi-conf)
+AGAAGCGAGGCGTTAG	normal (hi-conf)
+AGAAGCGCAGAGATGC	normal (hi-conf)
+AGAAGCGTCCCAGCGA	malignant (hi-conf)
+AGAAGTACAATATCCG	malignant (hi-conf)
+AGAAGTACAATGGGTG	normal (hi-conf)
+AGAAGTACATGTGCCG	normal (hi-conf)
+AGAAGTAGTAGTCTTG	malignant (hi-conf)
+AGAAGTAGTGAGAACC	ambiguous
+AGAAGTAGTTCGATTG	normal (hi-conf)
+AGACAAAAGGTAAACT	normal (hi-conf)
+AGACACTAGGAACGTC	ambiguous
+AGACACTAGTCCGCCA	malignant (hi-conf)
+AGACACTAGTGCCAGA	ambiguous
+AGACACTAGTGTTGTC	malignant (hi-conf)
+AGACACTCAAGTGCTT	ambiguous
+AGACACTCATGGAGAC	malignant (hi-conf)
+AGACACTGTAGACACG	malignant (hi-conf)
+AGACACTGTTGTTTGG	normal (hi-conf)
+AGACAGGCAGCAATTC	normal (hi-conf)
+AGACAGGCATAATCGC	ambiguous
+AGACAGGGTATTGACC	malignant (hi-conf)
+AGACAGGTCCTGGGAC	normal (hi-conf)
+AGACCATCAATGACCT	malignant (hi-conf)
+AGACCATCAGTGACCC	malignant (hi-conf)
+AGACCATGTCCATACA	ambiguous
+AGACCATGTCGAGCTC	malignant (hi-conf)
+AGACCATTCCATAGGT	ambiguous
+AGACCATTCGGAATGG	ambiguous
+AGACCCGAGGATTTGA	ambiguous
+AGACCCGCAGTCAGAG	normal (hi-conf)
+AGACCCGCATTCATCT	malignant (hi-conf)
+AGACCCGGTTCTATCT	malignant (hi-conf)
+AGACCCGTCCGACAGC	malignant (hi-conf)
+AGACCCGTCTCTATGT	ambiguous
+AGACTCAAGAGGCCAT	malignant (hi-conf)
+AGACTCACACAATGCT	ambiguous
+AGACTCAGTGATGGCA	ambiguous
+AGAGAATAGAAACTGT	malignant (hi-conf)
+AGAGAATAGGGTGAAA	malignant (hi-conf)
+AGAGAATAGGTCTGGA	normal (hi-conf)
+AGAGAATCACCAGCGT	ambiguous
+AGAGAATCACTCTCGT	ambiguous
+AGAGAATGTACGTGTT	malignant (hi-conf)
+AGAGAATGTCGTGCCA	ambiguous
+AGAGAATTCACACCGG	malignant (hi-conf)
+AGAGAATTCACGGGCT	ambiguous
+AGAGAGCAGTGATTCC	normal (hi-conf)
+AGAGAGCGTGCTGATT	normal (hi-conf)
+AGAGAGCTCTTACACT	normal (hi-conf)
+AGAGCAGCAGAGATTA	malignant (hi-conf)
+AGAGCAGCAGAGTCTT	ambiguous
+AGAGCAGCAGTGTACT	malignant (hi-conf)
+AGAGCAGCATCAACCA	ambiguous
+AGAGCAGGTAACGTTC	ambiguous
+AGAGCAGGTATCTTCT	malignant (hi-conf)
+AGAGCAGGTCAGGCAA	ambiguous
+AGAGCAGGTGGGAGAG	ambiguous
+AGAGCAGGTTGTCCCT	normal (hi-conf)
+AGAGCAGTCGTAGGAG	ambiguous
+AGAGCCCAGACTTCGT	ambiguous
+AGAGCCCAGTTCCGTA	ambiguous
+AGAGCCCCAGCGTGAA	normal (hi-conf)
+AGAGCCCTCTCCACTG	normal (hi-conf)
+AGATAGAAGAAATCCA	ambiguous
+AGATAGAAGGTCGTCC	normal (hi-conf)
+AGATAGACACAGCCTG	normal (hi-conf)
+AGATCCAGTTCCAAAC	malignant (hi-conf)
+AGATCCAGTTCTTGTT	malignant (hi-conf)
+AGATCGTCAACTGTGT	ambiguous
+AGATCGTCATTGTAGC	malignant (hi-conf)
+AGATCGTGTCCTACGG	malignant (hi-conf)
+AGATCGTGTGGCAGAT	ambiguous
+AGATGAAAGCTCTTCC	ambiguous
+AGATGAAAGGTCGAGT	normal (hi-conf)
+AGATGAACAAGATTGA	malignant (hi-conf)
+AGATGAACACGACCTG	malignant (hi-conf)
+AGATGAACACTCACTC	ambiguous
+AGATGAACATGAATAG	normal (hi-conf)
+AGATGAAGTGGTCTAT	ambiguous
+AGATGAATCAAGCCTA	ambiguous
+AGATGAATCTACGCGG	ambiguous
+AGATGCTAGTAATCCC	normal (hi-conf)
+AGATGCTCAAGGGTCA	malignant (hi-conf)
+AGATGCTCAGCAATTC	malignant (hi-conf)
+AGCATCAAGCAATTCC	ambiguous
+AGCATCAAGGCTTTCA	ambiguous
+AGCATCACATAGATCC	normal (hi-conf)
+AGCATCAGTTCAACGT	ambiguous
+AGCATCATCGCCCAGA	normal (hi-conf)
+AGCATCATCTCCGTGT	ambiguous
+AGCCAATAGTACGAGC	ambiguous
+AGCCAATAGTCAGAGC	ambiguous
+AGCCAATGTATCAGCT	malignant (hi-conf)
+AGCCACGAGAAATCCA	malignant (hi-conf)
+AGCCACGCAGGGATAC	ambiguous
+AGCCACGGTAAGACCG	ambiguous
+AGCCACGGTCGAACGA	malignant (hi-conf)
+AGCCACGTCGAAGCCC	ambiguous
+AGCCACGTCTCTCTTC	malignant (hi-conf)
+AGCCAGCAGTCATACC	malignant (hi-conf)
+AGCCAGCCAACTAGAA	normal (hi-conf)
+AGCCAGCCAGAGGAAA	malignant (hi-conf)
+AGCCAGCGTCACTCTC	malignant (hi-conf)
+AGCCAGCGTCCTCAGG	normal (hi-conf)
+AGCCAGCGTTGAGGAC	ambiguous
+AGCCAGCTCGCGTGAC	ambiguous
+AGCGATTAGATCGACG	malignant (hi-conf)
+AGCGATTAGCTTCATG	ambiguous
+AGCGATTAGGTCACCC	ambiguous
+AGCGATTAGTGCAGCA	ambiguous
+AGCGATTGTGGTGATG	normal (hi-conf)
+AGCGCCAAGCTGGTGA	normal (hi-conf)
+AGCGCCAAGGTCATTC	normal (hi-conf)
+AGCGCCACAAGCGATG	ambiguous
+AGCGCCAGTCCACTCT	normal (hi-conf)
+AGCGCCAGTGGTGATG	ambiguous
+AGCGCCAGTGTGCCTG	normal (hi-conf)
+AGCGCCATCGGACCAC	ambiguous
+AGCGCCATCTATGTGG	malignant (hi-conf)
+AGCGCTGAGCACTAAA	normal (hi-conf)
+AGCGCTGAGGTACAAT	malignant (hi-conf)
+AGCGCTGCAGTAGTGG	malignant (hi-conf)
+AGCGCTGTCATGGGAG	normal (hi-conf)
+AGCGCTGTCGTTCGCT	normal (hi-conf)
+AGCGCTGTCTAGTTCT	ambiguous
+AGCGCTGTCTTAAGGC	normal (hi-conf)
+AGCGTATAGGGTTGCA	normal (hi-conf)
+AGCGTATCACAGAGCA	ambiguous
+AGCGTATCACCGGCTA	ambiguous
+AGCGTATCATGTGTCA	ambiguous
+AGCGTATGTTGACGGA	malignant (hi-conf)
+AGCGTATGTTGGAGGT	ambiguous
+AGCGTATTCCGACATA	normal (hi-conf)
+AGCGTATTCTAAGGAA	normal (hi-conf)
+AGCGTCGAGGCGAAGG	normal (hi-conf)
+AGCGTCGGTGACCTGC	ambiguous
+AGCGTCGGTTAGTCGT	ambiguous
+AGCTACACACTAGAGG	malignant (hi-conf)
+AGCTCAAAGTCTGTAC	ambiguous
+AGCTCAAGTGCCCACA	ambiguous
+AGCTTCCAGCAAGTCG	normal (hi-conf)
+AGCTTCCAGGGCAACT	ambiguous
+AGCTTCCCAAACTAGA	malignant (hi-conf)
+AGCTTCCCACGACAAG	ambiguous
+AGCTTCCCATCCTCAC	malignant (hi-conf)
+AGCTTCCGTAAGTAGT	ambiguous
+AGCTTCCGTTATGTCG	ambiguous
+AGGAAATAGCGTGCCT	ambiguous
+AGGAAATAGTACCATC	normal (hi-conf)
+AGGAAATCAGTTTCAG	ambiguous
+AGGAAATGTAACTAAG	ambiguous
+AGGAAATGTAATGCGG	normal (hi-conf)
+AGGAATAAGTGGGAAA	ambiguous
+AGGAATATCACTGGTA	normal (hi-conf)
+AGGAATATCTTTGCTA	normal (hi-conf)
+AGGACGAAGATCCCAT	malignant (hi-conf)
+AGGACGAAGCGTCGAA	ambiguous
+AGGACGAAGTATGAGT	ambiguous
+AGGACGACACGAGGAT	ambiguous
+AGGACGAGTGCGAACA	normal (hi-conf)
+AGGACGAGTTAGGAGC	ambiguous
+AGGACGATCACATCAG	ambiguous
+AGGACTTAGCATCCTA	ambiguous
+AGGACTTCAACGTAAA	malignant (hi-conf)
+AGGACTTCAATAGTGA	ambiguous
+AGGACTTCAGCGACAA	normal (hi-conf)
+AGGACTTTCCACGGGT	ambiguous
+AGGAGGTAGCCTCTCT	ambiguous
+AGGAGGTAGGGTGAGG	ambiguous
+AGGAGGTCAATTGCTG	normal (hi-conf)
+AGGAGGTCACCAGTTA	malignant (hi-conf)
+AGGAGGTCACTAACGT	ambiguous
+AGGAGGTCATCCTCAC	malignant (hi-conf)
+AGGAGGTCATGGAGAC	ambiguous
+AGGAGGTTCCAAGCTA	ambiguous
+AGGAGGTTCCACAGCG	malignant (hi-conf)
+AGGATAAAGATGTAGT	ambiguous
+AGGATAACAATCACGT	normal (hi-conf)
+AGGATAACAGCATGCC	normal (hi-conf)
+AGGATAACATATCTGG	normal (hi-conf)
+AGGATAAGTAACGCGA	normal (hi-conf)
+AGGATCTAGTCAGCGA	ambiguous
+AGGATCTAGTTACTCG	malignant (hi-conf)
+AGGATCTTCAGTCATG	ambiguous
+AGGATCTTCATCGGGC	normal (hi-conf)
+AGGATCTTCTTCTTCC	malignant (hi-conf)
+AGGCATTAGCAGGCAT	ambiguous
+AGGCATTCAAGACAAT	ambiguous
+AGGCATTCACCTGCAG	ambiguous
+AGGCATTCATAGCTGT	malignant (hi-conf)
+AGGCATTGTCTTAGTG	normal (hi-conf)
+AGGCATTTCACTACGA	ambiguous
+AGGCCACAGCTGACAG	ambiguous
+AGGCCACCAATCTCTT	malignant (hi-conf)
+AGGCCACGTCTCGCGA	malignant (hi-conf)
+AGGCCACGTTAGTCGT	ambiguous
+AGGCCACTCCGATGTA	malignant (hi-conf)
+AGGCCACTCCGTGGGT	normal (hi-conf)
+AGGCTGCAGAGGCTGT	ambiguous
+AGGCTGCAGTTCATCG	malignant (hi-conf)
+AGGCTGCCACAACGAG	normal (hi-conf)
+AGGCTGCTCAAGCTTG	ambiguous
+AGGCTGCTCCCAACTC	ambiguous
+AGGCTGCTCTTCCCGA	normal (hi-conf)
+AGGGAGTAGTATGGCG	malignant (hi-conf)
+AGGGAGTCAGTCACGC	ambiguous
+AGGGAGTGTCTATGAC	malignant (hi-conf)
+AGGGAGTGTTGCCGCA	malignant (hi-conf)
+AGGGAGTTCAGCCCAG	malignant (hi-conf)
+AGGGAGTTCCGAGGCT	ambiguous
+AGGGCCTCATGGGATG	normal (hi-conf)
+AGGGCCTGTCACAATC	malignant (hi-conf)
+AGGGCCTGTGCTCTCT	normal (hi-conf)
+AGGGCCTTCCTAGCGG	malignant (hi-conf)
+AGGGCTCAGGCATCAG	normal (hi-conf)
+AGGGCTCAGGGAGTGG	ambiguous
+AGGGCTCCACATGAAA	ambiguous
+AGGGCTCGTGAGACCA	ambiguous
+AGGGCTCGTGTCCGGT	normal (hi-conf)
+AGGGCTCGTTCCGCTT	ambiguous
+AGGGCTCTCAACTACG	ambiguous
+AGGGCTCTCATTTACC	ambiguous
+AGGGCTCTCATTTGTC	normal (hi-conf)
+AGGGTCCAGCAGGGAG	ambiguous
+AGGGTCCAGTGCGACA	malignant (hi-conf)
+AGGGTCCCACTAACGT	normal (hi-conf)
+AGGGTCCCAGTGGGTA	normal (hi-conf)
+AGGGTCCCATGCCGCA	ambiguous
+AGGGTCCCATGTGGCC	malignant (hi-conf)
+AGGGTCCTCATTTGCT	malignant (hi-conf)
+AGGGTGAAGCACGTCC	normal (hi-conf)
+AGGGTGAAGCAGCCTC	normal (hi-conf)
+AGGGTGAAGTGTTCAC	ambiguous
+AGGGTGAGTCCACGCA	ambiguous
+AGGGTGAGTTTAGACC	normal (hi-conf)
+AGGGTGATCACTGAAC	normal (hi-conf)
+AGGGTTTTCCGATCTC	normal (hi-conf)
+AGGGTTTTCGGTGCAC	ambiguous
+AGGTAGGAGAGTGTGC	normal (hi-conf)
+AGGTAGGCAATATCCG	malignant (hi-conf)
+AGGTAGGCAGCCATTA	normal (hi-conf)
+AGGTAGGCATTGTCGA	malignant (hi-conf)
+AGGTAGGTCAAGAGGC	malignant (hi-conf)
+AGGTAGGTCCATGCAA	ambiguous
+AGGTAGGTCCTATTTG	normal (hi-conf)
+AGGTAGGTCGCCTTTG	normal (hi-conf)
+AGGTCATCACAGCCTG	ambiguous
+AGGTCATTCCTAGCCT	ambiguous
+AGGTCATTCGACGAGA	ambiguous
+AGGTCTAAGCCACAAG	ambiguous
+AGGTCTAAGCGTGTTT	ambiguous
+AGGTCTAAGCTGGTGA	malignant (hi-conf)
+AGGTCTACAACCACGC	normal (hi-conf)
+AGGTCTATCCACCTCA	normal (hi-conf)
+AGGTCTATCCTCAGAA	malignant (hi-conf)
+AGGTGTTCACGCCAGT	malignant (hi-conf)
+AGGTGTTGTTTGAACC	normal (hi-conf)
+AGGTTACCACAAATGA	malignant (hi-conf)
+AGGTTACCAGTAGTTC	ambiguous
+AGGTTACCATATGGCT	ambiguous
+AGGTTACCATGTACGT	normal (hi-conf)
+AGGTTACTCAGGGTAG	malignant (hi-conf)
+AGGTTACTCTAAGCGT	normal (hi-conf)
+AGGTTGTCATCTTCGC	normal (hi-conf)
+AGGTTGTGTACCGGAA	malignant (hi-conf)
+AGGTTGTGTATACAGA	ambiguous
+AGGTTGTGTGGAACCA	normal (hi-conf)
+AGGTTGTGTGTCATCA	normal (hi-conf)
+AGTAACCAGCCTCCAG	normal (hi-conf)
+AGTAACCAGGCCTAAG	ambiguous
+AGTAACCAGTCGCCCA	normal (hi-conf)
+AGTAACCGTCTACAGT	normal (hi-conf)
+AGTAACCTCTGGGATT	normal (hi-conf)
+AGTACCAAGCTTCATG	normal (hi-conf)
+AGTACCAAGGGCTTCC	malignant (hi-conf)
+AGTACCAAGTTGCTCA	malignant (hi-conf)
+AGTACCACATTGGATC	malignant (hi-conf)
+AGTACCATCAACCTTT	ambiguous
+AGTACTGTCCACAAGT	ambiguous
+AGTACTGTCGTGACTA	malignant (hi-conf)
+AGTAGCTCAATTGTGC	normal (hi-conf)
+AGTAGCTCACTAACGT	malignant (hi-conf)
+AGTAGCTCATCGGATT	malignant (hi-conf)
+AGTAGCTTCTAAACGC	ambiguous
+AGTAGCTTCTGGGATT	normal (hi-conf)
+AGTAGTCAGACTACCT	malignant (hi-conf)
+AGTAGTCAGATCCTAC	malignant (hi-conf)
+AGTAGTCCAACCCTAA	ambiguous
+AGTAGTCCAATAACGA	normal (hi-conf)
+AGTAGTCCAATTGCAC	ambiguous
+AGTAGTCCACTATGTG	malignant (hi-conf)
+AGTAGTCCATTGGATC	normal (hi-conf)
+AGTAGTCGTTCTCGCT	ambiguous
+AGTCAACAGAGGACTC	ambiguous
+AGTCAACAGAGTTGAT	malignant (hi-conf)
+AGTCAACCACCCAAGC	ambiguous
+AGTCAACCAGGACAGT	normal (hi-conf)
+AGTCAACCATCTAACG	malignant (hi-conf)
+AGTCAACTCGTCTACC	normal (hi-conf)
+AGTCAACTCTGGTGGC	normal (hi-conf)
+AGTCAACTCTGTGCGG	malignant (hi-conf)
+AGTCACAAGACATGCG	ambiguous
+AGTCACAAGGTTACAA	ambiguous
+AGTCACAGTAATCAGA	normal (hi-conf)
+AGTCACAGTCGTAATC	normal (hi-conf)
+AGTCACAGTGTCTTGA	ambiguous
+AGTCACAGTTGTTTGG	malignant (hi-conf)
+AGTCACATCGTCCTTG	normal (hi-conf)
+AGTCATGAGAGAACCC	malignant (hi-conf)
+AGTCATGGTACCCGAC	malignant (hi-conf)
+AGTCATGTCCATGATG	ambiguous
+AGTCATGTCCCAACTC	normal (hi-conf)
+AGTCATGTCCTCTCTT	malignant (hi-conf)
+AGTCATGTCGATCCCT	normal (hi-conf)
+AGTCATGTCGGTCATA	normal (hi-conf)
+AGTCATGTCTTCTCAA	malignant (hi-conf)
+AGTCTCCAGCATCAGG	ambiguous
+AGTCTCCCAAATCCCA	malignant (hi-conf)
+AGTCTCCCAGGAGACT	malignant (hi-conf)
+AGTCTCCCATCCGTGG	malignant (hi-conf)
+AGTCTCCGTACTGCGC	malignant (hi-conf)
+AGTGACTGTTCCACAA	ambiguous
+AGTGACTTCAAACTGC	ambiguous
+AGTGATCCATGCAGCC	malignant (hi-conf)
+AGTGATCGTCCTGAAT	normal (hi-conf)
+AGTGATCTCACCTGTC	normal (hi-conf)
+AGTGATCTCGAGTTGT	malignant (hi-conf)
+AGTGATCTCTGGACTA	normal (hi-conf)
+AGTGCCGCAAAGCTAA	ambiguous
+AGTGCCGCACAATGAA	malignant (hi-conf)
+AGTGCCGCAGCTACCG	malignant (hi-conf)
+AGTGCCGGTGTTCAGT	ambiguous
+AGTGCCGTCAGCGCAC	malignant (hi-conf)
+AGTGCCGTCTGTTCAT	ambiguous
+AGTGTTGAGCGATGAC	ambiguous
+AGTGTTGCAAGAGTAT	normal (hi-conf)
+AGTGTTGCAGTAGATA	malignant (hi-conf)
+AGTGTTGGTCCATACA	ambiguous
+AGTTAGCAGCTGGCCT	malignant (hi-conf)
+AGTTAGCAGGCTTTCA	ambiguous
+AGTTAGCGTCGAGCTC	normal (hi-conf)
+AGTTAGCTCTGTCCGT	normal (hi-conf)
+AGTTCCCAGGATCACG	ambiguous
+AGTTCCCAGGTAATCA	normal (hi-conf)
+AGTTCCCGTGTGAGCA	ambiguous
+AGTTCCCTCCAGCTCT	malignant (hi-conf)
+AGTTCCCTCTACAGGT	ambiguous
+AGTTCGAAGTATTCCG	malignant (hi-conf)
+AGTTCGACAGCGTGAA	ambiguous
+AGTTCGACATGGTGGA	normal (hi-conf)
+AGTTCGAGTCAGCGTC	normal (hi-conf)
+AGTTCGAGTCCTCCAT	ambiguous
+AGTTCGATCCTAGCGG	normal (hi-conf)
+AGTTCGATCTGCGGCA	normal (hi-conf)
+ATACCGAAGCCGCTTG	normal (hi-conf)
+ATACCGAAGCTGACTT	normal (hi-conf)
+ATACCGAAGTCATGCT	ambiguous
+ATACCGAGTGTATTGC	normal (hi-conf)
+ATACCGAGTTCTCTAT	malignant (hi-conf)
+ATACCGATCACCCTCA	ambiguous
+ATACCGATCCAGTACA	normal (hi-conf)
+ATACCTTGTGACAGCA	ambiguous
+ATACCTTTCAGCATTG	ambiguous
+ATACCTTTCCCATAAG	malignant (hi-conf)
+ATACCTTTCTGAGAGG	ambiguous
+ATACTTCAGCATTTCG	ambiguous
+ATACTTCAGCGTTACT	normal (hi-conf)
+ATACTTCCAAGGTCAG	ambiguous
+ATACTTCGTAAGGTCG	normal (hi-conf)
+ATACTTCTCACTGTTT	ambiguous
+ATACTTCTCAGGAGAC	malignant (hi-conf)
+ATACTTCTCCCGATCT	normal (hi-conf)
+ATAGACCAGGGTGAGG	normal (hi-conf)
+ATAGACCCACACCGCA	malignant (hi-conf)
+ATAGACCCAGTGAGCA	ambiguous
+ATAGACCGTACGACTT	ambiguous
+ATAGACCTCTACCTTA	malignant (hi-conf)
+ATAGACCTCTGCGAGC	malignant (hi-conf)
+ATAGAGAAGCCTCTTC	malignant (hi-conf)
+ATAGAGAAGCTGTTAC	normal (hi-conf)
+ATAGAGACAATCTGCA	malignant (hi-conf)
+ATAGAGACACAACGTT	normal (hi-conf)
+ATAGAGAGTATGTCCA	malignant (hi-conf)
+ATAGAGAGTTACCCTC	normal (hi-conf)
+ATAGAGATCGGTTAGT	ambiguous
+ATAGAGATCGTTCGCT	normal (hi-conf)
+ATAGGCTCACGGTGTC	ambiguous
+ATAGGCTGTTGAGAGC	ambiguous
+ATAGGCTTCTATCCAT	normal (hi-conf)
+ATATCCTCAGGACTAG	normal (hi-conf)
+ATATCCTCAGGATGAC	normal (hi-conf)
+ATATCCTCATGCCGGT	malignant (hi-conf)
+ATCACAGCAGACCAAG	ambiguous
+ATCACAGCAGGCTACC	ambiguous
+ATCACAGGTAGTAAGT	ambiguous
+ATCACAGGTTGCATCA	normal (hi-conf)
+ATCACGAAGAGTCCGA	ambiguous
+ATCACGAAGATTTGCC	malignant (hi-conf)
+ATCACGACACCTTCGT	malignant (hi-conf)
+ATCACGAGTAGCCAGA	normal (hi-conf)
+ATCACGAGTAGCTGCC	normal (hi-conf)
+ATCACGAGTATCGCGC	normal (hi-conf)
+ATCACGATCCATTTAC	malignant (hi-conf)
+ATCACGATCGAGTCCG	normal (hi-conf)
+ATCACTTAGCCATCCG	normal (hi-conf)
+ATCACTTAGTCTGGAG	ambiguous
+ATCACTTTCCATAAGC	malignant (hi-conf)
+ATCACTTTCGAGAAGC	ambiguous
+ATCAGGTAGGAAGTGA	ambiguous
+ATCAGGTCACTTACAG	ambiguous
+ATCAGGTGTCGTTGCG	malignant (hi-conf)
+ATCAGGTTCTTCACAT	malignant (hi-conf)
+ATCATTCAGAACAAGG	normal (hi-conf)
+ATCATTCCAGACACCC	normal (hi-conf)
+ATCCACCAGACGAGCT	ambiguous
+ATCCACCAGACGGATC	ambiguous
+ATCCACCAGAGAGGGC	ambiguous
+ATCCACCAGCCATGCC	ambiguous
+ATCCACCCACTTGTGA	normal (hi-conf)
+ATCCACCGTAACACGG	normal (hi-conf)
+ATCCACCGTCTCACGG	normal (hi-conf)
+ATCCATTAGTTGAAAC	normal (hi-conf)
+ATCCATTCAATAGGAT	ambiguous
+ATCCATTGTCTCACAA	normal (hi-conf)
+ATCCATTTCACTGATG	malignant (hi-conf)
+ATCCATTTCTCCCATG	ambiguous
+ATCCCTGAGAAGAGCA	ambiguous
+ATCCCTGAGCAAGTGC	ambiguous
+ATCCCTGAGCCGGAAT	normal (hi-conf)
+ATCCCTGAGGCCCAAA	malignant (hi-conf)
+ATCCCTGCAGCTGAAG	malignant (hi-conf)
+ATCCCTGCATGAATCC	ambiguous
+ATCCCTGGTCGGTGTC	ambiguous
+ATCCCTGGTGATTCAC	ambiguous
+ATCCCTGTCTATACTC	ambiguous
+ATCCCTGTCTGGTCAA	ambiguous
+ATCCGTCAGCGTCTGC	malignant (hi-conf)
+ATCCGTCCAACCCTCT	ambiguous
+ATCCGTCCAAGACGAC	ambiguous
+ATCCGTCCAGCACAAG	ambiguous
+ATCCGTCGTAGTCTTG	normal (hi-conf)
+ATCCGTCTCCGTAGGC	ambiguous
+ATCCGTCTCGACGCTG	malignant (hi-conf)
+ATCCTATAGAATCGTA	ambiguous
+ATCCTATAGCCTGTCG	ambiguous
+ATCCTATAGGCGATAC	normal (hi-conf)
+ATCCTATAGGTTGAGC	ambiguous
+ATCCTATCACGCAGTC	ambiguous
+ATCCTATGTATGAGAT	malignant (hi-conf)
+ATCCTATGTTGCTCCT	normal (hi-conf)
+ATCGATGAGGCCTTGC	malignant (hi-conf)
+ATCGATGCAGTTGTTG	ambiguous
+ATCGATGCATGGGCAA	ambiguous
+ATCGCCTAGCTGTTCA	malignant (hi-conf)
+ATCGCCTCAGTTTCAG	ambiguous
+ATCGCCTTCCAAATGC	ambiguous
+ATCGCCTTCCAACCAA	ambiguous
+ATCGGATAGATAGTGT	normal (hi-conf)
+ATCGGATAGCCTTTGA	normal (hi-conf)
+ATCGGATAGTTACGAA	ambiguous
+ATCGGATCAAGGTCTT	normal (hi-conf)
+ATCGGATCAGTTTCGA	malignant (hi-conf)
+ATCGGCGAGAGGGTAA	normal (hi-conf)
+ATCGGCGAGGAAAGGT	malignant (hi-conf)
+ATCGGCGAGGAGACCT	normal (hi-conf)
+ATCGGCGCACTTACAG	ambiguous
+ATCGGCGCATCGGCCA	malignant (hi-conf)
+ATCGGCGGTTCAGTAC	ambiguous
+ATCGGCGTCGCACGAC	ambiguous
+ATCGTAGAGACATCAA	malignant (hi-conf)
+ATCGTAGCACATCCCT	malignant (hi-conf)
+ATCGTAGCAGGAACCA	ambiguous
+ATCGTAGCATCTAGAC	malignant (hi-conf)
+ATCGTAGGTCCACAGC	malignant (hi-conf)
+ATCGTAGGTGACAGCA	normal (hi-conf)
+ATCGTAGGTTATGTCG	malignant (hi-conf)
+ATCGTAGTCTCAACGA	ambiguous
+ATCGTAGTCTGCGAGC	normal (hi-conf)
+ATCGTCCAGGCCCAAA	ambiguous
+ATCGTCCCACTTGACA	normal (hi-conf)
+ATCGTCCGTACGTGAG	ambiguous
+ATCGTCCGTCTGATCA	normal (hi-conf)
+ATCGTCCTCTACTGCC	ambiguous
+ATCGTGAAGAGAACCC	malignant (hi-conf)
+ATCGTGAGTACTGCCG	malignant (hi-conf)
+ATCGTGATCAGGTAAA	malignant (hi-conf)
+ATCGTGATCCCTATTA	ambiguous
+ATCTCTAAGAGGTGCT	malignant (hi-conf)
+ATCTCTAGTCCATAGT	malignant (hi-conf)
+ATCTTCAAGAAGTCTA	malignant (hi-conf)
+ATCTTCAGTTCGGACC	normal (hi-conf)
+ATCTTCATCCATTGGA	normal (hi-conf)
+ATGAAAGCACATGTTG	ambiguous
+ATGAAAGGTCAAATCC	ambiguous
+ATGAAAGGTGGCTTGC	ambiguous
+ATGACCAAGTGCTCAT	ambiguous
+ATGACCAGTCAACATC	normal (hi-conf)
+ATGACCATCCTGGGTG	normal (hi-conf)
+ATGAGGGCAAACGTGG	ambiguous
+ATGAGGGCACAGAGCA	ambiguous
+ATGAGGGCACCGGTCA	malignant (hi-conf)
+ATGAGGGCATAAGCAA	ambiguous
+ATGAGGGGTGATGAAT	normal (hi-conf)
+ATGAGGGTCACCATCC	normal (hi-conf)
+ATGAGTCCAGTTAGGG	ambiguous
+ATGAGTCCATGTGTCA	normal (hi-conf)
+ATGAGTCTCAGTGTCA	malignant (hi-conf)
+ATGATCGAGGGACCAT	normal (hi-conf)
+ATGATCGCAACCACAT	ambiguous
+ATGATCGCACAACCGC	ambiguous
+ATGATCGCACAATTCG	ambiguous
+ATGATCGGTCAGGAGT	ambiguous
+ATGATCGGTGAGTAAT	malignant (hi-conf)
+ATGATCGGTGCAGATG	normal (hi-conf)
+ATGATCGGTGTCCGGT	malignant (hi-conf)
+ATGCATGAGGGTCTTT	normal (hi-conf)
+ATGCATGCAGCAGATG	normal (hi-conf)
+ATGCATGCATCCTTGC	ambiguous
+ATGCATGCATGTAACC	malignant (hi-conf)
+ATGCCTCCAGCACAAG	normal (hi-conf)
+ATGCCTCGTATTGCCA	normal (hi-conf)
+ATGCCTCGTCAAAGCG	ambiguous
+ATGCCTCTCGACGCTG	normal (hi-conf)
+ATGCCTCTCTACCACC	malignant (hi-conf)
+ATGCCTCTCTCGCGTT	malignant (hi-conf)
+ATGCGATAGAACGCGT	ambiguous
+ATGCGATAGAAGGGAT	normal (hi-conf)
+ATGCGATAGGCGTTGA	ambiguous
+ATGCGATCAATTGCCA	normal (hi-conf)
+ATGCGATTCCATTTAC	normal (hi-conf)
+ATGGAGGAGCGCCTTG	malignant (hi-conf)
+ATGGAGGAGTAATTGG	normal (hi-conf)
+ATGGAGGCATGGTGGA	malignant (hi-conf)
+ATGGATCAGATGGCGT	ambiguous
+ATGGATCAGCAGGCAT	malignant (hi-conf)
+ATGGATCAGGCAGGGA	ambiguous
+ATGGATCCACTCACTC	malignant (hi-conf)
+ATGGATCCATGAATAG	malignant (hi-conf)
+ATGGATCGTCTTGCTC	malignant (hi-conf)
+ATGGATCGTTGTAAAG	normal (hi-conf)
+ATGGATCTCAATCGGT	ambiguous
+ATGGATCTCTTGGTCC	ambiguous
+ATGGGAGAGAGGCCAT	normal (hi-conf)
+ATGGGAGAGGATACCG	normal (hi-conf)
+ATGGGAGAGGTCGACA	malignant (hi-conf)
+ATGGGAGGTCATCTAG	malignant (hi-conf)
+ATGGGTTAGTGGATTA	ambiguous
+ATGGGTTCAATCACGT	malignant (hi-conf)
+ATGGGTTGTAGCGTCC	malignant (hi-conf)
+ATGGGTTGTAGCTGTT	ambiguous
+ATGGGTTTCGCCGAGT	ambiguous
+ATGGTTGAGTACCGGA	ambiguous
+ATGGTTGCAAATGCGG	malignant (hi-conf)
+ATGGTTGCATCCGGCA	ambiguous
+ATGGTTGGTCAAAGTA	ambiguous
+ATGGTTGGTGACTAAA	normal (hi-conf)
+ATGGTTGGTTCTTCAT	ambiguous
+ATGGTTGTCACTTGGA	ambiguous
+ATGGTTGTCCCAGTGG	normal (hi-conf)
+ATGGTTGTCGCTACGG	malignant (hi-conf)
+ATGGTTGTCGGTTGTA	malignant (hi-conf)
+ATGTCCCAGTAGCTCT	ambiguous
+ATGTCCCCACAGAGCA	ambiguous
+ATGTCCCCACTACTTT	ambiguous
+ATGTCCCGTCTTCAAG	ambiguous
+ATGTCCCGTTCTCGCT	malignant (hi-conf)
+ATGTCTTAGCTTCTAG	malignant (hi-conf)
+ATGTCTTAGGATTACA	ambiguous
+ATGTCTTAGGTCTTTG	normal (hi-conf)
+ATGTCTTAGTAGCTCT	ambiguous
+ATGTCTTCACGACGTC	malignant (hi-conf)
+ATGTCTTGTCATCGCG	ambiguous
+ATGTCTTGTGGAACCA	normal (hi-conf)
+ATGTCTTTCCTGGTCT	malignant (hi-conf)
+ATTACCTCAATCTGCA	ambiguous
+ATTACCTGTAACTTCG	malignant (hi-conf)
+ATTACCTGTGCAACGA	ambiguous
+ATTACCTGTTACTCAG	normal (hi-conf)
+ATTACCTTCGCCGTGA	malignant (hi-conf)
+ATTACCTTCTCTCCGA	normal (hi-conf)
+ATTACTCAGCTTCGTA	malignant (hi-conf)
+ATTACTCCAACTCGTA	ambiguous
+ATTACTCCACTGATTG	ambiguous
+ATTACTCTCTACCAGA	normal (hi-conf)
+ATTATCCAGCGCTGCT	malignant (hi-conf)
+ATTATCCCAAGTCATC	ambiguous
+ATTATCCGTCATCGCG	normal (hi-conf)
+ATTATCCGTTCTCGTC	normal (hi-conf)
+ATTATCCTCAGAGCAG	normal (hi-conf)
+ATTATCCTCCGTATGA	ambiguous
+ATTCACTAGACATCCT	normal (hi-conf)
+ATTCACTAGATTAGAC	normal (hi-conf)
+ATTCACTAGTCACAGG	ambiguous
+ATTCACTCAAGAGTTA	ambiguous
+ATTCACTCATAGGAGC	malignant (hi-conf)
+ATTCACTTCCGCAAAT	ambiguous
+ATTCAGGAGGAGACCT	ambiguous
+ATTCAGGCAGGTCAAG	ambiguous
+ATTCAGGCAGTATACC	ambiguous
+ATTCAGGCATGTGGTT	ambiguous
+ATTCAGGGTACATACC	ambiguous
+ATTCAGGGTCACCACG	malignant (hi-conf)
+ATTCAGGGTGAGCAGT	ambiguous
+ATTCAGGGTGATGGCA	malignant (hi-conf)
+ATTCAGGGTTGTTGCA	ambiguous
+ATTCATCAGGCGCTCT	normal (hi-conf)
+ATTCATCAGTTACTCG	malignant (hi-conf)
+ATTCATCCAAGAGCTG	normal (hi-conf)
+ATTCATCCATAATGAG	malignant (hi-conf)
+ATTCATCGTCCGACGT	ambiguous
+ATTCATCTCCAGGACC	normal (hi-conf)
+ATTCATCTCGATTGAC	malignant (hi-conf)
+ATTCCATAGGCTAAAT	malignant (hi-conf)
+ATTCCATAGGCTCCCA	ambiguous
+ATTCCATGTAGTGGCA	ambiguous
+ATTCCATGTATGCTTG	ambiguous
+ATTCCATGTGTGAGCA	normal (hi-conf)
+ATTCCATTCCAAGCAT	normal (hi-conf)
+ATTCCATTCCCAAGCG	ambiguous
+ATTCCATTCTGCTAGA	malignant (hi-conf)
+ATTCCCGAGCACCCAC	malignant (hi-conf)
+ATTCCCGAGGGCAGTT	ambiguous
+ATTCCCGCATTGCCGG	normal (hi-conf)
+ATTCCCGGTACAGCGA	ambiguous
+ATTCCCGGTTGCACGC	malignant (hi-conf)
+ATTCCTACAACACACT	ambiguous
+ATTCCTACAAGTTGGG	normal (hi-conf)
+ATTCCTACAATACAGA	normal (hi-conf)
+ATTCCTACACAGTCGC	ambiguous
+ATTCCTACACTATGTG	malignant (hi-conf)
+ATTCCTACATCTTTCA	ambiguous
+ATTCCTATCCACGTGG	malignant (hi-conf)
+ATTCCTATCTCTTCAA	malignant (hi-conf)
+ATTCGTTAGGCTATCT	ambiguous
+ATTCGTTCAAGAGGTC	ambiguous
+ATTCGTTCAGAGTTGG	ambiguous
+ATTCGTTGTATTGCCA	ambiguous
+ATTCGTTTCTGTACAG	ambiguous
+ATTCTACAGGGCCAAT	malignant (hi-conf)
+ATTCTACCAGCTACAT	ambiguous
+ATTCTACGTATACAGA	ambiguous
+ATTCTACGTTCTCTCG	malignant (hi-conf)
+ATTCTACTCTAAGCCA	ambiguous
+ATTCTACTCTGCGTCT	ambiguous
+ATTCTTGAGCATGCGA	normal (hi-conf)
+ATTCTTGAGCCGTCGT	malignant (hi-conf)
+ATTCTTGCAAATAGCA	malignant (hi-conf)
+ATTCTTGCAACAAGAT	ambiguous
+ATTCTTGCAAGACGAC	normal (hi-conf)
+ATTCTTGCACACCTAA	malignant (hi-conf)
+ATTCTTGCAGTCAGAG	malignant (hi-conf)
+ATTCTTGGTAGCGCCT	malignant (hi-conf)
+ATTCTTGGTGAGTTTC	normal (hi-conf)
+ATTGGGTAGAGATTCA	ambiguous
+ATTGGGTCAAGAATAC	ambiguous
+ATTGGGTCAGCACACC	normal (hi-conf)
+ATTGGGTCAGTAACAA	ambiguous
+ATTGGGTCATATCGGT	normal (hi-conf)
+ATTGGGTTCAGCTCTC	normal (hi-conf)
+ATTGTTCCAAGTCCCG	ambiguous
+ATTGTTCGTCGAGCAA	ambiguous
+ATTTACCAGGGACCAT	malignant (hi-conf)
+ATTTACCAGTCATAGA	ambiguous
+ATTTACCGTAATCAAG	normal (hi-conf)
+ATTTACCGTGCTTATG	normal (hi-conf)
+ATTTACCTCGAGCCTG	malignant (hi-conf)
+ATTTCACAGCTCGAAG	malignant (hi-conf)
+ATTTCACAGGTAATCA	malignant (hi-conf)
+ATTTCACCAGGAGGTT	ambiguous
+ATTTCACGTATTCTCT	ambiguous
+ATTTCACGTCCTGGGT	normal (hi-conf)
+ATTTCACGTCGAGATG	ambiguous
+ATTTCACGTGAGGATC	ambiguous
+ATTTCACGTGTCATTG	normal (hi-conf)
+ATTTCACTCCGTAGTA	ambiguous
+ATTTCACTCGGATAAA	malignant (hi-conf)
+ATTTCTGGTGACTAAA	ambiguous
+ATTTCTGGTGGTCTCG	ambiguous
+ATTTCTGTCGTTTACT	normal (hi-conf)
+CAAAGAACAATTCTTC	ambiguous
+CAAAGAACACGCAGTC	ambiguous
+CAAAGAAGTAGACTGG	ambiguous
+CAAAGAAGTATCATGC	malignant (hi-conf)
+CAAAGAAGTCTCAGGC	normal (hi-conf)
+CAAAGAATCCGTGGGT	ambiguous
+CAAAGAATCTGAGTCA	normal (hi-conf)
+CAACAACAGACTTCCA	normal (hi-conf)
+CAACAACAGCGTCGAA	ambiguous
+CAACAACAGGCTCACC	ambiguous
+CAACAACCAGAGATTA	normal (hi-conf)
+CAACAACCAGCGACAA	normal (hi-conf)
+CAACAACCAGCTCTGG	ambiguous
+CAACAACGTACAAGCG	normal (hi-conf)
+CAACAACGTCGTCAGC	ambiguous
+CAACAACGTGTTCCTC	normal (hi-conf)
+CAACAACTCGCCAGAC	ambiguous
+CAACAGTAGAGAATCT	ambiguous
+CAACAGTAGAGCATTA	normal (hi-conf)
+CAACAGTAGTATGAAC	ambiguous
+CAACAGTCACTACACA	ambiguous
+CAACAGTCACTATCCC	ambiguous
+CAACAGTCAGGAACCA	ambiguous
+CAACAGTCATATCTGG	normal (hi-conf)
+CAACCAAAGAGTGGCT	ambiguous
+CAACCAACAACCTAAC	ambiguous
+CAACCAACAAGGTTGG	malignant (hi-conf)
+CAACCAACACGGTGTC	ambiguous
+CAACCAACATACATCG	malignant (hi-conf)
+CAACCAAGTTAACAGA	ambiguous
+CAACCTCAGATGCTGG	normal (hi-conf)
+CAACCTCAGCAATAGT	malignant (hi-conf)
+CAACCTCAGCTGACAG	malignant (hi-conf)
+CAACCTCAGGTTCCGC	ambiguous
+CAACCTCAGTCATCCA	normal (hi-conf)
+CAACCTCCACATTCTT	ambiguous
+CAACCTCGTATAATGG	ambiguous
+CAACCTCGTCGGTACC	ambiguous
+CAACCTCGTTATTCCT	ambiguous
+CAACCTCTCTATGTGG	normal (hi-conf)
+CAACCTCTCTTACACT	normal (hi-conf)
+CAACGATAGCATCAGG	normal (hi-conf)
+CAACGATAGGGAGGCA	ambiguous
+CAACGATCAATTGCAC	malignant (hi-conf)
+CAACGGCAGACGATAT	ambiguous
+CAACGGCAGCAGATAT	normal (hi-conf)
+CAACGGCAGTCTGCAT	malignant (hi-conf)
+CAACGGCCATCCTCAC	malignant (hi-conf)
+CAACGGCGTGAATGAT	ambiguous
+CAACGGCGTGGCTGCT	malignant (hi-conf)
+CAACGGCGTTGGAGGT	normal (hi-conf)
+CAACGGCTCTGCGGGT	normal (hi-conf)
+CAAGACTAGAAATTGC	ambiguous
+CAAGACTAGAGGTTTA	ambiguous
+CAAGACTAGGATTTAG	malignant (hi-conf)
+CAAGACTAGTTGCCTA	ambiguous
+CAAGACTCAAAGACGC	ambiguous
+CAAGACTGTAGCACGA	normal (hi-conf)
+CAAGACTTCCGGCAAC	ambiguous
+CAAGACTTCGAGCCTG	ambiguous
+CAAGAGGAGATGCCGA	ambiguous
+CAAGAGGCAATGCTCA	ambiguous
+CAAGAGGGTCTTACAG	ambiguous
+CAAGAGGTCTATCGCC	malignant (hi-conf)
+CAAGAGGTCTGCGTCT	normal (hi-conf)
+CAAGAGGTCTTCCACG	ambiguous
+CAAGCTACAGACTGCC	malignant (hi-conf)
+CAAGGGAAGCGAGTCA	normal (hi-conf)
+CAAGGGAGTGAAGCGT	ambiguous
+CAAGGGAGTTGCAAGG	ambiguous
+CAATACGAGCGAGGAG	ambiguous
+CAATACGAGCTCCACG	ambiguous
+CAATACGCAAGTTTGC	ambiguous
+CAATACGCAGGACTAG	ambiguous
+CAATACGGTATGCGGA	malignant (hi-conf)
+CAATACGGTATGGAGC	ambiguous
+CAATACGGTCGTATTG	ambiguous
+CAATACGGTGCAGGAT	normal (hi-conf)
+CAATACGTCGGTCGAC	malignant (hi-conf)
+CAATCGAAGAAGTCAT	ambiguous
+CAATCGACACGCAGTC	ambiguous
+CAATCGAGTAAGATAC	normal (hi-conf)
+CAATCGAGTGCCAAGA	normal (hi-conf)
+CAATCGATCTCAGGCG	ambiguous
+CAATGACAGCAGCCCT	normal (hi-conf)
+CAATGACAGGTGAGCT	malignant (hi-conf)
+CAATGACGTAATACCC	normal (hi-conf)
+CAATGACGTAGGTAGC	ambiguous
+CAATGACGTAGGTGCA	ambiguous
+CAATGACGTGTTAAAG	normal (hi-conf)
+CAATGACTCGAAGCAG	normal (hi-conf)
+CAATTTCAGTGTAGTA	normal (hi-conf)
+CAATTTCCACGTACTA	malignant (hi-conf)
+CAATTTCGTACAACGG	malignant (hi-conf)
+CAATTTCGTAGCTAAA	normal (hi-conf)
+CAATTTCTCCTTGAAG	ambiguous
+CACAACAAGGGCTAAC	ambiguous
+CACAACAGTCTGCATA	malignant (hi-conf)
+CACAACATCAAGTGGG	ambiguous
+CACAACATCAGACTGT	ambiguous
+CACAACATCCTTCACG	normal (hi-conf)
+CACAACATCTAACACG	malignant (hi-conf)
+CACACAACAAGAGGCT	normal (hi-conf)
+CACACAAGTTCCAAAC	ambiguous
+CACACAATCGAAACAA	ambiguous
+CACAGATCAACTGATC	normal (hi-conf)
+CACAGATCAGGTACGA	ambiguous
+CACAGATGTTGCCTAA	normal (hi-conf)
+CACAGATTCTAACGGT	ambiguous
+CACAGGCAGATAGGGA	ambiguous
+CACAGGCAGATCCCAT	normal (hi-conf)
+CACAGGCAGCGGTAAC	ambiguous
+CACAGGCAGCTGGTGA	malignant (hi-conf)
+CACAGGCAGGGTTAGC	malignant (hi-conf)
+CACAGGCAGTAAACGT	normal (hi-conf)
+CACAGGCCAGTTCCAA	malignant (hi-conf)
+CACAGGCCATTAGGAA	ambiguous
+CACAGGCTCGCGTCGA	ambiguous
+CACATGACAAATACAG	malignant (hi-conf)
+CACATGAGTTCAAGGG	ambiguous
+CACATGAGTTCTTCAT	malignant (hi-conf)
+CACATGATCCGTGGTG	ambiguous
+CACCAAACAAGACCGA	ambiguous
+CACCAAAGTCCCAAAT	malignant (hi-conf)
+CACCGTTAGAAGCCTG	malignant (hi-conf)
+CACCGTTAGGAAAGGT	malignant (hi-conf)
+CACCGTTCATAGGTTC	malignant (hi-conf)
+CACCGTTGTGTGTGTT	ambiguous
+CACCGTTTCAAACGAA	normal (hi-conf)
+CACCGTTTCACTAGCA	normal (hi-conf)
+CACCGTTTCCGTACGG	ambiguous
+CACGAATAGCTAAGTA	malignant (hi-conf)
+CACGAATAGCTTCATG	malignant (hi-conf)
+CACGAATCAATTTCGG	normal (hi-conf)
+CACGAATGTGCCCTTT	normal (hi-conf)
+CACGAATGTTTGCAGT	ambiguous
+CACGAATTCTACGGGC	normal (hi-conf)
+CACGGGTAGCGCAATG	ambiguous
+CACGGGTAGGTAATCA	ambiguous
+CACGGGTTCCAGGACC	malignant (hi-conf)
+CACGTGGCATGCCGGT	ambiguous
+CACGTGGTCCAGTGCG	ambiguous
+CACGTGGTCGCAGATT	normal (hi-conf)
+CACGTTCAGACAGTCG	normal (hi-conf)
+CACGTTCAGAGTTGTA	malignant (hi-conf)
+CACGTTCAGGTGGCTA	malignant (hi-conf)
+CACGTTCGTAGTCTGT	malignant (hi-conf)
+CACGTTCTCATGCAGT	ambiguous
+CACGTTCTCTCCCATG	ambiguous
+CACTAAGGTCACTTAG	ambiguous
+CACTAAGTCGTGGAAG	malignant (hi-conf)
+CACTGAAAGCTACTAC	malignant (hi-conf)
+CACTGAAAGGTGCCAA	ambiguous
+CACTGAACAGCGTATT	ambiguous
+CACTGAATCGCAGTCG	normal (hi-conf)
+CACTGAATCGGCATAT	malignant (hi-conf)
+CACTGGGAGCAAACAT	ambiguous
+CACTGGGAGCTGAGTG	normal (hi-conf)
+CACTGGGCATGTAACC	malignant (hi-conf)
+CACTGGGGTACGATGG	ambiguous
+CACTGGGGTCACTCAA	ambiguous
+CACTGGGGTGTCATCA	malignant (hi-conf)
+CACTGGGTCCAAGAGG	normal (hi-conf)
+CACTGGGTCCGCTGTT	ambiguous
+CACTGGGTCGCCTTTG	ambiguous
+CACTGTCCAACCGGAA	ambiguous
+CACTGTCCAATAGAGT	ambiguous
+CACTGTCCACTCCACT	ambiguous
+CACTGTCGTCGCATGC	normal (hi-conf)
+CACTGTCTCGTTGTAG	normal (hi-conf)
+CACTTCGGTATCTTCT	malignant (hi-conf)
+CACTTCGTCCTATTGT	malignant (hi-conf)
+CAGAGCCAGACTACGG	normal (hi-conf)
+CAGAGCCAGATACATG	malignant (hi-conf)
+CAGAGCCGTAGGTCAG	ambiguous
+CAGAGCCGTATGATCC	ambiguous
+CAGAGCCTCCTACCAC	ambiguous
+CAGATACAGCAAGTGC	malignant (hi-conf)
+CAGATCAAGAATTCAG	ambiguous
+CAGATCAAGAGTTGAT	malignant (hi-conf)
+CAGATCAAGATCGCTT	normal (hi-conf)
+CAGATCAAGCACCTGC	normal (hi-conf)
+CAGATCAAGGTAAGTT	ambiguous
+CAGATCACAATAAGGT	ambiguous
+CAGATCACACTACAGT	normal (hi-conf)
+CAGATTGGTCTTTCTA	ambiguous
+CAGATTGTCCATGAGT	malignant (hi-conf)
+CAGATTGTCCATTCAT	ambiguous
+CAGATTGTCCTTCAGC	normal (hi-conf)
+CAGCAATAGTTTAGGA	malignant (hi-conf)
+CAGCAATTCGACATAC	normal (hi-conf)
+CAGCACGTCTTACACT	ambiguous
+CAGCAGCAGGCGAAGG	ambiguous
+CAGCAGCGTTGTATGC	malignant (hi-conf)
+CAGCAGCTCGAACGCC	ambiguous
+CAGCCAGAGACTGAGC	ambiguous
+CAGCCAGCACCCTGTT	ambiguous
+CAGCCAGTCATTGGTG	malignant (hi-conf)
+CAGCGTGCACACAGCC	ambiguous
+CAGCGTGGTGTACGCC	normal (hi-conf)
+CAGCGTGTCAACTGAC	normal (hi-conf)
+CAGCGTGTCCACCTGT	normal (hi-conf)
+CAGCGTGTCGACGCTG	ambiguous
+CAGGCCAAGGTTATAG	ambiguous
+CAGGCCACACCAGTTA	normal (hi-conf)
+CAGGCCAGTGAGGCAT	normal (hi-conf)
+CAGGCCATCCATACTT	malignant (hi-conf)
+CAGGCCATCGTAACTG	normal (hi-conf)
+CAGGGCTAGACAGCGT	ambiguous
+CAGGGCTAGATCACTC	normal (hi-conf)
+CAGGGCTAGATGCTAA	malignant (hi-conf)
+CAGGGCTCATGCACTA	malignant (hi-conf)
+CAGGGCTGTTTCTTAC	ambiguous
+CAGGGCTTCCATAGAC	ambiguous
+CAGGGCTTCCGATGTA	ambiguous
+CAGGGCTTCGAACACT	ambiguous
+CAGGTATAGCCATTCA	ambiguous
+CAGGTATAGCTATCCA	ambiguous
+CAGGTATCACTAACCA	normal (hi-conf)
+CAGGTATGTGCGGCTT	ambiguous
+CAGGTATGTTCCGCAG	malignant (hi-conf)
+CAGGTATTCGCATTAG	malignant (hi-conf)
+CAGGTATTCTAAACGC	normal (hi-conf)
+CAGTGCGAGAGTTGCG	malignant (hi-conf)
+CAGTGCGAGCTGTACT	normal (hi-conf)
+CAGTGCGAGTACAGAT	malignant (hi-conf)
+CAGTGCGCAAACAGGC	ambiguous
+CAGTGCGCACAACGTT	ambiguous
+CAGTGCGCATCCTAAG	normal (hi-conf)
+CAGTGCGGTCATGGCC	ambiguous
+CAGTGCGTCATGCATG	normal (hi-conf)
+CAGTGCGTCCACGGAC	ambiguous
+CAGTGCGTCCACGTAA	ambiguous
+CAGTTAGAGAGTTGCG	ambiguous
+CAGTTAGCATGCAGGA	ambiguous
+CAGTTAGTCAGTCTTT	malignant (hi-conf)
+CAGTTAGTCCACAGGC	ambiguous
+CAGTTCCAGACCATAA	normal (hi-conf)
+CAGTTCCAGCGCACAA	normal (hi-conf)
+CAGTTCCCACGACGCT	ambiguous
+CAGTTCCCAGATTAAG	malignant (hi-conf)
+CAGTTCCCATCGGTTA	ambiguous
+CAGTTCCGTCGTTTCC	malignant (hi-conf)
+CATAAGCCACTGAGTT	malignant (hi-conf)
+CATAAGCCAGAGATGC	normal (hi-conf)
+CATAAGCTCGTGGCGT	normal (hi-conf)
+CATAAGCTCGTGTTCC	normal (hi-conf)
+CATACAGGTGCTGCAC	normal (hi-conf)
+CATACCCAGAGAGTTT	ambiguous
+CATACCCAGGACTGGT	malignant (hi-conf)
+CATACCCAGGCAGCTA	malignant (hi-conf)
+CATACTTAGAATCGAT	ambiguous
+CATACTTAGTGACCTT	normal (hi-conf)
+CATACTTCACGAAAGC	malignant (hi-conf)
+CATACTTCATTGGCAT	malignant (hi-conf)
+CATACTTGTGTTACTG	ambiguous
+CATACTTTCCCTAGGG	malignant (hi-conf)
+CATACTTTCCTTCGAC	ambiguous
+CATACTTTCGGACTGC	ambiguous
+CATAGACAGGTCCTGC	ambiguous
+CATAGACAGTCTGGTT	normal (hi-conf)
+CATCAAGAGAATTGCA	normal (hi-conf)
+CATCCACAGCGGTAAC	normal (hi-conf)
+CATCCACAGGTCCCGT	ambiguous
+CATCCACCACGTAGAG	ambiguous
+CATCCACCATCGTCCT	normal (hi-conf)
+CATCCACGTGCTCCGA	ambiguous
+CATCCACTCATGAGAA	ambiguous
+CATCCACTCGAATGCT	ambiguous
+CATCCCAAGCGGGTAT	ambiguous
+CATCCCAAGTCATGAA	ambiguous
+CATCCCACATGCCGGT	ambiguous
+CATCCCAGTGGCTAGA	normal (hi-conf)
+CATCCCATCATGCATG	malignant (hi-conf)
+CATCCGTAGCTAGTTC	ambiguous
+CATCCGTAGTAATACG	ambiguous
+CATCCGTAGTGAGTGC	malignant (hi-conf)
+CATCCGTCACGGAAGT	malignant (hi-conf)
+CATCCGTTCACCTCAC	ambiguous
+CATCCGTTCCTCAGAA	ambiguous
+CATCCGTTCGCCATAA	ambiguous
+CATCGCTAGGGCCTCT	ambiguous
+CATCGCTAGTACCGGA	ambiguous
+CATCGCTGTAGGTAGC	ambiguous
+CATCGCTGTGCATACT	normal (hi-conf)
+CATCGCTGTTCTAACG	normal (hi-conf)
+CATCGCTTCGCCGAGT	ambiguous
+CATCGCTTCTTCTAAC	normal (hi-conf)
+CATCGCTTCTTGCAGA	normal (hi-conf)
+CATCGGGAGACGTCGA	normal (hi-conf)
+CATCGGGAGCCTGCCA	malignant (hi-conf)
+CATCGGGAGTCGAAAT	ambiguous
+CATCGGGCACGTCGTG	normal (hi-conf)
+CATCGGGCATAATCCG	ambiguous
+CATCGGGGTGTCCGGT	malignant (hi-conf)
+CATCGTCCACACCTAA	normal (hi-conf)
+CATCGTCGTACGATTC	normal (hi-conf)
+CATCGTCGTCCAGCGT	ambiguous
+CATCGTCTCCTTTAGT	ambiguous
+CATCGTCTCGACGCTG	ambiguous
+CATCGTCTCGTGCGAC	normal (hi-conf)
+CATGAGTAGAGAAGGT	ambiguous
+CATGAGTAGGGTGAAA	malignant (hi-conf)
+CATGAGTCACGAGGAT	ambiguous
+CATGAGTCATACTGTG	malignant (hi-conf)
+CATGAGTGTCTGCAAT	normal (hi-conf)
+CATGAGTGTGGTAATA	malignant (hi-conf)
+CATGAGTTCACTGATG	ambiguous
+CATGAGTTCGCTTTAT	ambiguous
+CATGCAAAGCACGTCC	ambiguous
+CATGCAAAGGAATGTT	normal (hi-conf)
+CATGCAAAGTCAGCGA	ambiguous
+CATGCAACAACGTTAC	ambiguous
+CATGCAACACATTCTT	normal (hi-conf)
+CATGCCTCAGCAGAAC	malignant (hi-conf)
+CATGCCTCATGGCTGC	ambiguous
+CATGCCTGTCGGTGTC	malignant (hi-conf)
+CATGCCTGTTCAATCG	ambiguous
+CATGCCTGTTTAGACC	normal (hi-conf)
+CATGCCTGTTTGTTCT	ambiguous
+CATGCCTTCCTTCTGG	ambiguous
+CATGCCTTCGCGTGCA	normal (hi-conf)
+CATGCGGAGGTCCCTG	malignant (hi-conf)
+CATGCGGCAGACACAG	normal (hi-conf)
+CATGCGGCAGGTCAGA	normal (hi-conf)
+CATGCGGCATGTGACT	ambiguous
+CATGCGGGTTTCGTAG	normal (hi-conf)
+CATGCGGTCGTGGCGT	normal (hi-conf)
+CATGCTCCACGTGTGC	malignant (hi-conf)
+CATGCTCGTCGAGTGA	normal (hi-conf)
+CATGCTCTCATGGAGG	malignant (hi-conf)
+CATGGATAGAGATGCC	malignant (hi-conf)
+CATGGATCACATGGTT	ambiguous
+CATGGATCAGATTTCG	malignant (hi-conf)
+CATGGATCAGGTGACA	normal (hi-conf)
+CATGGATCATTGCCTC	normal (hi-conf)
+CATGGATGTAGATCGG	ambiguous
+CATGGATGTCCAGAAG	ambiguous
+CATGGATTCCACGGAC	normal (hi-conf)
+CATGGATTCTCCCTAG	normal (hi-conf)
+CATGGTATCAAATGAG	normal (hi-conf)
+CATGGTATCAAGCCTA	normal (hi-conf)
+CATGGTATCCTTTGAT	ambiguous
+CATGGTATCGAATGCT	normal (hi-conf)
+CATTCATAGGCGACAT	ambiguous
+CATTCATCAAAGCACG	normal (hi-conf)
+CATTCATCAGCCGTTG	normal (hi-conf)
+CATTCATCATATACCG	normal (hi-conf)
+CATTCATGTCCCGGTA	malignant (hi-conf)
+CATTCATGTGGGTATG	malignant (hi-conf)
+CATTCATTCAGACATC	malignant (hi-conf)
+CATTCATTCGGAATGG	normal (hi-conf)
+CATTCCGAGACTCTAC	ambiguous
+CATTCCGAGATACCAA	ambiguous
+CATTCCGCACCAGCTG	ambiguous
+CATTCCGCACCGGAAA	ambiguous
+CATTCCGGTATTCTCT	malignant (hi-conf)
+CATTCCGTCAACTGAC	normal (hi-conf)
+CATTCCGTCTAGGCAT	malignant (hi-conf)
+CATTCTAGTGACTCGC	normal (hi-conf)
+CATTCTATCACCCTCA	normal (hi-conf)
+CATTCTATCAGCGCAC	normal (hi-conf)
+CATTCTATCATTCACT	malignant (hi-conf)
+CATTCTATCTTCGATT	ambiguous
+CATTGAGAGGGCAGTT	ambiguous
+CATTGAGCACTCCACT	malignant (hi-conf)
+CATTGAGTCAAATGCC	malignant (hi-conf)
+CATTGAGTCGAGTCCG	malignant (hi-conf)
+CATTGCCAGCTGGAGT	ambiguous
+CATTGCCCAAGGACAC	normal (hi-conf)
+CATTGCCGTGACACAG	normal (hi-conf)
+CATTGCCGTGTAAACA	ambiguous
+CATTGCCTCATGAAAG	ambiguous
+CATTGTTAGAACCCGA	malignant (hi-conf)
+CATTGTTAGATGGTAT	normal (hi-conf)
+CATTTCAAGCCAACCC	normal (hi-conf)
+CATTTCAAGGCCACCT	ambiguous
+CATTTCACATAACGGG	ambiguous
+CATTTCAGTCTGTGTA	ambiguous
+CATTTCAGTGAGATTA	malignant (hi-conf)
+CATTTCATCAGCATTG	normal (hi-conf)
+CCAAGCGAGTGGCAGT	ambiguous
+CCAAGCGCAATCGCCG	malignant (hi-conf)
+CCAAGCGGTATCATGC	ambiguous
+CCAAGCGTCTCGCCTA	normal (hi-conf)
+CCAATGACAATCGCAT	malignant (hi-conf)
+CCAATGACAGAAGTGC	ambiguous
+CCAATGACAGCGAGTA	normal (hi-conf)
+CCAATGACATCGGATT	ambiguous
+CCAATGAGTATCGAAA	ambiguous
+CCAATGATCCACGTCT	ambiguous
+CCAATGATCCGTTGGG	malignant (hi-conf)
+CCAATGATCTATTCGT	malignant (hi-conf)
+CCAATTTAGAATCGCG	normal (hi-conf)
+CCAATTTAGGCCCACT	normal (hi-conf)
+CCAATTTAGTAAGCAT	ambiguous
+CCAATTTAGTAGTGCG	malignant (hi-conf)
+CCAATTTCACTGATTG	normal (hi-conf)
+CCAATTTCAGTTAAAG	ambiguous
+CCAATTTCATCCTAAG	malignant (hi-conf)
+CCAATTTGTCACCACG	ambiguous
+CCAATTTTCCACACAA	normal (hi-conf)
+CCAATTTTCTTTCGAT	ambiguous
+CCACAAACAAGGTTGG	ambiguous
+CCACAAACATGACGTT	ambiguous
+CCACAAAGTCGCAACC	malignant (hi-conf)
+CCACAAAGTGTCTTGA	malignant (hi-conf)
+CCACACTAGTCAGGGT	ambiguous
+CCACACTAGTGGCCTC	normal (hi-conf)
+CCACACTCACTGGAAG	normal (hi-conf)
+CCACACTGTAACTGCT	malignant (hi-conf)
+CCACACTGTGAGGAAA	malignant (hi-conf)
+CCACCATGTCAAACGG	ambiguous
+CCACCATGTGTCTAAC	normal (hi-conf)
+CCACCATGTGTGACCC	malignant (hi-conf)
+CCACCATTCTGCCCTA	ambiguous
+CCACGAGAGATCGCTT	ambiguous
+CCACGAGAGTAGGCCA	malignant (hi-conf)
+CCACGAGCACTGTTCC	ambiguous
+CCACGAGGTAAGTTAG	ambiguous
+CCACGAGGTCAAAGAT	normal (hi-conf)
+CCACGAGTCAGAGTTC	ambiguous
+CCACGTTAGGAAAGAC	ambiguous
+CCACGTTAGGTTTGAA	ambiguous
+CCACGTTAGTCACAGG	malignant (hi-conf)
+CCACGTTGTGTTGACT	normal (hi-conf)
+CCACGTTTCGAACCTA	ambiguous
+CCACGTTTCTTGCAGA	ambiguous
+CCACTTGCACGTACAT	normal (hi-conf)
+CCACTTGGTATTCTCT	ambiguous
+CCACTTGGTGGCTCTG	malignant (hi-conf)
+CCACTTGTCGGTCATA	ambiguous
+CCACTTGTCTCCTACG	ambiguous
+CCATAAGAGAAATCCA	malignant (hi-conf)
+CCATAAGAGAGTAACT	malignant (hi-conf)
+CCATAAGCATGGGTTT	normal (hi-conf)
+CCATAAGGTCAGTCTA	malignant (hi-conf)
+CCATAAGGTCTCTCTG	ambiguous
+CCATCACAGAACCGCA	normal (hi-conf)
+CCATCACAGAGTCGAC	normal (hi-conf)
+CCATCACAGGTGCATG	ambiguous
+CCATCACCAGTCACGC	normal (hi-conf)
+CCATCACGTACCTATG	normal (hi-conf)
+CCATCACGTAGGTAGC	ambiguous
+CCATCACGTGAGACCA	normal (hi-conf)
+CCATCACTCAACTGAC	normal (hi-conf)
+CCATCACTCGATCCCT	normal (hi-conf)
+CCCAACTCAAACTAGA	ambiguous
+CCCAACTCACAGAGCA	normal (hi-conf)
+CCCAACTCATATACCG	malignant (hi-conf)
+CCCAACTGTTATGTGC	malignant (hi-conf)
+CCCAACTTCCATCCGT	normal (hi-conf)
+CCCAACTTCCCGATCT	ambiguous
+CCCATTGAGCACTCAT	ambiguous
+CCCATTGCAGATTAAG	normal (hi-conf)
+CCCATTGGTGGACCAA	ambiguous
+CCCGAAGAGGTAGGCT	ambiguous
+CCCGAAGCACATATCG	normal (hi-conf)
+CCCGAAGGTATCTCGA	ambiguous
+CCCGAAGTCGCATTAG	malignant (hi-conf)
+CCCGGAAAGAATCCCT	ambiguous
+CCCGGAAAGTGCACCC	malignant (hi-conf)
+CCCGGAAGTAGACAGC	ambiguous
+CCCGGAATCAACTCTT	normal (hi-conf)
+CCCGGAATCCGCAAAT	normal (hi-conf)
+CCCTAACAGCCTCTCT	ambiguous
+CCCTAACAGGTGATAT	malignant (hi-conf)
+CCCTAACCACGCTTAA	ambiguous
+CCCTAACCACTCGATA	normal (hi-conf)
+CCCTAACGTAGTTAGA	normal (hi-conf)
+CCCTAACTCACGGGCT	malignant (hi-conf)
+CCCTAACTCATTGAGC	ambiguous
+CCCTCAAAGGTGGGTT	ambiguous
+CCCTCAAAGGTTCCGC	normal (hi-conf)
+CCCTCAACAAGTGCTT	ambiguous
+CCCTCAACACAATCTG	malignant (hi-conf)
+CCCTCAATCAACGAGG	ambiguous
+CCCTCAATCCGATCTC	ambiguous
+CCCTCTCAGTCACGCC	normal (hi-conf)
+CCCTCTCAGTCTGGAG	ambiguous
+CCCTCTCAGTTGCGAG	ambiguous
+CCCTCTCCACAAATAG	ambiguous
+CCCTCTCGTACGTAGG	ambiguous
+CCCTCTCGTGCATCTA	malignant (hi-conf)
+CCCTCTCGTGCCCTTT	ambiguous
+CCCTCTCTCCACGGAC	malignant (hi-conf)
+CCCTCTCTCGCAACAT	normal (hi-conf)
+CCCTCTCTCTGAGAGG	ambiguous
+CCCTGATAGAATCTAG	ambiguous
+CCCTGATAGCTCGGCT	malignant (hi-conf)
+CCCTGATAGGCTAGCA	malignant (hi-conf)
+CCCTGATAGTTTGCTG	malignant (hi-conf)
+CCCTGATCACAGTCCG	normal (hi-conf)
+CCCTGATTCATGGTAC	normal (hi-conf)
+CCCTTAGAGGTACAGC	ambiguous
+CCCTTAGGTGACTAAA	ambiguous
+CCCTTAGGTGATTCAC	normal (hi-conf)
+CCCTTAGGTGGGCTTC	normal (hi-conf)
+CCCTTAGGTTTGAACC	ambiguous
+CCGAACGCACAGTGTT	ambiguous
+CCGAACGGTAAGTCAA	normal (hi-conf)
+CCGAACGGTCGGCCTA	malignant (hi-conf)
+CCGAACGGTGGGACAT	malignant (hi-conf)
+CCGAACGGTTCTTGCC	ambiguous
+CCGATCTAGACTAGAT	ambiguous
+CCGATCTAGGAGAATG	ambiguous
+CCGATCTAGGCTGAAC	ambiguous
+CCGATCTAGGGAGGGT	malignant (hi-conf)
+CCGATCTGTTGCTGAT	ambiguous
+CCGATCTTCCTTATCA	normal (hi-conf)
+CCGATGGAGTATTCCG	normal (hi-conf)
+CCGATGGTCATCTCTA	normal (hi-conf)
+CCGATGGTCCACACCT	ambiguous
+CCGCAAGAGAAGGGAT	normal (hi-conf)
+CCGCAAGAGGAGACCT	normal (hi-conf)
+CCGCAAGCAATCGCAT	ambiguous
+CCGCAAGCATCTATCT	malignant (hi-conf)
+CCGCAAGGTAACACCT	ambiguous
+CCGCAAGGTCTTCCGT	normal (hi-conf)
+CCGCAAGTCATTCGTT	ambiguous
+CCGCAAGTCATTGCCC	ambiguous
+CCGCAAGTCCATCCGT	normal (hi-conf)
+CCGGACAAGAAGTATC	ambiguous
+CCGGACAAGGCACTCC	normal (hi-conf)
+CCGGACAAGGCCCAAA	ambiguous
+CCGGACAAGTAAATGC	ambiguous
+CCGGACAAGTTGTCAC	normal (hi-conf)
+CCGGACACAATAGGGC	ambiguous
+CCGGACAGTCAAGTTC	ambiguous
+CCGGACATCAAGAGTA	malignant (hi-conf)
+CCGGACATCACTGGTA	malignant (hi-conf)
+CCGGACATCGGACTGC	malignant (hi-conf)
+CCGGACATCTCCCTAG	ambiguous
+CCGGACATCTGTAACG	ambiguous
+CCGGGTAAGAAGTCAT	malignant (hi-conf)
+CCGGGTAAGCATCTTG	ambiguous
+CCGGGTACATCCCGTT	ambiguous
+CCGGGTAGTGGAAGTC	malignant (hi-conf)
+CCGGGTAGTTCTTAGG	ambiguous
+CCGGTAGTCGAGTACT	ambiguous
+CCGGTAGTCTTCCAGC	normal (hi-conf)
+CCGGTGAAGCTATCTG	ambiguous
+CCGGTGACAGCGTATT	ambiguous
+CCGGTGAGTGCCCTTT	ambiguous
+CCGGTGATCTTTGCAT	ambiguous
+CCGTAGGAGAGCAACC	normal (hi-conf)
+CCGTAGGAGTATGACA	normal (hi-conf)
+CCGTAGGAGTTGTCAC	ambiguous
+CCGTAGGCAGACAAGC	ambiguous
+CCGTAGGGTACTGACT	malignant (hi-conf)
+CCGTAGGTCCCGAGTG	malignant (hi-conf)
+CCGTAGGTCGCGTCGA	ambiguous
+CCGTAGGTCGCTTGAA	ambiguous
+CCGTGAGCAGGATCTT	malignant (hi-conf)
+CCGTGAGCAGTAGATA	normal (hi-conf)
+CCGTGAGTCAAATGCC	ambiguous
+CCGTGAGTCTTCTTCC	malignant (hi-conf)
+CCGTTCAAGATAGTCA	malignant (hi-conf)
+CCGTTCAAGATCGACG	ambiguous
+CCGTTCACACCGGTCA	malignant (hi-conf)
+CCGTTCAGTAACAGGC	malignant (hi-conf)
+CCGTTCAGTAGCGTCC	ambiguous
+CCGTTCAGTAGTCTTG	normal (hi-conf)
+CCGTTCAGTGTAAATG	malignant (hi-conf)
+CCTAACCCAACGCCCA	normal (hi-conf)
+CCTAACCCACTACCCT	malignant (hi-conf)
+CCTAACCCAGCTGAAG	normal (hi-conf)
+CCTAACCGTAGCTTTG	ambiguous
+CCTAACCGTTTCTATC	ambiguous
+CCTAACCTCACCCTGT	malignant (hi-conf)
+CCTAACCTCCGGCAAC	ambiguous
+CCTAAGAAGCAGCGAT	malignant (hi-conf)
+CCTAAGAGTACCAATC	normal (hi-conf)
+CCTAAGAGTCACTTAG	malignant (hi-conf)
+CCTAAGAGTGCTCTCT	ambiguous
+CCTAAGAGTGGCTGAA	ambiguous
+CCTAAGATCAAGTGTC	ambiguous
+CCTAAGATCCGCAACG	normal (hi-conf)
+CCTACGTCATCGATAC	malignant (hi-conf)
+CCTACGTGTCTCAAGT	malignant (hi-conf)
+CCTACGTTCAGCACCG	normal (hi-conf)
+CCTACGTTCCTGGTCT	normal (hi-conf)
+CCTACGTTCTAGTACG	ambiguous
+CCTACGTTCTCGAGTA	ambiguous
+CCTATCGAGATGCTGG	ambiguous
+CCTATCGAGCGGGTAT	normal (hi-conf)
+CCTATCGAGGACATCG	normal (hi-conf)
+CCTATCGCAAGACTGG	normal (hi-conf)
+CCTATCGCACGTCATA	normal (hi-conf)
+CCTATCGCAGACCGCT	ambiguous
+CCTATCGTCATTGCCC	malignant (hi-conf)
+CCTATCGTCGCGTAGC	ambiguous
+CCTATCGTCGGTTCAA	normal (hi-conf)
+CCTATCGTCTGAACGT	normal (hi-conf)
+CCTCAACCACCGTGCA	malignant (hi-conf)
+CCTCAACGTCAAAGTA	malignant (hi-conf)
+CCTCAACTCACCCTCA	normal (hi-conf)
+CCTCAACTCGCTAAAC	malignant (hi-conf)
+CCTCAACTCTTCCACG	malignant (hi-conf)
+CCTCACAAGGGTGAAA	malignant (hi-conf)
+CCTCACACAAATACGA	normal (hi-conf)
+CCTCACACACATCATG	ambiguous
+CCTCACATCCAAATGC	normal (hi-conf)
+CCTCACATCTTTCCGG	ambiguous
+CCTCAGTAGCCTGAAG	ambiguous
+CCTCAGTCATGGCGCT	ambiguous
+CCTCAGTTCCATCTGC	ambiguous
+CCTCAGTTCTCCGTGT	ambiguous
+CCTCATGAGAGGTTAT	ambiguous
+CCTCATGAGCATTGAA	malignant (hi-conf)
+CCTCATGAGCTGCGAA	ambiguous
+CCTCATGCATAATCCG	malignant (hi-conf)
+CCTCATGCATTGCTGA	malignant (hi-conf)
+CCTCATGGTTCTAACG	normal (hi-conf)
+CCTCCAAAGCCTGGAA	malignant (hi-conf)
+CCTCCAACAATTGCTG	normal (hi-conf)
+CCTCCAACACAAGCAG	ambiguous
+CCTCCAACATGGCACC	malignant (hi-conf)
+CCTCCAAGTGCATCTA	ambiguous
+CCTCCAATCAAGCTGT	normal (hi-conf)
+CCTCCTCAGCGTCGAA	normal (hi-conf)
+CCTCCTCCATACTGAC	normal (hi-conf)
+CCTCCTCTCAGAGTTC	normal (hi-conf)
+CCTCCTCTCTGGGCAC	normal (hi-conf)
+CCTCTAGCACTCAGAT	malignant (hi-conf)
+CCTCTAGCAGAGATTA	normal (hi-conf)
+CCTCTCCCAGCGTTGC	malignant (hi-conf)
+CCTCTCCGTACTCGCG	malignant (hi-conf)
+CCTCTCCGTCGGCTAC	malignant (hi-conf)
+CCTCTCCGTGGCGTAA	ambiguous
+CCTCTCCTCTTCTGGC	normal (hi-conf)
+CCTGCATCACTAACCA	ambiguous
+CCTGCATCAGCTACAT	normal (hi-conf)
+CCTGCATGTCTTCTAT	malignant (hi-conf)
+CCTGCATTCTTTGCAT	malignant (hi-conf)
+CCTGTTGAGACCATAA	malignant (hi-conf)
+CCTGTTGAGGGCAGGA	malignant (hi-conf)
+CCTGTTGAGGGTAGCT	malignant (hi-conf)
+CCTTCAGAGCGCCTAC	malignant (hi-conf)
+CCTTCAGAGGTAACTA	normal (hi-conf)
+CCTTCAGCATTCTCTA	ambiguous
+CCTTCAGGTAAGAACT	malignant (hi-conf)
+CCTTGTGAGATAGTCA	normal (hi-conf)
+CCTTGTGAGATTCGAA	normal (hi-conf)
+CCTTGTGCACACCTAA	normal (hi-conf)
+CCTTGTGGTAGCGTCC	ambiguous
+CCTTGTGGTTGGAGAC	ambiguous
+CCTTGTGGTTGTGTAC	ambiguous
+CCTTGTGGTTTGAAAG	ambiguous
+CCTTGTGTCTTCACGC	ambiguous
+CCTTTGGCAAACACGG	malignant (hi-conf)
+CCTTTGGGTCACATTG	normal (hi-conf)
+CCTTTGGGTGGCGTAA	normal (hi-conf)
+CCTTTGGTCACAACCA	malignant (hi-conf)
+CCTTTGGTCTCAACCC	normal (hi-conf)
+CGAAGGAAGTCATCCA	ambiguous
+CGAAGGACACTGGCCA	normal (hi-conf)
+CGAAGGAGTCCAGTTA	malignant (hi-conf)
+CGAAGGATCAGAGCGA	ambiguous
+CGAAGTTAGAAACACT	malignant (hi-conf)
+CGAAGTTAGCTCGACC	ambiguous
+CGAAGTTAGGGCCAAT	ambiguous
+CGAAGTTCACACGTGC	ambiguous
+CGAAGTTCAGCTGAAG	ambiguous
+CGAAGTTTCACAGTGT	ambiguous
+CGAAGTTTCGACATTG	ambiguous
+CGAAGTTTCGCGTCGA	ambiguous
+CGAAGTTTCGTCCATC	malignant (hi-conf)
+CGAAGTTTCTACTGCC	malignant (hi-conf)
+CGAAGTTTCTGGGCCA	malignant (hi-conf)
+CGAATTGAGCACACCC	ambiguous
+CGAATTGAGTGAACAT	malignant (hi-conf)
+CGAATTGGTATTAAGG	normal (hi-conf)
+CGAATTGGTGCGGTAA	ambiguous
+CGAATTGTCAGTAGGG	ambiguous
+CGACAGCAGTTCTCTT	normal (hi-conf)
+CGACAGCCAATCTAGC	ambiguous
+CGACAGCCACTAGGCC	ambiguous
+CGACAGCGTAGACGTG	ambiguous
+CGACAGCGTCTCAAGT	ambiguous
+CGACAGCTCCATTTAC	ambiguous
+CGACAGCTCCGTGGTG	ambiguous
+CGAGAAGAGATGGCAC	ambiguous
+CGAGAAGAGGACGCTA	malignant (hi-conf)
+CGAGAAGAGGGTAATT	ambiguous
+CGAGAAGAGTATTAGG	ambiguous
+CGAGAAGCAAGAGGTC	malignant (hi-conf)
+CGAGAAGCAGATACTC	ambiguous
+CGAGAAGCATAACAGA	ambiguous
+CGAGAAGCATCACGGC	ambiguous
+CGAGAAGGTGCCTGCA	malignant (hi-conf)
+CGAGAAGGTTACTCAG	normal (hi-conf)
+CGAGAAGTCAACACCA	ambiguous
+CGAGGAAAGGCATCAG	ambiguous
+CGAGGAACAACAGCCC	malignant (hi-conf)
+CGAGGAACAAGTGGCA	normal (hi-conf)
+CGAGGAAGTAAGTTGA	malignant (hi-conf)
+CGAGGAAGTTAAGTCC	malignant (hi-conf)
+CGAGGAATCTGTTGGA	ambiguous
+CGAGGCTCAAGTGGGT	ambiguous
+CGAGGCTGTACCGTGC	ambiguous
+CGAGGCTTCACACGAT	ambiguous
+CGAGTGCCATCCTATT	malignant (hi-conf)
+CGAGTGCGTATGGAGC	malignant (hi-conf)
+CGAGTGCTCACGATAC	malignant (hi-conf)
+CGAGTGCTCCGTGCGA	ambiguous
+CGAGTTAAGATCGCCC	ambiguous
+CGAGTTAAGCGGGTAT	ambiguous
+CGAGTTACATTGAGGG	ambiguous
+CGAGTTAGTGTCGATT	ambiguous
+CGAGTTAGTTTGCAGT	ambiguous
+CGAGTTATCAACCTCC	malignant (hi-conf)
+CGATCGGCACAGTCGC	normal (hi-conf)
+CGATCGGCAGATCCTA	normal (hi-conf)
+CGATCGGCAGGTCTCG	malignant (hi-conf)
+CGATCGGCATTGAGCT	ambiguous
+CGATCGGTCTCAACGA	ambiguous
+CGATGCGAGTCTCTGA	ambiguous
+CGATGCGAGTGTTGAA	normal (hi-conf)
+CGATGCGCAAATTGGA	normal (hi-conf)
+CGATGCGCACAAGTTC	ambiguous
+CGATGCGCACCATAAC	ambiguous
+CGATGCGCACGAAGAC	ambiguous
+CGATGCGGTACGACAG	malignant (hi-conf)
+CGATGCGGTCTTTCTA	normal (hi-conf)
+CGATGCGTCCTCACGT	malignant (hi-conf)
+CGATGCGTCGGCTTGG	ambiguous
+CGATGCGTCTATCACT	normal (hi-conf)
+CGATGGCAGCCTGACC	ambiguous
+CGATGGCAGCCTGTCG	malignant (hi-conf)
+CGATGGCCAACGTTAC	ambiguous
+CGATGGCCACAGTATC	ambiguous
+CGATGGCCAGCGGTTC	malignant (hi-conf)
+CGATGGCTCCACATAG	ambiguous
+CGCAGGTAGCCTCTGG	normal (hi-conf)
+CGCAGGTAGTGCCGAA	normal (hi-conf)
+CGCAGGTCAAGTATAG	ambiguous
+CGCAGGTCACTCCGGA	normal (hi-conf)
+CGCAGGTGTGTCCAAT	ambiguous
+CGCAGGTTCACTGTCC	ambiguous
+CGCAGGTTCCACGGGT	malignant (hi-conf)
+CGCAGGTTCCGCAAAT	ambiguous
+CGCAGGTTCCGTAGGC	ambiguous
+CGCAGGTTCGAGTCTA	ambiguous
+CGCATAAAGTATCTGC	ambiguous
+CGCATAACACTTACAG	malignant (hi-conf)
+CGCATAAGTGCTATTG	malignant (hi-conf)
+CGCATAATCATCCTAT	malignant (hi-conf)
+CGCATAATCCCTTGGT	normal (hi-conf)
+CGCATGGAGTAAAGCT	ambiguous
+CGCATGGAGTCGAAGC	normal (hi-conf)
+CGCATGGCAAACTAAG	ambiguous
+CGCATGGGTTTCGACA	ambiguous
+CGCATGGTCCATAAGC	ambiguous
+CGCATGGTCCGACAGC	normal (hi-conf)
+CGCCAGAAGACCATGG	ambiguous
+CGCCAGAAGACCGCCT	malignant (hi-conf)
+CGCCAGATCTGCACCT	malignant (hi-conf)
+CGCCATTAGCCAAGGT	malignant (hi-conf)
+CGCCATTAGTCCTGTA	ambiguous
+CGCCATTCAGGTGTGA	malignant (hi-conf)
+CGCCATTCATACCACA	ambiguous
+CGCCATTGTGTTCAGT	normal (hi-conf)
+CGCGTGAAGCAGCACA	normal (hi-conf)
+CGCGTGAAGCGAGGAG	normal (hi-conf)
+CGCGTGACACTGAGTT	ambiguous
+CGCGTGAGTGAGTGAC	malignant (hi-conf)
+CGCGTGAGTTACTCAG	normal (hi-conf)
+CGCGTGATCAACTGAC	normal (hi-conf)
+CGCGTGATCAGATTGC	normal (hi-conf)
+CGCGTGATCATCAGTG	normal (hi-conf)
+CGGAACCAGGAGTCTG	normal (hi-conf)
+CGGAACCCACCAGCGT	normal (hi-conf)
+CGGAACCTCCACGTGG	ambiguous
+CGGAACCTCTCGAGTA	ambiguous
+CGGAATTAGAATCCCT	ambiguous
+CGGAATTAGGCTGGAT	normal (hi-conf)
+CGGAATTAGTGGAAAG	ambiguous
+CGGAATTCATGCCGGT	malignant (hi-conf)
+CGGAATTGTCAGGTGA	normal (hi-conf)
+CGGAATTGTGGCCCAT	ambiguous
+CGGAATTTCAATCGGT	malignant (hi-conf)
+CGGAATTTCCACTTCG	malignant (hi-conf)
+CGGACACAGAGCCGTA	malignant (hi-conf)
+CGGACACAGGTTGAGC	normal (hi-conf)
+CGGACACCACCACATA	malignant (hi-conf)
+CGGACACTCATCGCCT	ambiguous
+CGGACACTCCTAAGTG	ambiguous
+CGGAGAAAGTATCCTG	normal (hi-conf)
+CGGAGAACAGTGTATC	normal (hi-conf)
+CGGAGAACATAACCCA	ambiguous
+CGGAGAAGTAATACCC	normal (hi-conf)
+CGGAGAATCAGAGTTC	malignant (hi-conf)
+CGGCAGTCACGCCAGT	malignant (hi-conf)
+CGGCAGTCACGGCTAC	malignant (hi-conf)
+CGGCAGTCAGCGGTCT	normal (hi-conf)
+CGGCAGTTCGGAATGG	normal (hi-conf)
+CGGCAGTTCGTCGACG	ambiguous
+CGGCAGTTCTTCGATT	ambiguous
+CGGGACTCAGCGTGAA	ambiguous
+CGGGACTGTACGATGG	ambiguous
+CGGGACTGTCCACATA	ambiguous
+CGGGACTTCGCCTCTA	normal (hi-conf)
+CGGGACTTCTCTGCTG	malignant (hi-conf)
+CGGGCATAGGAAGAAC	ambiguous
+CGGGCATAGGACGCTA	ambiguous
+CGGGCATCAGCTACCG	ambiguous
+CGGGCATGTAATTAGG	ambiguous
+CGGGCATGTCATCAGT	ambiguous
+CGGGCATGTTCGTACA	ambiguous
+CGGGCATTCTCTAGGA	ambiguous
+CGGGTCAAGCAGGGAG	ambiguous
+CGGGTCAAGGCGATAC	malignant (hi-conf)
+CGGGTCACAACAAAGT	malignant (hi-conf)
+CGGGTCACACAGCTTA	normal (hi-conf)
+CGGGTCACAGACAATA	normal (hi-conf)
+CGGGTCAGTATTTCCT	normal (hi-conf)
+CGGGTCAGTTGTATGC	malignant (hi-conf)
+CGGGTCATCTAGAGCT	ambiguous
+CGGGTCATCTCCCTAG	ambiguous
+CGGGTGTAGAGGGTAA	ambiguous
+CGGGTGTAGTCCCGGT	ambiguous
+CGGGTGTCACGACGCT	normal (hi-conf)
+CGGGTGTGTACCGTCG	malignant (hi-conf)
+CGGGTGTGTATCATGC	normal (hi-conf)
+CGGGTGTTCCTGCCAT	ambiguous
+CGGTCAGAGTAGACAT	malignant (hi-conf)
+CGGTCAGCAACGCATT	ambiguous
+CGGTCAGGTAGTCCTA	malignant (hi-conf)
+CGGTCAGGTGCGTGCT	malignant (hi-conf)
+CGTAAGTAGCACCTGC	ambiguous
+CGTAAGTCAGGAGACT	ambiguous
+CGTAAGTGTGTTGAGG	malignant (hi-conf)
+CGTAAGTTCAACTGGT	ambiguous
+CGTAAGTTCAGATTGC	normal (hi-conf)
+CGTAAGTTCGAAGGAC	ambiguous
+CGTAATGAGCTACGTT	normal (hi-conf)
+CGTAATGCAACCGTAT	malignant (hi-conf)
+CGTAATGTCAACCGAT	ambiguous
+CGTAATGTCCTTCTAA	ambiguous
+CGTAATGTCTACTGCC	ambiguous
+CGTAGTAAGCAGCCTC	ambiguous
+CGTAGTACAAGATGTA	normal (hi-conf)
+CGTAGTAGTACAAACA	malignant (hi-conf)
+CGTAGTAGTACGTGTT	malignant (hi-conf)
+CGTAGTAGTCGCTTAA	malignant (hi-conf)
+CGTAGTAGTTCAGTAC	malignant (hi-conf)
+CGTAGTAGTTGAAGTA	ambiguous
+CGTAGTATCAACACGT	malignant (hi-conf)
+CGTAGTATCAAGCCGC	ambiguous
+CGTAGTATCGCCGAAC	normal (hi-conf)
+CGTAGTATCTGACCCT	normal (hi-conf)
+CGTCAAAGTACGATGG	ambiguous
+CGTCAAAGTATATGGA	normal (hi-conf)
+CGTCAAATCACACGAT	ambiguous
+CGTCAAATCGTACCTC	ambiguous
+CGTCCATAGACCATAA	ambiguous
+CGTCCATAGTCAACAA	ambiguous
+CGTCCATCAAGGTTGG	ambiguous
+CGTCCATTCGGTGAAG	malignant (hi-conf)
+CGTCCATTCGTTCCTG	normal (hi-conf)
+CGTCCATTCTGATGGT	malignant (hi-conf)
+CGTGAATCATGTGACT	ambiguous
+CGTGAATGTAGTAAGT	malignant (hi-conf)
+CGTGAATTCTTGGGCG	normal (hi-conf)
+CGTGATAAGGCTTCCG	malignant (hi-conf)
+CGTGATAGTAGCTTAC	ambiguous
+CGTGATAGTGGCTCTG	ambiguous
+CGTGATATCGTTCATT	normal (hi-conf)
+CGTGCTTAGGCTAAAT	ambiguous
+CGTGCTTAGGGACCAT	ambiguous
+CGTGCTTCAATTCTTC	ambiguous
+CGTGCTTCAGTGGCTC	ambiguous
+CGTGCTTGTAGCTAAA	normal (hi-conf)
+CGTGCTTGTGCCGAAA	normal (hi-conf)
+CGTGCTTGTGGTAATA	ambiguous
+CGTGCTTTCACAACCA	ambiguous
+CGTGCTTTCGCTCTCA	ambiguous
+CGTGCTTTCTGAGGCC	normal (hi-conf)
+CGTGTCTAGAGGATGA	ambiguous
+CGTGTCTCACCGGAAA	normal (hi-conf)
+CGTGTCTGTAACGTTC	ambiguous
+CGTTAGAAGCTCGACC	normal (hi-conf)
+CGTTAGAAGTGCACTT	ambiguous
+CGTTAGACAACTGCCG	normal (hi-conf)
+CGTTAGAGTACCTAAC	ambiguous
+CGTTAGATCCTTACCG	ambiguous
+CGTTCTGAGATTCGCT	normal (hi-conf)
+CGTTCTGCACAAATGA	ambiguous
+CGTTCTGTCAAACGAA	normal (hi-conf)
+CGTTGGGCACTTCTCG	normal (hi-conf)
+CGTTGGGCAGTAGGAC	ambiguous
+CGTTGGGCATCTCGTC	ambiguous
+CGTTGGGGTGGTCTAT	malignant (hi-conf)
+CGTTGGGTCACGGTCG	malignant (hi-conf)
+CTAACCCAGAGATTCA	ambiguous
+CTAACCCAGGGCGAAG	ambiguous
+CTAACCCAGGGTAGCT	ambiguous
+CTAACCCAGGTGCTGA	normal (hi-conf)
+CTAACCCCATAGCTGT	ambiguous
+CTAACCCGTCCACGCA	malignant (hi-conf)
+CTAACCCGTCGAGTTT	ambiguous
+CTAACCCTCCGTTGGG	ambiguous
+CTAACCCTCTAGTGTG	ambiguous
+CTAACTTAGGATACGC	ambiguous
+CTAACTTAGGTGATCG	malignant (hi-conf)
+CTAACTTAGGTGCATG	normal (hi-conf)
+CTAACTTCAGGCCCTA	malignant (hi-conf)
+CTAACTTTCATGAGGG	normal (hi-conf)
+CTAACTTTCGGTTCAA	normal (hi-conf)
+CTAAGTGAGTAGACCG	normal (hi-conf)
+CTAAGTGGTCCACTTC	normal (hi-conf)
+CTAAGTGTCGCGGTAC	normal (hi-conf)
+CTACAGAAGTTTGAGA	normal (hi-conf)
+CTACAGACAAGAGAGA	ambiguous
+CTACAGAGTGTTAGCT	ambiguous
+CTACAGATCACCTCAC	ambiguous
+CTACAGATCTCCGAGG	ambiguous
+CTACATTCAAACTCGT	normal (hi-conf)
+CTACATTCAATACGAA	malignant (hi-conf)
+CTACATTCACAGTCGC	ambiguous
+CTACATTGTTTGATCG	ambiguous
+CTACCCAAGTCCGCGT	malignant (hi-conf)
+CTACCCACAAAGTGTA	malignant (hi-conf)
+CTACCCAGTTCAAAGA	malignant (hi-conf)
+CTACCCAGTTCGGTAT	ambiguous
+CTACCCAGTTTGAACC	ambiguous
+CTACCCATCTGCATAG	ambiguous
+CTACCTGAGAACTCCT	normal (hi-conf)
+CTACCTGAGTTACTCG	ambiguous
+CTACCTGCACTGTGTA	ambiguous
+CTACCTGCAGAGGGTT	ambiguous
+CTACCTGCATAGTCGT	normal (hi-conf)
+CTACCTGGTTACCTGA	malignant (hi-conf)
+CTACCTGTCGCTTAAG	malignant (hi-conf)
+CTACGGGAGACGTCGA	ambiguous
+CTACGGGAGATGCTTC	malignant (hi-conf)
+CTACGGGCAGCTATAC	normal (hi-conf)
+CTACGGGCATGACAGG	malignant (hi-conf)
+CTACGGGGTAGGTAGC	normal (hi-conf)
+CTACGGGGTCTCTCCA	normal (hi-conf)
+CTACGGGTCGTACCTC	malignant (hi-conf)
+CTACTATAGAGCATAT	normal (hi-conf)
+CTACTATTCACCTTGC	normal (hi-conf)
+CTACTATTCCTTATCA	normal (hi-conf)
+CTAGACAAGGCCCAAA	ambiguous
+CTAGACACAACGACTT	malignant (hi-conf)
+CTAGACACAACTCCAA	normal (hi-conf)
+CTAGACACATAGAAAC	malignant (hi-conf)
+CTAGACAGTCTACATG	malignant (hi-conf)
+CTAGACATCTCAAAGC	malignant (hi-conf)
+CTAGACATCTTGGATG	normal (hi-conf)
+CTAGACATCTTTCGAT	normal (hi-conf)
+CTAGGTAAGACGGAAA	ambiguous
+CTAGGTAAGATAACAC	ambiguous
+CTAGGTACAGCGGATA	ambiguous
+CTAGGTAGTGACTATC	normal (hi-conf)
+CTAGGTAGTGGCTGAA	ambiguous
+CTAGGTAGTTCTTAGG	ambiguous
+CTATAGGCACTAGAGG	ambiguous
+CTATAGGGTAGCTTTG	ambiguous
+CTATAGGGTTCTCCAC	malignant (hi-conf)
+CTATCCGAGAGCCGTA	normal (hi-conf)
+CTATCCGAGAGTCAGC	ambiguous
+CTATCCGGTAGTGGCA	ambiguous
+CTATCCGGTTTGTTCT	malignant (hi-conf)
+CTATCCGTCAAGGCTT	ambiguous
+CTATCTAAGCAACAAT	normal (hi-conf)
+CTATCTAAGGTTAAAC	normal (hi-conf)
+CTCAACCAGCCAGAGT	ambiguous
+CTCAACCAGGGACAGG	normal (hi-conf)
+CTCAACCCATAGAGGC	malignant (hi-conf)
+CTCAACCCATAGGTAA	normal (hi-conf)
+CTCAACCCATTACGGT	normal (hi-conf)
+CTCAACCTCTCCGATC	ambiguous
+CTCAAGAAGAATTGTG	malignant (hi-conf)
+CTCAAGAAGGTCACTT	ambiguous
+CTCAAGAGTGCCCGTA	ambiguous
+CTCAAGATCCCATTCG	ambiguous
+CTCAATTTCCCTAGGG	normal (hi-conf)
+CTCAATTTCCTTTAGT	malignant (hi-conf)
+CTCAATTTCTACTATC	normal (hi-conf)
+CTCACTGCAGCGACCT	malignant (hi-conf)
+CTCACTGTCGTCAAAC	ambiguous
+CTCAGAAAGTGGTTGG	ambiguous
+CTCAGAAAGTTTCTTC	ambiguous
+CTCAGAACAATTGCAC	malignant (hi-conf)
+CTCAGAACAGAACCGA	ambiguous
+CTCAGAATCGCCAGTG	malignant (hi-conf)
+CTCAGAATCTTGGTGA	ambiguous
+CTCAGGGCAGGCTACC	malignant (hi-conf)
+CTCAGGGGTTTCGATG	normal (hi-conf)
+CTCAGTCAGCCTGAGA	normal (hi-conf)
+CTCAGTCAGCTAAGTA	normal (hi-conf)
+CTCAGTCCAACGACAG	malignant (hi-conf)
+CTCAGTCCAAGATGTA	malignant (hi-conf)
+CTCAGTCCATATCTGG	malignant (hi-conf)
+CTCAGTCCATGCCGGT	ambiguous
+CTCAGTCCATGGAGAC	malignant (hi-conf)
+CTCAGTCGTAAGAACT	malignant (hi-conf)
+CTCAGTCGTCGGAACA	normal (hi-conf)
+CTCAGTCGTGAGATCG	ambiguous
+CTCAGTCTCTAGAACC	normal (hi-conf)
+CTCATCGAGGCATTTC	ambiguous
+CTCATCGTCCGTATAG	ambiguous
+CTCATCGTCGAAGTGG	normal (hi-conf)
+CTCATCGTCGAGTTGT	malignant (hi-conf)
+CTCATGCAGCCTTTCC	ambiguous
+CTCATGCAGTTGCGAG	ambiguous
+CTCATGCCACCGTGGT	normal (hi-conf)
+CTCATGCCAGACCCGT	normal (hi-conf)
+CTCATGCTCATGAGGG	malignant (hi-conf)
+CTCATTAAGCTAAGTA	ambiguous
+CTCATTAAGCTGTTCA	malignant (hi-conf)
+CTCATTAAGGTCATTC	ambiguous
+CTCATTAAGGTCCAGA	ambiguous
+CTCATTAAGTCTGGTT	malignant (hi-conf)
+CTCATTACAATGCTCA	ambiguous
+CTCATTACAGAGGTAC	ambiguous
+CTCATTACAGGTACGA	ambiguous
+CTCATTAGTTCTTGTT	ambiguous
+CTCATTATCAACTCTT	normal (hi-conf)
+CTCATTATCCCAGGAC	malignant (hi-conf)
+CTCATTATCGAAGCAG	ambiguous
+CTCATTATCGTGGTAT	ambiguous
+CTCCAACAGTATAGAC	malignant (hi-conf)
+CTCCAACCACGAGGAT	malignant (hi-conf)
+CTCCAACTCCACGGGT	ambiguous
+CTCCAACTCTCGACGG	normal (hi-conf)
+CTCCACAAGCACCGAA	ambiguous
+CTCCACACATGGCTGC	ambiguous
+CTCCACATCGAAACAA	ambiguous
+CTCCATGCAGACGGAT	malignant (hi-conf)
+CTCCATGGTGGCTGCT	ambiguous
+CTCCATGTCATGAGTC	normal (hi-conf)
+CTCCCAACACACTGGC	ambiguous
+CTCCCAACACCTTCGT	ambiguous
+CTCCCAACACGCTGTG	malignant (hi-conf)
+CTCCCAACATGTGGCC	normal (hi-conf)
+CTCCCAAGTCTAATCG	malignant (hi-conf)
+CTCCCAATCAGTGGGA	malignant (hi-conf)
+CTCCCAATCATTACCT	ambiguous
+CTCCCTCAGACAACAT	ambiguous
+CTCCCTCAGGTTTACC	normal (hi-conf)
+CTCCCTCGTCAACCAT	ambiguous
+CTCCCTCGTGCCGAAA	ambiguous
+CTCCCTCTCAGTAGGG	normal (hi-conf)
+CTCCGATAGTAGTGCG	ambiguous
+CTCCGATCACAAATCC	ambiguous
+CTCCGATCAGGCTACC	malignant (hi-conf)
+CTCCGATGTGCACAAG	normal (hi-conf)
+CTCCGATGTGCCTAAT	ambiguous
+CTCCGATTCCCTCAAC	malignant (hi-conf)
+CTCCTCCCAATCTCTT	malignant (hi-conf)
+CTCCTCCGTTGACTGT	ambiguous
+CTCCTCCTCATGCAGT	malignant (hi-conf)
+CTCCTCCTCTACTTCA	ambiguous
+CTCCTTTAGCAGGCTA	malignant (hi-conf)
+CTCCTTTCAACCCTAA	ambiguous
+CTCCTTTCACATACTG	malignant (hi-conf)
+CTCCTTTCACTGGATT	normal (hi-conf)
+CTCCTTTGTCTTTCTA	normal (hi-conf)
+CTCCTTTTCCGATCTC	normal (hi-conf)
+CTCCTTTTCTGGTGCG	ambiguous
+CTCCTTTTCTTTGGAG	ambiguous
+CTCGAGGAGCAATAGT	malignant (hi-conf)
+CTCGAGGAGGATTTCC	ambiguous
+CTCGAGGGTGGACCTC	normal (hi-conf)
+CTCGAGGTCAAGAAAC	malignant (hi-conf)
+CTCGAGGTCATCTGTT	ambiguous
+CTCGAGGTCCACGGAC	ambiguous
+CTCTCAGCATGAGAAT	ambiguous
+CTCTCAGGTATACAGA	malignant (hi-conf)
+CTCTCAGTCAAATGCC	normal (hi-conf)
+CTCTCAGTCGTAGCTA	ambiguous
+CTCTCAGTCTCCAATT	normal (hi-conf)
+CTCTCGAAGGAAAGGT	ambiguous
+CTCTCGAGTCTGCCTT	ambiguous
+CTCTCGATCTACGCGG	ambiguous
+CTCTGGTCACCAACAT	malignant (hi-conf)
+CTCTGGTCACCCTTAC	malignant (hi-conf)
+CTCTGGTGTCCACGCA	normal (hi-conf)
+CTCTGGTTCAAGTAAG	malignant (hi-conf)
+CTGAATGAGAGAGAAC	ambiguous
+CTGAATGAGTGGTTGG	ambiguous
+CTGAATGGTCCTGTTC	malignant (hi-conf)
+CTGAATGGTCGACTGC	malignant (hi-conf)
+CTGAATGTCTCGGTCT	normal (hi-conf)
+CTGAGCGAGGTTGAGC	ambiguous
+CTGAGCGAGTACAACA	malignant (hi-conf)
+CTGAGCGCACGCTATA	normal (hi-conf)
+CTGAGCGGTCGGTGTC	malignant (hi-conf)
+CTGAGCGTCGACGATT	ambiguous
+CTGAGGCCATAGGTTC	malignant (hi-conf)
+CTGAGGCGTCTCGACG	ambiguous
+CTGAGGCGTGGTTTGT	ambiguous
+CTGAGGCTCCATGATG	ambiguous
+CTGAGGCTCCTACCGT	normal (hi-conf)
+CTGAGGCTCGTGCGAC	ambiguous
+CTGATCCAGCGCGTTC	malignant (hi-conf)
+CTGATCCCAAACCGGA	normal (hi-conf)
+CTGATCCCAATCGCCG	malignant (hi-conf)
+CTGATCCCAGTTAAAG	ambiguous
+CTGATCCGTCTATGAC	normal (hi-conf)
+CTGATCCGTTGATCGT	malignant (hi-conf)
+CTGATCCTCAAATGAG	ambiguous
+CTGATCCTCCAAATGC	ambiguous
+CTGATCCTCGAGAATA	ambiguous
+CTGATCCTCGTTTACT	normal (hi-conf)
+CTGATCCTCTTGGTGA	malignant (hi-conf)
+CTGCAGGAGAGGGTGG	normal (hi-conf)
+CTGCAGGAGATGCTGG	ambiguous
+CTGCAGGAGGGTATAT	malignant (hi-conf)
+CTGCAGGAGTTCATCG	ambiguous
+CTGCAGGCATTCTGTT	ambiguous
+CTGCAGGGTACTGAGG	ambiguous
+CTGCAGGGTCGTCTCT	malignant (hi-conf)
+CTGCAGGGTTCTGACA	ambiguous
+CTGCAGGTCTCGGGAC	normal (hi-conf)
+CTGCATCCAACCGTGC	ambiguous
+CTGCATCCAATGAAAC	ambiguous
+CTGCATCCAGTAGGAC	normal (hi-conf)
+CTGCATCTCATAAGGA	ambiguous
+CTGCATCTCGTTCTCG	ambiguous
+CTGCCATAGAGTCTTC	ambiguous
+CTGCCATCAAAGGGCT	ambiguous
+CTGCCATCATCGATAC	normal (hi-conf)
+CTGCCATGTCGTGGTC	ambiguous
+CTGCCATGTTCCGGTG	ambiguous
+CTGCCTAAGAATTGTG	malignant (hi-conf)
+CTGCCTAAGTTCCTGA	ambiguous
+CTGCCTACAGAGCTAG	malignant (hi-conf)
+CTGCCTACATAACCCA	malignant (hi-conf)
+CTGCCTAGTGTTCCAA	ambiguous
+CTGCCTAGTTGGGCCT	ambiguous
+CTGCCTATCAGCATTG	ambiguous
+CTGCGAGAGAAGGTAG	malignant (hi-conf)
+CTGCGAGAGGCTAGCA	malignant (hi-conf)
+CTGCGAGCATGGCCCA	normal (hi-conf)
+CTGCGAGGTACGAGTG	normal (hi-conf)
+CTGCGAGTCGTGGGTC	ambiguous
+CTGCTCAAGAGCAACC	malignant (hi-conf)
+CTGGACGCACTACCCT	ambiguous
+CTGGCAGAGGCCTTCG	malignant (hi-conf)
+CTGGCAGCACCGTCGA	ambiguous
+CTGGCAGGTGGAAATT	ambiguous
+CTGGCAGGTTGCATTG	ambiguous
+CTGGTCTCACGGGCTT	ambiguous
+CTGGTCTGTCTGCAAT	ambiguous
+CTGGTCTGTGTTGATC	malignant (hi-conf)
+CTGGTCTTCAAGAGGC	malignant (hi-conf)
+CTGGTCTTCGGTCGGT	ambiguous
+CTGTACCAGACCTTTG	normal (hi-conf)
+CTGTACCAGCCGGATA	ambiguous
+CTGTACCAGCTGACAG	ambiguous
+CTGTACCAGGCCTTGC	ambiguous
+CTGTACCCAAGTGGGT	ambiguous
+CTGTACCGTAGCGTCC	malignant (hi-conf)
+CTGTACCGTGTGTTTG	normal (hi-conf)
+CTGTACCGTTCCGGTG	ambiguous
+CTGTAGACACTTGTCC	malignant (hi-conf)
+CTGTAGACAGCCATTA	malignant (hi-conf)
+CTGTAGACAGGTTTAC	normal (hi-conf)
+CTGTAGAGTCGCGTCA	malignant (hi-conf)
+CTGTAGATCATTGCCC	ambiguous
+CTGTAGATCGTTGTAG	ambiguous
+CTGTATTCACGAAAGC	normal (hi-conf)
+CTGTATTCATCCGGTG	malignant (hi-conf)
+CTGTATTGTGCCGTAC	normal (hi-conf)
+CTGTATTTCTCGCCTA	ambiguous
+CTGTCGTAGTCCTGCG	malignant (hi-conf)
+CTGTCGTAGTGGATTA	ambiguous
+CTGTCGTTCACTTGGA	ambiguous
+CTGTCGTTCGGTCTGG	malignant (hi-conf)
+CTGTCGTTCTTGCAAG	malignant (hi-conf)
+CTGTGAAAGAGATCGC	malignant (hi-conf)
+CTGTGAAAGAGGCGTT	ambiguous
+CTGTGAAAGGGTATAT	normal (hi-conf)
+CTGTGAACAGCTCATA	malignant (hi-conf)
+CTGTGAAGTTACTCAG	ambiguous
+CTGTGAATCCTCTAGC	malignant (hi-conf)
+CTGTGGGAGATCACTC	ambiguous
+CTGTGGGAGCCTGTCG	ambiguous
+CTGTGGGAGTAGCCAG	malignant (hi-conf)
+CTGTGGGCAAATGGAT	normal (hi-conf)
+CTGTGGGTCACTGATG	malignant (hi-conf)
+CTTACCGCAACCTATG	ambiguous
+CTTACCGGTACCCACG	ambiguous
+CTTACCGTCCATTTGT	ambiguous
+CTTACCGTCCGAAATC	ambiguous
+CTTACCGTCCTACCGT	ambiguous
+CTTACCGTCCTTTAGT	normal (hi-conf)
+CTTACCGTCGCCGTGA	malignant (hi-conf)
+CTTAGGAAGCAAGTCG	normal (hi-conf)
+CTTAGGAAGCACCCAC	ambiguous
+CTTAGGACAGAGTCTT	malignant (hi-conf)
+CTTAGGAGTATCAGCT	ambiguous
+CTTAGGAGTCGCTCGA	ambiguous
+CTTAGGAGTTCTTGTT	normal (hi-conf)
+CTTCAATCAACCGTAT	normal (hi-conf)
+CTTCAATCAAGTTCGT	normal (hi-conf)
+CTTCAATGTGCGCTCA	ambiguous
+CTTCCGAAGATGGCGT	malignant (hi-conf)
+CTTCCGAGTAATCAGA	ambiguous
+CTTCCGAGTTCATCTT	normal (hi-conf)
+CTTCCGATCAGGAAAT	normal (hi-conf)
+CTTCCTTAGAGCATTA	ambiguous
+CTTCCTTAGGAAAGGT	ambiguous
+CTTCCTTCAGGAATAT	ambiguous
+CTTCCTTTCTGCATAG	normal (hi-conf)
+CTTCGGTAGGACAAGA	malignant (hi-conf)
+CTTCGGTAGGTTCCAT	normal (hi-conf)
+CTTCGGTCACGGGCTT	normal (hi-conf)
+CTTCGGTGTATCTCTT	normal (hi-conf)
+CTTCGGTGTCATCTAG	normal (hi-conf)
+CTTCGGTGTTCGTAAC	ambiguous
+CTTCGGTTCCATCTAT	malignant (hi-conf)
+CTTCTAAAGATAGGGA	malignant (hi-conf)
+CTTCTAACACAACATC	normal (hi-conf)
+CTTCTAACACCTTCGT	normal (hi-conf)
+CTTCTCTAGCCAAGCA	ambiguous
+CTTCTCTAGGACGCTA	malignant (hi-conf)
+CTTCTCTAGGTTATAG	normal (hi-conf)
+CTTCTCTAGTAACCGG	malignant (hi-conf)
+CTTCTCTGTTCTCCAC	malignant (hi-conf)
+CTTCTCTTCATACAGC	malignant (hi-conf)
+CTTCTCTTCTCCAAGA	ambiguous
+CTTGAGAAGCAGCCCT	normal (hi-conf)
+CTTGAGAAGCGCTGCT	ambiguous
+CTTGAGAAGGATACCG	malignant (hi-conf)
+CTTGAGACATGCCATA	normal (hi-conf)
+CTTGAGAGTACGGCAA	malignant (hi-conf)
+CTTGAGAGTGAATGTA	ambiguous
+CTTGAGAGTGACACAG	normal (hi-conf)
+CTTGAGATCGAGCACC	malignant (hi-conf)
+CTTGATTAGCGAAACC	ambiguous
+CTTGATTCAACTAGAA	normal (hi-conf)
+CTTGATTGTAGCGCTC	ambiguous
+CTTGATTTCCTCTCGA	ambiguous
+CTTTCAACAAGCTGCC	malignant (hi-conf)
+CTTTCAACAAGGTTGG	ambiguous
+CTTTCAACATTCTCCG	ambiguous
+CTTTCGGAGACCATGG	normal (hi-conf)
+CTTTCGGGTAGCGTCC	ambiguous
+GAAACCTAGAGCTGAC	malignant (hi-conf)
+GAAACCTCACGAAGAC	ambiguous
+GAAACCTGTGTGTCCG	ambiguous
+GAAACCTTCACGAGGA	ambiguous
+GAAACCTTCGCTTTAT	ambiguous
+GAAATGAAGAGGTTTA	ambiguous
+GAAATGAAGATTCGCT	normal (hi-conf)
+GAAATGACATTCCTCG	normal (hi-conf)
+GAAATGAGTAGAGTTA	normal (hi-conf)
+GAAATGAGTCGGAAAC	normal (hi-conf)
+GAAATGAGTCTACAAC	normal (hi-conf)
+GAAATGAGTGACACAG	ambiguous
+GAACACTAGAACAGGA	malignant (hi-conf)
+GAACACTAGTGATCGG	ambiguous
+GAACACTGTGACGCCT	malignant (hi-conf)
+GAACGTTAGCATTTGC	ambiguous
+GAACGTTCAGACCCGT	malignant (hi-conf)
+GAACGTTCATAGGTAA	ambiguous
+GAACGTTCATCGCTCT	ambiguous
+GAACGTTGTCCTCCAT	ambiguous
+GAACGTTGTCGTGGTC	normal (hi-conf)
+GAACGTTTCGGACTGC	ambiguous
+GAACTGTAGCTAAGTA	malignant (hi-conf)
+GAACTGTAGGGTCTTT	malignant (hi-conf)
+GAACTGTCAAATACAG	ambiguous
+GAACTGTCAACTCCCT	normal (hi-conf)
+GAACTGTCAAGCGAGT	malignant (hi-conf)
+GAACTGTCATTGGGAG	normal (hi-conf)
+GAACTGTGTATGAAAC	ambiguous
+GAACTGTGTTTGAAAG	ambiguous
+GAACTGTTCGGTTGTA	normal (hi-conf)
+GAAGAATAGATAGGGA	malignant (hi-conf)
+GAAGAATAGTCCTGTA	ambiguous
+GAAGAATCAGCGCGTT	malignant (hi-conf)
+GAAGAATCAGCGTTGC	ambiguous
+GAAGAATGTACCTTCC	ambiguous
+GAAGAATTCCAATGCA	malignant (hi-conf)
+GAAGCCCGTAGGCAAC	ambiguous
+GAAGCCCTCCGCAAAT	normal (hi-conf)
+GAAGCGAAGAAGTATC	normal (hi-conf)
+GAAGCGAAGCGAGTAC	malignant (hi-conf)
+GAAGCGAAGCTCGGCT	normal (hi-conf)
+GAAGCGACAAGTCCAT	malignant (hi-conf)
+GAAGCGATCTATTTCG	normal (hi-conf)
+GAAGGACAGAAACCAT	ambiguous
+GAAGGACGTGGATTTC	normal (hi-conf)
+GAAGGACGTTGGATCT	ambiguous
+GAAGGACTCAAGAGGC	ambiguous
+GAAGGACTCACCACAA	normal (hi-conf)
+GAAGGGTCAGGTAGTG	normal (hi-conf)
+GAAGGGTGTAAGTTGA	normal (hi-conf)
+GAAGGGTGTCAGTCCG	ambiguous
+GAAGGGTTCCCGATCT	normal (hi-conf)
+GAAGGGTTCTGGAAGG	ambiguous
+GAAGTAAAGCCTCAAT	malignant (hi-conf)
+GAAGTAATCGTTGCCT	malignant (hi-conf)
+GAAGTAATCTCCGTGT	ambiguous
+GAATAGAAGACAACTA	ambiguous
+GAATAGACAAGCCCAC	malignant (hi-conf)
+GAATAGACACCGTCTT	ambiguous
+GAATAGACACTACCCT	ambiguous
+GAATAGACAGCACGAA	ambiguous
+GAATAGAGTCTAGTGT	malignant (hi-conf)
+GAATAGATCTTTGCGC	ambiguous
+GAATCACAGGTAAACT	ambiguous
+GAATCACAGTGATCGG	ambiguous
+GAATCACCATTGACTG	ambiguous
+GAATCACTCAAATAGG	normal (hi-conf)
+GAATCGTGTCTTGCTC	ambiguous
+GAATCGTTCGACGATT	normal (hi-conf)
+GAATCGTTCTTCTGGC	ambiguous
+GACACGCAGGTGCCTC	ambiguous
+GACACGCCACCGGAAA	ambiguous
+GACACGCCATCATTTC	malignant (hi-conf)
+GACACGCGTCCTGTCT	ambiguous
+GACAGCCTCGAGATGG	normal (hi-conf)
+GACATCAAGGAACTCG	ambiguous
+GACATCACACAGCTTA	normal (hi-conf)
+GACATCACACGACAGA	ambiguous
+GACATCACAGCTGCCA	ambiguous
+GACATCAGTAAGGTCG	malignant (hi-conf)
+GACATCAGTAGTACGG	ambiguous
+GACATCAGTGATACCT	malignant (hi-conf)
+GACATCAGTGCGGTAA	normal (hi-conf)
+GACATCAGTGTCCATA	ambiguous
+GACCAATAGCTGACTT	ambiguous
+GACCAATCAAACGGCA	malignant (hi-conf)
+GACCAATCATGAGAAT	normal (hi-conf)
+GACCAATGTAACGATA	ambiguous
+GACCAATGTATAGGGC	normal (hi-conf)
+GACCAATTCTCATTAC	malignant (hi-conf)
+GACCAATTCTTGATTC	malignant (hi-conf)
+GACCCTTAGAGGGTCT	ambiguous
+GACCCTTCAGGTTACT	malignant (hi-conf)
+GACCCTTCATGCCATA	malignant (hi-conf)
+GACCCTTGTGACAGGT	ambiguous
+GACCCTTGTGTTCAGT	normal (hi-conf)
+GACCGTGAGATCCTAC	ambiguous
+GACCGTGAGTAGTGCG	ambiguous
+GACCGTGCACGACGAA	malignant (hi-conf)
+GACCGTGGTTAAGACA	normal (hi-conf)
+GACCGTGTCCCATAGA	malignant (hi-conf)
+GACCTTCAGCCTCTTC	normal (hi-conf)
+GACCTTCCACCGTGAC	normal (hi-conf)
+GACCTTCGTATGAAAC	normal (hi-conf)
+GACCTTCGTCGTGATT	malignant (hi-conf)
+GACCTTCGTTACGGAG	ambiguous
+GACCTTCGTTTACTGG	ambiguous
+GACCTTCTCTCTCAAT	normal (hi-conf)
+GACGCTGCAATCCTAG	ambiguous
+GACGCTGGTAGATCCT	normal (hi-conf)
+GACGCTGGTCCTCCTA	ambiguous
+GACGCTGTCCGAGAAG	ambiguous
+GACGTTAAGGATACGC	ambiguous
+GACGTTAAGTTGTCAC	normal (hi-conf)
+GACGTTACACAGCGCT	normal (hi-conf)
+GACGTTAGTACTTGTG	ambiguous
+GACGTTAGTCTACACA	ambiguous
+GACGTTAGTTGTGTAC	ambiguous
+GACGTTATCATAAGGA	normal (hi-conf)
+GACGTTATCGAGCCAC	ambiguous
+GACGTTATCTAAGCCA	ambiguous
+GACTATGAGGGCAATC	ambiguous
+GACTATGGTTCGTGCG	ambiguous
+GACTCAAAGAAACTGT	malignant (hi-conf)
+GACTCAAAGTCTCGTA	ambiguous
+GACTCAACAACTCATG	normal (hi-conf)
+GACTCAAGTCTTCAAG	ambiguous
+GACTCAAGTTGACTGT	malignant (hi-conf)
+GACTCAATCAGTGTGT	malignant (hi-conf)
+GACTCAATCGAGAACG	normal (hi-conf)
+GACTCTCAGGCGCTCT	malignant (hi-conf)
+GACTCTCAGGTAACTA	ambiguous
+GACTCTCCAACTCCAA	malignant (hi-conf)
+GACTCTCCATTAAAGG	normal (hi-conf)
+GACTCTCTCGATCCAA	normal (hi-conf)
+GACTCTCTCGGTCACG	normal (hi-conf)
+GACTCTCTCTCTCGCA	malignant (hi-conf)
+GACTGATCAGACCCGT	normal (hi-conf)
+GACTGATCAGGTATGG	ambiguous
+GACTGATCATGGCTAT	ambiguous
+GACTGATTCTTGATTC	ambiguous
+GACTTCCCATAAGCAA	normal (hi-conf)
+GACTTCCGTCTACACA	ambiguous
+GACTTCCTCGACGCGT	ambiguous
+GAGAAATAGTGGTTCT	normal (hi-conf)
+GAGAAATCAAGTGCAG	normal (hi-conf)
+GAGACCCCAGTGTGCC	malignant (hi-conf)
+GAGACCCGTGATCATC	ambiguous
+GAGACCCGTTGTGTTG	ambiguous
+GAGACCCTCAACACCA	malignant (hi-conf)
+GAGACCCTCCTAAGTG	ambiguous
+GAGACCCTCTCCGATC	ambiguous
+GAGACTTAGTAAGGGA	ambiguous
+GAGACTTCATCAGTGT	malignant (hi-conf)
+GAGACTTCATGAAAGT	normal (hi-conf)
+GAGACTTTCTGGGCCA	normal (hi-conf)
+GAGAGGTAGCTGAAGC	normal (hi-conf)
+GAGAGGTCACTACAGT	ambiguous
+GAGAGGTGTCGGCCTA	normal (hi-conf)
+GAGAGGTTCACATACG	ambiguous
+GAGATGGAGTAGTCAA	normal (hi-conf)
+GAGATGGGTCAAAGCG	normal (hi-conf)
+GAGCCTGCAAGTTCGT	normal (hi-conf)
+GAGCCTGCACACAGAG	ambiguous
+GAGCCTGCACTGCGTG	normal (hi-conf)
+GAGCCTGCAGACGATG	normal (hi-conf)
+GAGCCTGCAGCAGAAC	normal (hi-conf)
+GAGCCTGTCCACAAGT	malignant (hi-conf)
+GAGCTGCAGGCCGCTT	ambiguous
+GAGCTGCAGTGCGCTC	ambiguous
+GAGCTGCCACGCTGAC	malignant (hi-conf)
+GAGCTGCCACTGGAAG	malignant (hi-conf)
+GAGCTGCGTCAACCTA	malignant (hi-conf)
+GAGCTGCGTGGCTCTG	normal (hi-conf)
+GAGCTGCTCATGAGAA	normal (hi-conf)
+GAGCTGCTCTCTAAGG	ambiguous
+GAGGCAAAGCTGTTAC	malignant (hi-conf)
+GAGGCAAGTAGCACAG	normal (hi-conf)
+GAGGCAATCGCCCAGA	ambiguous
+GAGGCCTCACCTGAAT	malignant (hi-conf)
+GAGGCCTCACTATCCC	normal (hi-conf)
+GAGGCCTGTCATCGGC	malignant (hi-conf)
+GAGGCCTGTCTTACAG	normal (hi-conf)
+GAGGGATAGCGTATAA	ambiguous
+GAGGGATTCCATACAG	ambiguous
+GAGGGATTCCTGTACC	normal (hi-conf)
+GAGGGATTCGTGCAGC	malignant (hi-conf)
+GAGGGTAAGCGGCTCT	normal (hi-conf)
+GAGGGTAAGTTGTAAG	normal (hi-conf)
+GAGGGTACACTTGTCC	normal (hi-conf)
+GAGGGTAGTATGTCCA	normal (hi-conf)
+GAGGGTATCTCCGAAA	normal (hi-conf)
+GAGTCATCAGAGTGAC	ambiguous
+GAGTCATGTACGGGAT	malignant (hi-conf)
+GAGTCTAAGAAGGCTC	ambiguous
+GAGTCTACACTGCGTG	ambiguous
+GAGTCTATCCTGGGAC	malignant (hi-conf)
+GAGTCTATCGACCATA	ambiguous
+GAGTCTATCTATCGCC	normal (hi-conf)
+GAGTGAGGTAGTGCGA	ambiguous
+GAGTGAGGTTGGATCT	normal (hi-conf)
+GAGTGAGTCACTCGAA	malignant (hi-conf)
+GAGTGAGTCAGCGCGT	ambiguous
+GAGTGAGTCCAGTTCC	ambiguous
+GAGTGAGTCCCGTGTT	malignant (hi-conf)
+GAGTGTTAGTATGTAG	malignant (hi-conf)
+GAGTGTTCAAGGCAAC	ambiguous
+GAGTGTTCAGGCTACC	malignant (hi-conf)
+GAGTGTTTCGCTCATC	normal (hi-conf)
+GAGTTACAGTATCCTG	ambiguous
+GAGTTACAGTGGTTGG	normal (hi-conf)
+GAGTTACGTATCTCTT	ambiguous
+GAGTTACGTTAAGGAT	ambiguous
+GAGTTACTCTCGCGTT	ambiguous
+GAGTTGTAGCCGCTTG	ambiguous
+GAGTTGTCATCCAATG	malignant (hi-conf)
+GAGTTGTTCGTTCATT	ambiguous
+GAGTTGTTCTCTCTAA	normal (hi-conf)
+GAGTTTGAGTAGTCTC	malignant (hi-conf)
+GAGTTTGAGTATCTGC	normal (hi-conf)
+GAGTTTGGTAATGCTC	ambiguous
+GAGTTTGGTGAATGAT	malignant (hi-conf)
+GAGTTTGTCCGTATAG	ambiguous
+GATAGAAAGAGTCGAC	malignant (hi-conf)
+GATAGAAAGCATCTTG	malignant (hi-conf)
+GATAGAAAGCGAGTAC	ambiguous
+GATAGAACAAACGAGC	normal (hi-conf)
+GATAGAACAGCTACAT	ambiguous
+GATAGAACAGGACGAT	malignant (hi-conf)
+GATAGAATCACACCCT	ambiguous
+GATAGAATCGCAATTG	ambiguous
+GATAGCTCAACCGTGC	ambiguous
+GATAGCTGTACACGCC	malignant (hi-conf)
+GATAGCTGTACACTCA	normal (hi-conf)
+GATAGCTTCCATTTGT	ambiguous
+GATAGCTTCCGGTTCT	ambiguous
+GATAGCTTCGTCAGAT	normal (hi-conf)
+GATCACAAGAGCATAT	ambiguous
+GATCACAAGTAGTCCT	ambiguous
+GATCACACAACCAACT	ambiguous
+GATCACAGTAATGCTC	ambiguous
+GATCACAGTAGGAGTC	ambiguous
+GATCACAGTCGATGCC	ambiguous
+GATCACAGTTTCTTAC	malignant (hi-conf)
+GATCACATCACAAGAA	ambiguous
+GATCAGTAGAGTCACG	ambiguous
+GATCAGTAGGATGCGT	malignant (hi-conf)
+GATCAGTCAGATCACT	normal (hi-conf)
+GATCAGTCATACCGTA	ambiguous
+GATCAGTGTACCGCGT	ambiguous
+GATCAGTTCCGGTAAT	ambiguous
+GATCAGTTCTTTCGAT	malignant (hi-conf)
+GATCATGCAACCCTCT	normal (hi-conf)
+GATCATGTCAAGCTTG	malignant (hi-conf)
+GATCCCTAGCCAAGTG	normal (hi-conf)
+GATCCCTCACAACGCC	malignant (hi-conf)
+GATCCCTTCATACGGT	ambiguous
+GATCCCTTCGTGGGAA	malignant (hi-conf)
+GATCCCTTCTCATAGG	ambiguous
+GATCGTAAGACCAAAT	normal (hi-conf)
+GATCGTAGTCATGCAT	ambiguous
+GATGACTAGTCACTGT	malignant (hi-conf)
+GATGACTCAAATTAGG	normal (hi-conf)
+GATGACTCAGCCCACA	malignant (hi-conf)
+GATGACTGTACGGTTT	ambiguous
+GATGAGGCAACTGATC	normal (hi-conf)
+GATGAGGTCAGTCCGG	malignant (hi-conf)
+GATGAGGTCTGTTGGA	normal (hi-conf)
+GATGATCAGGTCTTTG	malignant (hi-conf)
+GATGATCCAACTTCTT	malignant (hi-conf)
+GATGATCCACGCAAAG	malignant (hi-conf)
+GATGATCCAGAATCGG	ambiguous
+GATGATCCAGATCCAT	ambiguous
+GATGATCCATTGACTG	malignant (hi-conf)
+GATGATCGTTCGGTCG	malignant (hi-conf)
+GATGATCTCACCTCGT	ambiguous
+GATGATCTCTGGACTA	malignant (hi-conf)
+GATGCTAAGGATGGCT	ambiguous
+GATGCTAAGGTCCGAA	ambiguous
+GATGCTACAAGGTTGG	normal (hi-conf)
+GATGCTAGTGTTCGAT	ambiguous
+GATGCTAGTTTGTTCT	normal (hi-conf)
+GATGCTATCATCACCC	malignant (hi-conf)
+GATGGAGAGGGAGGCA	ambiguous
+GATGGAGGTAGACAAT	ambiguous
+GATGGAGGTGTCCCTT	malignant (hi-conf)
+GATGGAGGTTAGGCCC	ambiguous
+GATGGAGTCCGCGGAT	ambiguous
+GATGGAGTCTAGCCTC	ambiguous
+GATGTTGAGTATCTGC	normal (hi-conf)
+GATGTTGCACACAGCC	malignant (hi-conf)
+GATGTTGCATTGAGCT	malignant (hi-conf)
+GATGTTGGTAGCGCCT	ambiguous
+GATTCGAAGCACTAGG	normal (hi-conf)
+GATTCGACATGTGTCA	malignant (hi-conf)
+GATTCGAGTACGTACT	normal (hi-conf)
+GATTCGAGTGACAGCA	ambiguous
+GATTCGAGTTCCCACT	normal (hi-conf)
+GATTCGATCCCAATAG	malignant (hi-conf)
+GATTCTTCAAGGTCTT	malignant (hi-conf)
+GATTCTTCAGCGACAA	ambiguous
+GATTCTTTCATGAGGG	normal (hi-conf)
+GATTGGTAGAGTAACT	normal (hi-conf)
+GATTGGTAGATCGCCC	normal (hi-conf)
+GATTGGTAGTCGGGAT	normal (hi-conf)
+GATTGGTGTCCTCCTA	ambiguous
+GATTGGTGTCGTAATC	ambiguous
+GATTGGTGTTGCTGAT	ambiguous
+GATTGGTTCGCACGAC	ambiguous
+GATTTCTAGAATAGTC	ambiguous
+GATTTCTGTACGGGAT	ambiguous
+GATTTCTGTCCTCCTA	ambiguous
+GATTTCTGTGGTGATG	malignant (hi-conf)
+GATTTCTTCACATACG	malignant (hi-conf)
+GATTTCTTCACCTGGG	ambiguous
+GCAACATAGATCGCTT	malignant (hi-conf)
+GCAACATAGGAAGTGA	ambiguous
+GCAACATAGGACAGTC	normal (hi-conf)
+GCAACATAGTACAACA	malignant (hi-conf)
+GCAACATCACCAAAGG	ambiguous
+GCAACATGTACTGTTG	ambiguous
+GCAACATGTCAGCGTC	normal (hi-conf)
+GCAACATTCGCGCCAA	malignant (hi-conf)
+GCAACCGGTCTACGAT	malignant (hi-conf)
+GCAACCGGTCTTACAG	normal (hi-conf)
+GCACATACAAGGTTGG	ambiguous
+GCACATACATGCCGGT	ambiguous
+GCACATAGTCAGTTTG	malignant (hi-conf)
+GCACATAGTGAGAACC	normal (hi-conf)
+GCACATATCAAGCTTG	ambiguous
+GCACATATCCGTAGGC	normal (hi-conf)
+GCACGGTCACAGTGAG	malignant (hi-conf)
+GCACGGTCAGACCAAG	normal (hi-conf)
+GCACGGTCAGCGTTTA	ambiguous
+GCACGGTGTAATGCTC	malignant (hi-conf)
+GCACGGTGTAGTCTTG	ambiguous
+GCACGGTGTCGTCGGT	normal (hi-conf)
+GCACGGTTCCACATAG	ambiguous
+GCACGGTTCGAGCCTG	normal (hi-conf)
+GCACGGTTCTCTGCTG	normal (hi-conf)
+GCACGTGAGACCAAGC	ambiguous
+GCACGTGCAGACGGAT	ambiguous
+GCACGTGGTCCGGTCA	ambiguous
+GCACGTGTCGATCCAA	ambiguous
+GCACGTGTCGCCTTGT	ambiguous
+GCACTAATCACCTCTG	malignant (hi-conf)
+GCACTAATCGATTTCT	ambiguous
+GCACTAATCTCATGGA	normal (hi-conf)
+GCAGCCAAGCTTCTAG	ambiguous
+GCAGCCACACACGTGC	malignant (hi-conf)
+GCAGCCACAGCGGTCT	normal (hi-conf)
+GCAGCCACATCGAGCC	malignant (hi-conf)
+GCAGCCATCCAAAGGG	ambiguous
+GCAGCTGAGATAACGT	normal (hi-conf)
+GCAGCTGAGGAGAATG	ambiguous
+GCAGCTGCATGTGGTT	malignant (hi-conf)
+GCAGCTGGTATCGTTG	ambiguous
+GCAGCTGTCTTGATTC	normal (hi-conf)
+GCAGGCTCACACCTGG	normal (hi-conf)
+GCAGGCTCATGGATCT	malignant (hi-conf)
+GCAGGCTGTGTCACAT	ambiguous
+GCAGTTACAGAGACTG	ambiguous
+GCAGTTACATGACAAA	normal (hi-conf)
+GCAGTTAGTGAGATCG	malignant (hi-conf)
+GCAGTTATCAGTCACA	malignant (hi-conf)
+GCAGTTATCATACGGT	ambiguous
+GCATCGGAGCTGTTAC	normal (hi-conf)
+GCATCGGAGGGCATGT	ambiguous
+GCATCGGTCACCCTTG	ambiguous
+GCATCTCAGCCGCTTG	malignant (hi-conf)
+GCATCTCCACCGTGGT	normal (hi-conf)
+GCATCTCGTAGTTAGA	ambiguous
+GCATCTCGTCACCGCA	ambiguous
+GCATCTCGTGCTCTTC	ambiguous
+GCATCTCGTTGCCTAA	malignant (hi-conf)
+GCATCTCGTTTCGTGA	normal (hi-conf)
+GCATCTCTCATCACCC	malignant (hi-conf)
+GCATCTCTCCCTTTGG	ambiguous
+GCATCTCTCTTGCGCT	malignant (hi-conf)
+GCATGATAGATGCTAA	normal (hi-conf)
+GCATGATCAGTGGCTC	ambiguous
+GCATGATCATGACGTT	malignant (hi-conf)
+GCATGATGTGAGACCA	ambiguous
+GCATGATTCCCAGGAC	ambiguous
+GCATGATTCCCTCAAC	normal (hi-conf)
+GCATGATTCCTTATGT	ambiguous
+GCATGATTCGGTAAGG	ambiguous
+GCATGATTCGTGCATA	ambiguous
+GCATGATTCTTTGATC	ambiguous
+GCATTAGAGCGGGTAT	malignant (hi-conf)
+GCATTAGCAGCCGTTG	ambiguous
+GCATTAGGTACGACAG	ambiguous
+GCATTAGTCACCGACG	normal (hi-conf)
+GCATTAGTCGGCTTGG	ambiguous
+GCCAACGGTGAGCTCC	malignant (hi-conf)
+GCCAGCAAGAGCATCG	malignant (hi-conf)
+GCCAGCACACATTACG	ambiguous
+GCCAGCACACGCGCAT	normal (hi-conf)
+GCCAGCATCCTACCAC	ambiguous
+GCCAGCATCGTTATCT	ambiguous
+GCCAGGTAGCGATGGT	normal (hi-conf)
+GCCAGGTTCGTGACTA	malignant (hi-conf)
+GCCAGTGAGCCTAGGA	malignant (hi-conf)
+GCCAGTGCAGTATGAA	normal (hi-conf)
+GCCAGTGGTGCATCTA	malignant (hi-conf)
+GCCAGTGGTGGCTGCT	malignant (hi-conf)
+GCCAGTGTCCGATGTA	normal (hi-conf)
+GCCATGGAGTCGTTAC	ambiguous
+GCCATGGCACCTTCCA	ambiguous
+GCCATGGGTCGCTTAA	ambiguous
+GCCATGGGTGACGTCC	normal (hi-conf)
+GCCATGGGTTCCTTGC	ambiguous
+GCCATTCAGTAGTCCT	malignant (hi-conf)
+GCCATTCCACCACATA	ambiguous
+GCCATTCCATAATCGC	malignant (hi-conf)
+GCCCAGAAGACTCCGC	ambiguous
+GCCCAGAAGAGCGACT	malignant (hi-conf)
+GCCCAGAAGAGTCTGG	malignant (hi-conf)
+GCCCAGACAGGCTACC	ambiguous
+GCCCAGAGTACCTGTA	malignant (hi-conf)
+GCCCAGATCAATCCAG	ambiguous
+GCCCAGATCAGCAATC	ambiguous
+GCCCAGATCATTTGGG	normal (hi-conf)
+GCCCGAACACCCATAA	malignant (hi-conf)
+GCCCGAACATCCGTTC	malignant (hi-conf)
+GCCCGAAGTCTAGTGT	ambiguous
+GCCCGAAGTTCCGGTG	normal (hi-conf)
+GCCCGAATCATTCGGA	malignant (hi-conf)
+GCCCGAATCGACATTG	ambiguous
+GCCGATGAGCCGTTGC	malignant (hi-conf)
+GCCGATGCAAGCGCTC	ambiguous
+GCCGATGGTGTCATCA	ambiguous
+GCCGATGGTTGCTCCT	malignant (hi-conf)
+GCCGTGAAGGCGCTCT	ambiguous
+GCCGTGACACAGCTGC	normal (hi-conf)
+GCCGTGACAGCCCACA	malignant (hi-conf)
+GCCGTGATCATTGGTG	ambiguous
+GCCGTGATCCAGCAAT	malignant (hi-conf)
+GCCTGTTAGGAAAGTG	normal (hi-conf)
+GCCTGTTAGGTTGGTG	ambiguous
+GCCTGTTCATGACAGG	ambiguous
+GCGAGAAAGGCCTAAG	ambiguous
+GCGAGAAAGGCGTCCT	normal (hi-conf)
+GCGAGAAAGTCGAAGC	normal (hi-conf)
+GCGAGAAGTCTTCAAG	ambiguous
+GCGAGAATCAAACCTG	malignant (hi-conf)
+GCGATCGGTATGATCC	malignant (hi-conf)
+GCGATCGGTTTACGAC	normal (hi-conf)
+GCGATCGTCACCATCC	ambiguous
+GCGATCGTCGGATACT	ambiguous
+GCGGAAAAGGGAGGCA	ambiguous
+GCGGAAACATAGATGA	ambiguous
+GCGGAAACATCGGCCA	ambiguous
+GCGGAAAGTCGCCTAG	normal (hi-conf)
+GCGGAAAGTGCGACAA	ambiguous
+GCGGAAAGTGGTCCGT	normal (hi-conf)
+GCGGAAATCATTACGG	ambiguous
+GCGGATCCAGACGCTC	ambiguous
+GCGGATCGTGGCATCC	malignant (hi-conf)
+GCGTGCAAGCTCCCTT	normal (hi-conf)
+GCGTGCACAGGACGAT	ambiguous
+GCGTGCAGTACGTAGG	ambiguous
+GCGTGCAGTCCACGCA	normal (hi-conf)
+GCGTGCAGTGTTGCCG	ambiguous
+GCGTGCATCATTTACC	ambiguous
+GCGTGCATCCTAGCGG	ambiguous
+GCGTGCATCGCTTGAA	ambiguous
+GCGTTTCAGATCCCGC	malignant (hi-conf)
+GCGTTTCCACCCTCTA	ambiguous
+GCGTTTCCATCGTCCT	ambiguous
+GCGTTTCGTCATGGCC	malignant (hi-conf)
+GCGTTTCTCATTGGTG	ambiguous
+GCTACAACAAACCGGA	ambiguous
+GCTACAACAATGTCTG	ambiguous
+GCTACAACACCCTGAG	malignant (hi-conf)
+GCTACAACACGGTGTC	malignant (hi-conf)
+GCTACAATCGTGCGAC	ambiguous
+GCTACCTAGCATGGGT	normal (hi-conf)
+GCTACCTAGCTCCATA	ambiguous
+GCTCAAAAGCTGAGCA	ambiguous
+GCTCAAACAAACCATC	malignant (hi-conf)
+GCTCAAAGTTGCATCA	malignant (hi-conf)
+GCTCAAATCGCGTCGA	normal (hi-conf)
+GCTGAATAGCAAATCA	normal (hi-conf)
+GCTGAATAGGGCAATC	ambiguous
+GCTGAATAGTAACGAT	ambiguous
+GCTGAATAGTCTGCGC	ambiguous
+GCTGAATCAAATCAGA	normal (hi-conf)
+GCTGAATCACTACAGT	normal (hi-conf)
+GCTGAATGTTGTCATG	malignant (hi-conf)
+GCTGAATTCCTGGGAC	ambiguous
+GCTGCAGAGACGAGCT	normal (hi-conf)
+GCTGCAGTCCACGTCT	ambiguous
+GCTGCAGTCCTCATAT	malignant (hi-conf)
+GCTGCAGTCGTTCTAT	normal (hi-conf)
+GCTGGGTAGTATCCTG	normal (hi-conf)
+GCTGGGTCACAGTCGC	normal (hi-conf)
+GCTGGGTGTAGCACAG	malignant (hi-conf)
+GCTGGGTGTGTCCTAA	ambiguous
+GCTGGGTTCACCCTTG	normal (hi-conf)
+GCTGGGTTCACCGACG	ambiguous
+GCTTCACAGTATGGAT	normal (hi-conf)
+GCTTCACCAATGAGCG	ambiguous
+GCTTCACGTCCACACG	malignant (hi-conf)
+GCTTCACGTTCTCACC	malignant (hi-conf)
+GCTTCACGTTGATCGT	ambiguous
+GCTTGGGAGAATAGTC	malignant (hi-conf)
+GCTTGGGAGCTGTTAC	ambiguous
+GCTTGGGAGTATGGCG	ambiguous
+GCTTGGGCAAGATCCT	ambiguous
+GCTTGGGGTCTGTAGT	malignant (hi-conf)
+GCTTGGGTCCGTGACG	ambiguous
+GCTTGGGTCCTCAGAA	normal (hi-conf)
+GCTTTCGAGAATTGCA	malignant (hi-conf)
+GCTTTCGGTGCCTACG	normal (hi-conf)
+GCTTTCGTCAGGACGA	ambiguous
+GCTTTCGTCCATCTGC	ambiguous
+GCTTTCGTCGTAACCA	ambiguous
+GGAACCCTCCAACTAG	normal (hi-conf)
+GGAACCCTCTCTCTAA	normal (hi-conf)
+GGAAGTGCACTGAGTT	malignant (hi-conf)
+GGAAGTGGTACAATAG	malignant (hi-conf)
+GGAAGTGTCATTCCTA	ambiguous
+GGAATCTAGCACTAAA	ambiguous
+GGAATCTAGTAGCTCT	ambiguous
+GGAATCTCAGCGAGTA	malignant (hi-conf)
+GGAATCTCAGCTACCG	ambiguous
+GGAATCTCATCTGCGG	malignant (hi-conf)
+GGAATGGAGGCTCAAG	ambiguous
+GGAATGGAGGCTTCCG	normal (hi-conf)
+GGAATGGAGTTATGGA	ambiguous
+GGAATGGCAATACCCA	malignant (hi-conf)
+GGAATGGGTAGCTCGC	malignant (hi-conf)
+GGAATGGTCAGGAAAT	malignant (hi-conf)
+GGACGTCAGAAGTATC	ambiguous
+GGACGTCAGTAACGAT	malignant (hi-conf)
+GGACGTCCAGCGGTCT	malignant (hi-conf)
+GGACGTCCAGCGTATT	ambiguous
+GGACGTCTCTTACCGC	malignant (hi-conf)
+GGAGAACAGCTGAAAT	ambiguous
+GGAGAACCATACCATG	ambiguous
+GGAGAACTCCAGCAAT	ambiguous
+GGAGAACTCGGCCAAC	ambiguous
+GGAGAACTCTAGACCA	malignant (hi-conf)
+GGAGAACTCTAGCATG	malignant (hi-conf)
+GGAGATGAGCCTGGAA	normal (hi-conf)
+GGAGATGAGGAGATAG	ambiguous
+GGAGATGAGGTTCATC	ambiguous
+GGAGATGCAACTGAAA	ambiguous
+GGAGATGGTAGTACGG	malignant (hi-conf)
+GGAGATGGTTATAGAG	normal (hi-conf)
+GGAGATGTCGTCAAAC	malignant (hi-conf)
+GGAGATGTCTAGTCAG	normal (hi-conf)
+GGAGCAAAGCACTGGA	ambiguous
+GGAGCAAAGGAGAGTA	normal (hi-conf)
+GGAGCAACACGTTCGG	normal (hi-conf)
+GGAGCAAGTTGCTGAT	ambiguous
+GGAGCAATCAAAGGTA	ambiguous
+GGAGGATCAATGGCCC	malignant (hi-conf)
+GGAGGATCAGGTTTAC	normal (hi-conf)
+GGAGGATCATAACAGA	malignant (hi-conf)
+GGAGGATGTGACTCTA	ambiguous
+GGAGGTACACGCTGCA	normal (hi-conf)
+GGAGGTACATCCTTGC	malignant (hi-conf)
+GGAGGTACATGTTCAG	normal (hi-conf)
+GGAGGTAGTAACTGCT	ambiguous
+GGAGGTAGTACTAGCT	ambiguous
+GGAGGTAGTACTCCGG	malignant (hi-conf)
+GGAGGTAGTGGCTAGA	ambiguous
+GGATCTAAGCAAGCCA	ambiguous
+GGATCTACAGTTCACA	ambiguous
+GGATCTAGTAAGGTCG	ambiguous
+GGATCTAGTCATCTAG	ambiguous
+GGATCTAGTTCTCCTG	normal (hi-conf)
+GGATGTTAGACTTCAC	malignant (hi-conf)
+GGATGTTCACATAACC	normal (hi-conf)
+GGATGTTTCCTATTTG	ambiguous
+GGATGTTTCTCTCCGA	malignant (hi-conf)
+GGCACGTTCAATCGGT	ambiguous
+GGCACGTTCCACATAG	normal (hi-conf)
+GGCAGTCAGAGCCGTA	malignant (hi-conf)
+GGCAGTCAGCTAAATG	ambiguous
+GGCAGTCCAGATCACT	ambiguous
+GGCAGTCGTGCCCACA	ambiguous
+GGCAGTCGTTATTCCT	ambiguous
+GGCAGTCTCGGATACT	ambiguous
+GGCGTCAAGCTACTGT	malignant (hi-conf)
+GGCGTCAAGTCAGGGT	malignant (hi-conf)
+GGCGTCACATCGGAAG	normal (hi-conf)
+GGCGTCAGTAGTGCGA	malignant (hi-conf)
+GGCGTCAGTATCGTAC	normal (hi-conf)
+GGCGTCAGTGGCTTGC	ambiguous
+GGCGTCATCTACGGTA	malignant (hi-conf)
+GGCTGTGAGTCGGGAT	normal (hi-conf)
+GGCTGTGCACGAGGAT	normal (hi-conf)
+GGCTGTGTCGCCGATG	malignant (hi-conf)
+GGCTGTGTCTCGAGTA	malignant (hi-conf)
+GGCTTGGAGAATACAC	normal (hi-conf)
+GGCTTGGCACATTCTT	normal (hi-conf)
+GGCTTGGGTATCACGT	malignant (hi-conf)
+GGCTTGGGTCCAAGAG	normal (hi-conf)
+GGCTTGGTCGGCTTCT	normal (hi-conf)
+GGCTTGGTCTATCGCC	ambiguous
+GGCTTTCAGGGTGAGG	ambiguous
+GGCTTTCGTGTATACC	malignant (hi-conf)
+GGGAAGTAGATCGGTG	normal (hi-conf)
+GGGAAGTCACGGAAGT	malignant (hi-conf)
+GGGAAGTCACTCAAGT	normal (hi-conf)
+GGGAAGTGTATGGTAA	malignant (hi-conf)
+GGGACAAAGAGGTATT	normal (hi-conf)
+GGGACAAAGAGGTCGT	ambiguous
+GGGACAAAGGGCTAAC	normal (hi-conf)
+GGGACAAAGTATGAAC	malignant (hi-conf)
+GGGACAATCGAACTCA	ambiguous
+GGGACCTAGCCGAACA	normal (hi-conf)
+GGGACCTAGGTTACCT	ambiguous
+GGGACCTAGTGTCATC	normal (hi-conf)
+GGGACCTCACGTACAT	malignant (hi-conf)
+GGGACCTCATCGAACT	malignant (hi-conf)
+GGGACCTGTGCACATT	normal (hi-conf)
+GGGACCTGTTTGGCTA	normal (hi-conf)
+GGGACCTTCCTTGACC	normal (hi-conf)
+GGGACTCAGCTAGTTC	ambiguous
+GGGACTCAGTGCACCC	malignant (hi-conf)
+GGGACTCAGTGGTTCT	ambiguous
+GGGACTCCATATCGGT	normal (hi-conf)
+GGGACTCCATGATAGA	ambiguous
+GGGACTCTCTCCAAGA	normal (hi-conf)
+GGGAGATAGAAACTAC	ambiguous
+GGGAGATGTCCCTAAA	ambiguous
+GGGAGATTCCTTCGAC	normal (hi-conf)
+GGGAGATTCGGTAAGG	ambiguous
+GGGAGTAAGAAACTCA	ambiguous
+GGGAGTATCAGACAAA	ambiguous
+GGGATCCCATGGGCAA	malignant (hi-conf)
+GGGATCCGTAGCCAGA	ambiguous
+GGGATCCTCATCCTGC	normal (hi-conf)
+GGGATCCTCATCGCCT	ambiguous
+GGGATCCTCTTGGGCG	ambiguous
+GGGATGAAGCACGGAT	normal (hi-conf)
+GGGATGAAGGTAAACT	malignant (hi-conf)
+GGGATGACACCGGAAA	normal (hi-conf)
+GGGATGACAGGGTTGA	normal (hi-conf)
+GGGATGACATCGATGT	ambiguous
+GGGATGAGTGGACAGT	ambiguous
+GGGCCATAGGTAAGGA	normal (hi-conf)
+GGGCCATCAGGGTTGA	normal (hi-conf)
+GGGCCATCATCTCCCA	ambiguous
+GGGCCATGTACTAAGA	normal (hi-conf)
+GGGCCATGTGCTGTCG	malignant (hi-conf)
+GGGCGTTAGAATTGTG	malignant (hi-conf)
+GGGCGTTAGATCGACG	ambiguous
+GGGCGTTAGTCATGGG	malignant (hi-conf)
+GGGCGTTGTCTCAGGC	ambiguous
+GGGCGTTTCAGAGCGA	ambiguous
+GGGCGTTTCTTCCGTG	malignant (hi-conf)
+GGGCTACAGTGCGCTC	malignant (hi-conf)
+GGGCTACGTATGATCC	normal (hi-conf)
+GGGCTACTCTAGCAAC	ambiguous
+GGGCTCAAGCTGCCTG	normal (hi-conf)
+GGGCTCACACCAGTTA	normal (hi-conf)
+GGGCTCACAGACTGCC	malignant (hi-conf)
+GGGCTCAGTCGCTTAA	ambiguous
+GGGCTCAGTCTCAGGC	ambiguous
+GGGTAGAAGGTGCTAG	ambiguous
+GGGTAGAAGTACCGGA	normal (hi-conf)
+GGGTAGAAGTTACGTC	malignant (hi-conf)
+GGGTAGAAGTTGGCGA	normal (hi-conf)
+GGGTAGACAGACCATT	malignant (hi-conf)
+GGGTAGACAGGAACCA	ambiguous
+GGGTAGAGTCTTCTAT	ambiguous
+GGGTAGAGTTAGAAGT	ambiguous
+GGGTAGATCCCGTTGT	malignant (hi-conf)
+GGGTAGATCGTGCAGC	ambiguous
+GGGTAGATCTCGTGGG	normal (hi-conf)
+GGGTATTAGGATTCAA	ambiguous
+GGGTATTCATGGGCAA	ambiguous
+GGGTATTTCGAGTGAG	ambiguous
+GGGTATTTCTGGGTCG	normal (hi-conf)
+GGGTCACAGCTTTGTG	ambiguous
+GGGTCACAGTACGAGC	ambiguous
+GGGTCACAGTTAGTGA	ambiguous
+GGGTCACCATTGACAC	ambiguous
+GGGTCACGTAGCGCTC	ambiguous
+GGGTCACGTGCTAGCC	ambiguous
+GGGTCACTCTGTCAGA	ambiguous
+GGGTCTGAGAGTGAAG	normal (hi-conf)
+GGGTCTGAGGCTTTCA	malignant (hi-conf)
+GGGTCTGAGTCATGAA	ambiguous
+GGGTCTGCAAGCAATA	ambiguous
+GGGTCTGTCAGCCTCT	ambiguous
+GGGTCTGTCTACGGTA	ambiguous
+GGGTGAAAGAGGTATT	ambiguous
+GGGTGAACACCGTGCA	normal (hi-conf)
+GGGTGAACATGCAGCC	normal (hi-conf)
+GGGTGAAGTACCGGAA	ambiguous
+GGGTGTCCAGAGGTTG	ambiguous
+GGGTGTCTCATCGTAG	malignant (hi-conf)
+GGGTGTCTCGCTAAAC	ambiguous
+GGGTTATAGCCGGATA	normal (hi-conf)
+GGGTTATCACCAGCTG	malignant (hi-conf)
+GGGTTATCATCGATGT	ambiguous
+GGGTTATTCTGCCTGT	malignant (hi-conf)
+GGGTTATTCTTACTGT	ambiguous
+GGGTTTAAGGTCTGGA	ambiguous
+GGGTTTAAGTAGGTTA	ambiguous
+GGGTTTATCCGGTAGC	malignant (hi-conf)
+GGTAACTAGCACGTCC	normal (hi-conf)
+GGTAACTAGGATGTTA	ambiguous
+GGTAACTAGTACTCGT	normal (hi-conf)
+GGTAACTCACCGTGGT	ambiguous
+GGTAACTGTTGCTTGA	malignant (hi-conf)
+GGTAACTTCTGCTTTA	malignant (hi-conf)
+GGTAATCAGCATATGA	ambiguous
+GGTAATCAGCCTCTGG	ambiguous
+GGTAATCAGGTGCTTT	malignant (hi-conf)
+GGTAATCGTCCACATA	malignant (hi-conf)
+GGTAATCGTCTCAGGC	malignant (hi-conf)
+GGTAATCGTGTGCCTG	malignant (hi-conf)
+GGTAATCTCGTTGTAG	ambiguous
+GGTAATCTCTCGTCGT	ambiguous
+GGTAGAGAGGTCCCTG	normal (hi-conf)
+GGTAGAGCAGCGCGTT	malignant (hi-conf)
+GGTAGAGGTTACCCTC	malignant (hi-conf)
+GGTCACGAGCGATCGA	ambiguous
+GGTCACGAGGGATGTC	normal (hi-conf)
+GGTCACGAGTGATAAC	malignant (hi-conf)
+GGTCACGCACTGCGTG	ambiguous
+GGTCACGCACTTTAGG	ambiguous
+GGTCACGCAGGTGACA	normal (hi-conf)
+GGTCACGGTCATAGTC	ambiguous
+GGTCACGTCAATCCAG	malignant (hi-conf)
+GGTCTGGCACCCTAGG	ambiguous
+GGTCTGGGTCCCACGA	ambiguous
+GGTCTGGTCTTCGATT	ambiguous
+GGTGAAGAGACGCATG	malignant (hi-conf)
+GGTGAAGAGCCAGACA	ambiguous
+GGTGAAGAGGAAGTGA	ambiguous
+GGTGAAGAGTGAGGTC	ambiguous
+GGTGAAGCACGGTAGA	normal (hi-conf)
+GGTGAAGGTCACTACA	ambiguous
+GGTGAAGTCCACTTTA	malignant (hi-conf)
+GGTGAAGTCCCAGGAC	malignant (hi-conf)
+GGTGATTCAAGGGCAT	ambiguous
+GGTGATTCAGCTGTAT	ambiguous
+GGTGATTGTGGAAATT	malignant (hi-conf)
+GGTGATTTCGAGCCAC	ambiguous
+GGTGGCTAGAGCCCAA	normal (hi-conf)
+GGTGGCTAGGATTACA	normal (hi-conf)
+GGTGGCTCAAGACAAT	normal (hi-conf)
+GGTGGCTCAGAAGCTG	ambiguous
+GGTGGCTGTGCCTGAC	malignant (hi-conf)
+GGTGGCTGTGGAACAC	ambiguous
+GGTGGCTGTTCAAGGG	malignant (hi-conf)
+GGTGGCTGTTGTGGAG	malignant (hi-conf)
+GGTGTCGTCTTCACGC	malignant (hi-conf)
+GGTGTTAAGCAAGTGC	normal (hi-conf)
+GGTGTTATCGCCTATC	ambiguous
+GGTTAACAGATGACCG	normal (hi-conf)
+GGTTAACAGCCTTTGA	ambiguous
+GGTTAACAGTAACCGG	ambiguous
+GGTTAACCACAACCGC	ambiguous
+GGTTAACTCAAGTCTG	ambiguous
+GGTTCTCAGAGCTGAC	normal (hi-conf)
+GGTTCTCAGTATGAAC	ambiguous
+GGTTCTCCACAAGGTG	ambiguous
+GGTTCTCGTAGACGGT	ambiguous
+GGTTCTCGTGCAGGAT	normal (hi-conf)
+GGTTCTCGTGTTGAGG	ambiguous
+GGTTCTCTCATTGCCC	malignant (hi-conf)
+GGTTCTCTCGCTAAAC	ambiguous
+GGTTGTAAGCCGTTGC	ambiguous
+GGTTGTAAGCTCATAC	ambiguous
+GGTTGTAAGTACAGCG	ambiguous
+GGTTGTAGTAGGGTAC	ambiguous
+GGTTGTATCACGGGCT	ambiguous
+GTAACACAGGCCTGCT	normal (hi-conf)
+GTAACACGTATGGAAT	ambiguous
+GTAACACGTCGTGCCA	normal (hi-conf)
+GTAACACGTTATGTGC	malignant (hi-conf)
+GTAACCAAGTATGATG	malignant (hi-conf)
+GTAACCACAGCGCGTT	malignant (hi-conf)
+GTAACCACAGTCGGAA	malignant (hi-conf)
+GTAACCAGTGGATACG	malignant (hi-conf)
+GTAACCAGTGGGCTCT	ambiguous
+GTAACCAGTGTCCGTG	ambiguous
+GTAACCATCTCGACCT	ambiguous
+GTAAGTCAGTAGGGTC	malignant (hi-conf)
+GTAAGTCCAAGAGTTA	normal (hi-conf)
+GTAAGTCGTATCTCTT	normal (hi-conf)
+GTAAGTCGTCTCAGAT	normal (hi-conf)
+GTAAGTCTCTCCTGTG	ambiguous
+GTAATCGAGAGTGGCT	malignant (hi-conf)
+GTAATCGAGGTATCTC	normal (hi-conf)
+GTAATCGAGTGAGCCA	ambiguous
+GTAATCGCAAGCCCAC	malignant (hi-conf)
+GTAATCGCAAGTGATA	normal (hi-conf)
+GTAATCGGTCAATGGG	malignant (hi-conf)
+GTAATCGGTCCAGAAG	ambiguous
+GTAATCGGTGAATGTA	malignant (hi-conf)
+GTAATCGTCTATCACT	normal (hi-conf)
+GTAATCGTCTCCCAAC	malignant (hi-conf)
+GTAATGCAGACGACGT	malignant (hi-conf)
+GTAATGCCAGGTGTGA	normal (hi-conf)
+GTAATGCCATGTGACT	normal (hi-conf)
+GTAATGCGTCACCTTC	ambiguous
+GTAATGCTCTCGACCT	ambiguous
+GTACAACCAGCTGTAT	ambiguous
+GTACAACGTTGGAGAC	malignant (hi-conf)
+GTACAACTCCAGTTCC	ambiguous
+GTACAACTCGCCTAGG	normal (hi-conf)
+GTACAACTCGTGGTAT	malignant (hi-conf)
+GTACAGTAGTGCCGAA	ambiguous
+GTACAGTGTCTGTAGT	ambiguous
+GTAGAAAAGAGGCTGT	malignant (hi-conf)
+GTAGAAAAGAGTTCGG	normal (hi-conf)
+GTAGAAAAGTAAATGC	ambiguous
+GTAGAAACAAGATGTA	ambiguous
+GTAGAAACAGGAAGTC	ambiguous
+GTAGAAACATAGGTTC	malignant (hi-conf)
+GTAGAAAGTTAATCGC	ambiguous
+GTAGAAATCGACGTCG	normal (hi-conf)
+GTAGAAATCGATGGAG	ambiguous
+GTAGAAATCTGCCCTA	ambiguous
+GTAGAGGCATAGACTC	normal (hi-conf)
+GTAGAGGGTTTCACTT	ambiguous
+GTAGAGGTCGATGGAG	normal (hi-conf)
+GTAGATCAGCGACATG	normal (hi-conf)
+GTAGATCGTAGCGTCC	normal (hi-conf)
+GTAGATCTCAGGGTAG	ambiguous
+GTAGATCTCTCATTAC	malignant (hi-conf)
+GTAGCTAAGACAGCTG	ambiguous
+GTAGCTAAGAGTGACC	malignant (hi-conf)
+GTAGCTAAGCCGTCGT	malignant (hi-conf)
+GTAGCTACAAGTGTCT	normal (hi-conf)
+GTAGCTACACCTTCGT	ambiguous
+GTAGCTACACGACGTC	ambiguous
+GTAGCTAGTGCAAGAC	normal (hi-conf)
+GTAGCTAGTGTGGACA	malignant (hi-conf)
+GTAGCTATCGGACCAC	normal (hi-conf)
+GTAGGAGCAGGCAATG	normal (hi-conf)
+GTAGGAGGTAGGACCA	ambiguous
+GTAGGAGGTAGTCGTT	ambiguous
+GTAGGAGTCGAGCCAC	ambiguous
+GTAGGAGTCTACTGCC	malignant (hi-conf)
+GTAGGTTAGCCGGATA	ambiguous
+GTAGGTTAGCTGTTCA	malignant (hi-conf)
+GTAGGTTAGTAGCAAT	malignant (hi-conf)
+GTAGGTTAGTCAATCC	ambiguous
+GTAGGTTGTACTGAGG	normal (hi-conf)
+GTAGTACCACGATTCA	ambiguous
+GTAGTACTCTTAAGGC	ambiguous
+GTATTGGCACCCGTAG	ambiguous
+GTATTGGCACTCCTTG	ambiguous
+GTATTGGCAGCTGAAG	ambiguous
+GTATTGGCATATAGCC	malignant (hi-conf)
+GTATTGGGTGGTCCCA	normal (hi-conf)
+GTATTGGTCAAGCTGT	ambiguous
+GTATTGGTCAGTGGGA	ambiguous
+GTATTGGTCCAAATGC	malignant (hi-conf)
+GTATTGGTCTAGTACG	normal (hi-conf)
+GTATTTCAGGTTAGTA	malignant (hi-conf)
+GTATTTCCAGAGAATT	malignant (hi-conf)
+GTATTTCGTTACCCTC	malignant (hi-conf)
+GTATTTCTCCAGCTCT	normal (hi-conf)
+GTATTTCTCGAGTTGT	ambiguous
+GTCAAACAGTGCGTCC	ambiguous
+GTCAAGTAGAGCAAGA	ambiguous
+GTCAAGTAGCAAATGT	ambiguous
+GTCAAGTAGGAAAGAC	ambiguous
+GTCAAGTAGTCACGAG	ambiguous
+GTCAAGTCACCAGACC	malignant (hi-conf)
+GTCAAGTCAGGAATCG	ambiguous
+GTCAAGTCAGGCTCTG	ambiguous
+GTCAAGTCATCTTAGG	ambiguous
+GTCAAGTGTTGGGACA	normal (hi-conf)
+GTCAAGTTCGAACCAT	ambiguous
+GTCAAGTTCTTTGGAG	malignant (hi-conf)
+GTCACGGAGAAGAGCA	ambiguous
+GTCACGGAGTCACAGG	normal (hi-conf)
+GTCACGGCATCGTCCT	malignant (hi-conf)
+GTCACGGGTACCTTCC	normal (hi-conf)
+GTCACGGGTACTGCCG	ambiguous
+GTCACGGGTGTACATC	normal (hi-conf)
+GTCACGGTCGAAACAA	ambiguous
+GTCACGGTCTACGCAA	ambiguous
+GTCACTCAGTGCTCGC	malignant (hi-conf)
+GTCACTCCAAGAAATC	malignant (hi-conf)
+GTCACTCCATTGAAAG	malignant (hi-conf)
+GTCAGCGTCGGACTTA	ambiguous
+GTCAGCGTCGGTGTAT	ambiguous
+GTCATCCAGACGCAGT	ambiguous
+GTCATCCCAAGTGGGT	malignant (hi-conf)
+GTCATCCCACTGCACG	normal (hi-conf)
+GTCATCCGTACTAACC	ambiguous
+GTCATCCGTATGATCC	malignant (hi-conf)
+GTCATCCTCCAAGCTA	malignant (hi-conf)
+GTCATCCTCCACGTCT	ambiguous
+GTCATCCTCGATAACC	ambiguous
+GTCATCCTCGGTGTTA	normal (hi-conf)
+GTCATGAAGCAGAAAG	normal (hi-conf)
+GTCATGAAGTATGGAT	normal (hi-conf)
+GTCATGATCCCGTTCA	normal (hi-conf)
+GTCATTTCACCTGATA	normal (hi-conf)
+GTCATTTGTAGTTCCA	normal (hi-conf)
+GTCATTTTCATGACAC	malignant (hi-conf)
+GTCATTTTCTTCCCAG	normal (hi-conf)
+GTCCACTAGATGTTCC	ambiguous
+GTCCACTCATCCAACA	normal (hi-conf)
+GTCCACTGTCGATTAC	ambiguous
+GTCCACTGTGCAGGAT	malignant (hi-conf)
+GTCCACTTCCAAGCTA	ambiguous
+GTCCACTTCCTCGCAT	malignant (hi-conf)
+GTCCACTTCGAGCTGC	normal (hi-conf)
+GTCCCATAGAACCGCA	ambiguous
+GTCCCATAGGATTTCC	malignant (hi-conf)
+GTCCCATGTACCATAC	normal (hi-conf)
+GTCCCATGTGCATGTT	ambiguous
+GTCCTCAAGCTAGAGC	malignant (hi-conf)
+GTCCTCAAGGTGCTGA	ambiguous
+GTCCTCAAGTTTAGGA	ambiguous
+GTCCTCACAACCGGAA	ambiguous
+GTCCTCACACAGTATC	ambiguous
+GTCCTCACATTCGATG	ambiguous
+GTCCTCAGTAGGGTAC	malignant (hi-conf)
+GTCCTCAGTCCCACGA	ambiguous
+GTCCTCATCTAACGCA	ambiguous
+GTCGAATCAATCAAGA	ambiguous
+GTCGAATCAATCTGCA	normal (hi-conf)
+GTCGAATCATCAGCTA	ambiguous
+GTCGAATCATCATGAC	ambiguous
+GTCGAATGTATCCTCC	ambiguous
+GTCGAATGTTTCACTT	normal (hi-conf)
+GTCGAATTCGCGTTTC	ambiguous
+GTCGAATTCTGAGAGG	ambiguous
+GTCGCGAAGCGCCATC	ambiguous
+GTCGCGACATGCTGCG	ambiguous
+GTCGCGACATTGACTG	ambiguous
+GTCGCGAGTACGAGTG	normal (hi-conf)
+GTCGCGAGTACTCCGG	ambiguous
+GTCGCGAGTGAGGCAT	malignant (hi-conf)
+GTCGTAAAGCACAAAT	normal (hi-conf)
+GTCGTAACAACATCGT	ambiguous
+GTCGTAACAACTGCTA	normal (hi-conf)
+GTCGTAACAAGAATGT	malignant (hi-conf)
+GTCGTAAGTGTCATTG	normal (hi-conf)
+GTCGTAATCAGTAGGG	ambiguous
+GTCGTAATCGACACCG	normal (hi-conf)
+GTCGTAATCGCGCCAA	normal (hi-conf)
+GTCGTTCAGGGCTGAT	normal (hi-conf)
+GTCGTTCCACCTGCAG	malignant (hi-conf)
+GTCGTTCCAGAACATA	normal (hi-conf)
+GTCGTTCCATTGGGAG	ambiguous
+GTCGTTCGTGTTCGTA	ambiguous
+GTCGTTCGTTCTCAGA	malignant (hi-conf)
+GTCGTTCTCCAAGGGA	ambiguous
+GTCGTTCTCTCGCTTG	ambiguous
+GTCTACCAGCTACTAC	ambiguous
+GTCTACCAGGGAGAAT	normal (hi-conf)
+GTCTACCAGTTGGCGA	normal (hi-conf)
+GTCTACCCACTTGAAC	malignant (hi-conf)
+GTCTACCCAGCAGTTT	normal (hi-conf)
+GTCTACCGTAGATTAG	ambiguous
+GTCTACCGTCTCAGGC	ambiguous
+GTCTACCGTCTTGCGG	ambiguous
+GTCTAGAAGAATAGTC	normal (hi-conf)
+GTCTAGACAAGCTACT	normal (hi-conf)
+GTCTAGACAATTGCCA	ambiguous
+GTCTAGACACAAGTGG	ambiguous
+GTCTAGAGTATCGAAA	normal (hi-conf)
+GTCTAGATCCCAACTC	normal (hi-conf)
+GTCTCACCAGTTGAAA	normal (hi-conf)
+GTCTCACCATCTAACG	normal (hi-conf)
+GTCTCACTCGAAGCAG	ambiguous
+GTCTCACTCGTAGCCG	ambiguous
+GTCTGTCAGATTACCC	ambiguous
+GTCTGTCAGGAGCTGT	malignant (hi-conf)
+GTCTGTCCACGGAAGT	normal (hi-conf)
+GTCTGTCCAGACAATA	malignant (hi-conf)
+GTCTGTCCATATTCGG	ambiguous
+GTCTGTCCATCGTCCT	malignant (hi-conf)
+GTCTGTCGTTTAAGGA	normal (hi-conf)
+GTCTGTCTCGACGATT	ambiguous
+GTCTGTCTCGAGTGGA	ambiguous
+GTCTGTCTCTTCGGAA	malignant (hi-conf)
+GTCTTTAAGAGAGGTA	malignant (hi-conf)
+GTCTTTACAATTAGGA	ambiguous
+GTCTTTAGTACTAGCT	ambiguous
+GTCTTTAGTCACGTGC	ambiguous
+GTCTTTAGTCTACTGA	normal (hi-conf)
+GTCTTTAGTGATACTC	normal (hi-conf)
+GTCTTTAGTGGAAATT	ambiguous
+GTCTTTAGTTACCGTA	normal (hi-conf)
+GTCTTTATCCGGGACT	ambiguous
+GTGACGCAGCCTATCA	malignant (hi-conf)
+GTGACGCCACGCAAAG	ambiguous
+GTGACGCCACTTACAG	ambiguous
+GTGACGCCAGAGTCAG	normal (hi-conf)
+GTGACGCTCGTCGCTT	normal (hi-conf)
+GTGAGCCAGCCTCAGC	malignant (hi-conf)
+GTGAGCCAGGCGAAGG	normal (hi-conf)
+GTGAGCCCAATACGAA	ambiguous
+GTGAGCCCAGATTCGT	ambiguous
+GTGAGCCGTACTCCCT	ambiguous
+GTGAGCCGTAGACTGG	normal (hi-conf)
+GTGAGCCGTATGTCTG	ambiguous
+GTGAGCCTCCATTTAC	ambiguous
+GTGAGCCTCCCTTGGT	ambiguous
+GTGAGGAAGCGGTAGT	ambiguous
+GTGAGGAAGCTCACTA	ambiguous
+GTGAGGACACTTCAGA	normal (hi-conf)
+GTGAGGAGTCTGTTAG	ambiguous
+GTGAGGAGTGACACGA	normal (hi-conf)
+GTGAGTTAGACTGGGT	normal (hi-conf)
+GTGAGTTAGATCCCGC	ambiguous
+GTGAGTTAGCAAGTGC	malignant (hi-conf)
+GTGAGTTAGCGACTTT	ambiguous
+GTGAGTTGTAGCTGCC	malignant (hi-conf)
+GTGAGTTTCTGACGCG	ambiguous
+GTGAGTTTCTTCGGTC	normal (hi-conf)
+GTGATGTAGTGCGCTC	malignant (hi-conf)
+GTGATGTCACACGTGC	normal (hi-conf)
+GTGATGTGTACAGAGC	normal (hi-conf)
+GTGATGTGTGGTACAG	ambiguous
+GTGATGTTCGTCCTCA	ambiguous
+GTGCACGAGCCGATTT	ambiguous
+GTGCACGCAAGAATAC	malignant (hi-conf)
+GTGCAGCAGAGCATAT	normal (hi-conf)
+GTGCAGCTCCGAGATT	malignant (hi-conf)
+GTGCGTGAGGGAGTGG	ambiguous
+GTGCGTGGTACTGAGG	ambiguous
+GTGCGTGGTATACAGA	malignant (hi-conf)
+GTGCGTGTCGGAACTT	ambiguous
+GTGCGTGTCTTCACAT	ambiguous
+GTGCTGGAGTAGACAT	ambiguous
+GTGCTGGCATAGATGA	normal (hi-conf)
+GTGCTGGGTACAGGTG	malignant (hi-conf)
+GTGCTGGGTCCACTTC	ambiguous
+GTGCTGGTCGTCGCTT	malignant (hi-conf)
+GTGCTTCAGCATGTTC	normal (hi-conf)
+GTGCTTCAGCGAAACC	malignant (hi-conf)
+GTGCTTCAGTAGCTCT	ambiguous
+GTGCTTCCAGAACTAA	malignant (hi-conf)
+GTGCTTCCATACAGCT	ambiguous
+GTGCTTCCATCCTTCG	malignant (hi-conf)
+GTGCTTCGTAATGTGA	malignant (hi-conf)
+GTGCTTCGTTGGCCTG	normal (hi-conf)
+GTGGAAGCACCCAACG	ambiguous
+GTGGAAGGTCTACATG	ambiguous
+GTGGAAGGTTCCTAAG	ambiguous
+GTGGAAGTCTTCCTAA	normal (hi-conf)
+GTGGAGAAGCCTGTCG	ambiguous
+GTGGAGAAGGAATTAC	malignant (hi-conf)
+GTGGAGACAAGTGGCA	normal (hi-conf)
+GTGGAGACAGGTCTCG	ambiguous
+GTGGAGACATACTGAC	ambiguous
+GTGGAGAGTCCTCAGG	ambiguous
+GTGGAGATCGCCAATA	normal (hi-conf)
+GTGGAGATCTTGAACG	malignant (hi-conf)
+GTGGCGTCAAAGGGCT	normal (hi-conf)
+GTGGCGTGTTGTGTAC	malignant (hi-conf)
+GTGGCGTTCCATTGCC	ambiguous
+GTGGCGTTCTGTTCAT	malignant (hi-conf)
+GTGGGAAAGTATTGCC	ambiguous
+GTGGGAATCTTGGATG	normal (hi-conf)
+GTGGTTACACTTTATC	ambiguous
+GTGGTTATCCGAAGGA	normal (hi-conf)
+GTGGTTATCTTGATTC	ambiguous
+GTGTAACGTATGCGGA	ambiguous
+GTGTAACGTTCGTACA	ambiguous
+GTGTAACTCGCTCTAC	ambiguous
+GTGTAACTCTCATGGA	ambiguous
+GTGTCCTAGGAGCTGT	malignant (hi-conf)
+GTGTCCTCACCGTGAC	malignant (hi-conf)
+GTGTGATAGCCGATAG	malignant (hi-conf)
+GTGTGATAGTAAACTG	malignant (hi-conf)
+GTGTGATGTCAGACGA	malignant (hi-conf)
+GTGTGATGTGTTGCCG	ambiguous
+GTGTGATGTTCCTACC	ambiguous
+GTGTGATTCAGATGCT	ambiguous
+GTGTGGCAGAACCCGA	malignant (hi-conf)
+GTGTGGCAGGTAAGTT	ambiguous
+GTGTGGCGTATGGTTC	malignant (hi-conf)
+GTGTGGCGTTCGATTG	ambiguous
+GTGTGGCGTTGCGGAA	normal (hi-conf)
+GTGTGGCTCCAACACA	normal (hi-conf)
+GTGTGGCTCCTAAACG	normal (hi-conf)
+GTGTGGCTCGCCATAA	ambiguous
+GTGTTAGAGCACTTTG	ambiguous
+GTGTTAGCAACCGATT	ambiguous
+GTGTTAGCAGGTGGAT	malignant (hi-conf)
+GTGTTAGTCGTGCAGC	normal (hi-conf)
+GTGTTAGTCTATACGG	malignant (hi-conf)
+GTGTTCCAGGCTGAAC	malignant (hi-conf)
+GTGTTCCAGTAGCCAG	normal (hi-conf)
+GTGTTCCCAATCGCCG	ambiguous
+GTGTTCCCATTGCCGG	malignant (hi-conf)
+GTGTTCCTCCATAAGC	malignant (hi-conf)
+GTTACAGAGAAGTGTT	ambiguous
+GTTACAGAGCACTCTA	ambiguous
+GTTACAGAGTGCAAAT	ambiguous
+GTTACAGAGTTGAATG	ambiguous
+GTTACAGGTAACTGCT	malignant (hi-conf)
+GTTACAGGTGCGTGCT	ambiguous
+GTTACAGTCGCAATTG	normal (hi-conf)
+GTTACAGTCGGTAGGA	ambiguous
+GTTACAGTCTAGAACC	ambiguous
+GTTACAGTCTAGCAAC	normal (hi-conf)
+GTTACAGTCTCAAAGC	ambiguous
+GTTACCCAGTCACTGT	ambiguous
+GTTACCCCACACAGCC	malignant (hi-conf)
+GTTACCCCAGGGCTTC	normal (hi-conf)
+GTTACCCGTAGACACG	normal (hi-conf)
+GTTACCCTCAAAGGTA	ambiguous
+GTTACCCTCCGAGGCT	ambiguous
+GTTACGAAGCAAGTCG	malignant (hi-conf)
+GTTACGAAGCATGCAG	normal (hi-conf)
+GTTACGAAGGTATAGT	ambiguous
+GTTACGACAGGACTTT	ambiguous
+GTTACGACATCCAACA	normal (hi-conf)
+GTTACGATCCGAGAAG	malignant (hi-conf)
+GTTAGACCACAGTCAT	ambiguous
+GTTAGACCACATTGTG	ambiguous
+GTTAGACCAGTAACCT	ambiguous
+GTTAGACCAGTTGCGC	ambiguous
+GTTAGACGTGAGCCAA	normal (hi-conf)
+GTTAGACGTTGTGGAG	normal (hi-conf)
+GTTAGACTCACTGTCC	ambiguous
+GTTAGACTCATCGCAA	ambiguous
+GTTAGACTCATGGTAC	malignant (hi-conf)
+GTTAGACTCTGCATAG	ambiguous
+GTTAGTGAGACTCCGC	normal (hi-conf)
+GTTAGTGAGCGGGTTA	ambiguous
+GTTAGTGAGGTAGGCT	normal (hi-conf)
+GTTAGTGAGTAGTCAA	ambiguous
+GTTAGTGGTACCTAGT	normal (hi-conf)
+GTTAGTGTCCTAAACG	ambiguous
+GTTAGTGTCTTCCTAA	malignant (hi-conf)
+GTTATGGAGAGAAGGT	malignant (hi-conf)
+GTTATGGCACTAACGT	normal (hi-conf)
+GTTATGGGTCAGGTGA	ambiguous
+GTTATGGTCAGTGTGT	normal (hi-conf)
+GTTATGGTCGCCAGAC	malignant (hi-conf)
+GTTCATTAGCCATCCG	malignant (hi-conf)
+GTTCATTCAGCGACAA	ambiguous
+GTTCATTCAGTCAACT	malignant (hi-conf)
+GTTCATTTCAACGTGT	ambiguous
+GTTCCGTAGAAAGCGA	malignant (hi-conf)
+GTTCCGTAGCAATAAC	malignant (hi-conf)
+GTTCCGTCACTCATAG	normal (hi-conf)
+GTTCCGTGTGTCCAAT	normal (hi-conf)
+GTTCCGTTCAATCTTC	normal (hi-conf)
+GTTCCGTTCCGGACTG	normal (hi-conf)
+GTTCGCTAGACAACTA	malignant (hi-conf)
+GTTCGCTAGGACATCG	normal (hi-conf)
+GTTCGCTAGTGAGTGC	malignant (hi-conf)
+GTTCGCTCATCAGCTA	malignant (hi-conf)
+GTTCGCTCATCGCCTT	ambiguous
+GTTCGCTGTCCAAAGG	malignant (hi-conf)
+GTTCTATAGAAGCGAA	malignant (hi-conf)
+GTTCTATCAAACACGG	ambiguous
+GTTCTATCAAGGTCAG	ambiguous
+GTTCTATGTCCCGGTA	ambiguous
+GTTCTATTCCTTCACG	ambiguous
+GTTCTATTCGACCACG	normal (hi-conf)
+GTTCTATTCTACCCAC	malignant (hi-conf)
+GTTGAACGTACCTTCC	ambiguous
+GTTGAACTCATTCATC	ambiguous
+GTTGAACTCGCGCCAA	ambiguous
+GTTGCGGAGAGAGCCT	normal (hi-conf)
+GTTGCGGAGAGGTCGT	ambiguous
+GTTGCGGCAAGGTCAG	ambiguous
+GTTGCGGCAATGAGCG	ambiguous
+GTTGCGGGTCGCACGT	ambiguous
+GTTGCGGTCTCCGTGT	malignant (hi-conf)
+GTTGCTCCATCTAACG	normal (hi-conf)
+GTTGCTCCATGACGGA	ambiguous
+GTTGCTCCATGACGTT	malignant (hi-conf)
+GTTGCTCTCCCTTGGT	malignant (hi-conf)
+GTTGTAGAGATTGTGA	malignant (hi-conf)
+GTTGTAGAGCAGCCTC	ambiguous
+GTTGTAGAGCTGTTCA	ambiguous
+GTTGTAGCAGGACGAT	ambiguous
+GTTGTAGGTCTCGCGA	ambiguous
+GTTGTAGGTGAATAAC	ambiguous
+GTTGTAGTCAGCAATC	normal (hi-conf)
+GTTGTAGTCGCAGTCG	normal (hi-conf)
+GTTGTAGTCTGGGATT	ambiguous
+GTTGTCCCACATTACG	normal (hi-conf)
+GTTGTCCCAGCGTATT	normal (hi-conf)
+GTTGTCCCAGTTACCA	ambiguous
+GTTGTCCCATCGATCA	ambiguous
+GTTGTCCCATCGGAAG	normal (hi-conf)
+GTTGTCCTCCTCTAGC	ambiguous
+GTTGTGAAGCAGGCTA	ambiguous
+GTTGTGACACAGCCTG	ambiguous
+GTTGTGACACTAACGT	ambiguous
+GTTGTGACATCCGAAT	malignant (hi-conf)
+GTTGTGAGTGCCTGCA	normal (hi-conf)
+GTTGTGATCTTTCTAG	ambiguous
+GTTTACTAGGGCCAAT	malignant (hi-conf)
+GTTTACTCAGATCCTA	malignant (hi-conf)
+GTTTACTGTATGGTTC	ambiguous
+GTTTACTGTTGAGGAC	normal (hi-conf)
+GTTTACTGTTGCTAGT	normal (hi-conf)
+GTTTACTTCGCACGAC	ambiguous
+GTTTACTTCTGGTGGC	malignant (hi-conf)
+GTTTGGAAGGGCAGTT	malignant (hi-conf)
+GTTTGGAAGGTGCTGA	ambiguous
+GTTTGGACAGGTTCCG	malignant (hi-conf)
+TAACACGAGAATCCCT	malignant (hi-conf)
+TAACACGCAAGAGGTC	normal (hi-conf)
+TAACACGCAGGCTATT	malignant (hi-conf)
+TAACACGGTCACCGCA	ambiguous
+TAACACGGTCCCGGTA	normal (hi-conf)
+TAACCAGCAACTGGTT	normal (hi-conf)
+TAACCAGCAAGACTGG	malignant (hi-conf)
+TAACCAGCAGTTGAAA	ambiguous
+TAACCAGCATTGGGAG	normal (hi-conf)
+TAACCAGGTCGTGATT	malignant (hi-conf)
+TAACCAGGTGTCTCCT	normal (hi-conf)
+TAACCAGTCTGCTGAA	ambiguous
+TAACGACAGACTGAGC	ambiguous
+TAACGACGTATCGTAC	normal (hi-conf)
+TAACGACGTTCTAAGC	ambiguous
+TAACGACGTTTCGATG	ambiguous
+TAACGACTCACTTGTT	ambiguous
+TAACGACTCATGGATC	ambiguous
+TAACGACTCGAACACT	malignant (hi-conf)
+TAACGACTCTTTCGAT	normal (hi-conf)
+TAACTTCCAACGATTC	malignant (hi-conf)
+TAACTTCGTAACACGG	normal (hi-conf)
+TAACTTCGTATGGTAA	normal (hi-conf)
+TAAGCACAGACCAGCA	normal (hi-conf)
+TAAGCACAGGAAAGGT	malignant (hi-conf)
+TAAGCACAGTCCGCCA	ambiguous
+TAAGCACCAACACGTT	normal (hi-conf)
+TAAGCACCAGCACAAG	ambiguous
+TAAGCACGTTCGATTG	normal (hi-conf)
+TAAGCACTCCTAGCGG	malignant (hi-conf)
+TAAGCACTCGGTCTAA	ambiguous
+TAAGCCAAGGGCAGGA	ambiguous
+TAAGCCACACCGAATT	malignant (hi-conf)
+TAAGCCACATGACTTG	malignant (hi-conf)
+TAAGCGTCAATTCACG	normal (hi-conf)
+TAAGCGTCACGCTGCA	normal (hi-conf)
+TAAGTCGAGGCTCTAT	ambiguous
+TAAGTCGCACACCGCA	malignant (hi-conf)
+TAAGTCGGTCTTCTAT	ambiguous
+TAAGTCGTCATTATCC	ambiguous
+TAATCTCAGCTAATCC	normal (hi-conf)
+TAATCTCAGTCACGAG	malignant (hi-conf)
+TAATCTCAGTGAGTGC	malignant (hi-conf)
+TAATCTCCAACCAGAG	ambiguous
+TAATCTCCACATATGC	malignant (hi-conf)
+TAATCTCGTGACGTCC	ambiguous
+TAATCTCTCCATCACC	normal (hi-conf)
+TAATTCCAGAGTACCG	malignant (hi-conf)
+TAATTCCGTCGATGCC	ambiguous
+TAATTCCGTCGGTAAG	normal (hi-conf)
+TAATTCCTCGTTCCTG	malignant (hi-conf)
+TACAACGAGTGCTAGG	malignant (hi-conf)
+TACAACGCACCTGCGA	ambiguous
+TACAACGGTCGCGTCA	ambiguous
+TACACCCAGAATTCAG	normal (hi-conf)
+TACACCCCAGTTGAAA	ambiguous
+TACACCCCATTCGGGC	ambiguous
+TACACCCGTCCGATCG	ambiguous
+TACACCCTCATTTCCA	ambiguous
+TACAGGTAGAGTTCGG	ambiguous
+TACAGGTAGATTAGTG	ambiguous
+TACAGGTCACTGTGTA	ambiguous
+TACAGGTGTATGGAAT	normal (hi-conf)
+TACAGGTGTTCGGACC	normal (hi-conf)
+TACAGGTTCGAGTCTA	ambiguous
+TACAGGTTCGGAGATG	malignant (hi-conf)
+TACATTCAGGTTGAGC	normal (hi-conf)
+TACATTCCATGGCTAT	normal (hi-conf)
+TACATTCGTACGATTC	normal (hi-conf)
+TACATTCGTATTGACC	ambiguous
+TACATTCTCGTTGTTT	ambiguous
+TACCCACAGAATTGCA	normal (hi-conf)
+TACCCACAGATACCAA	malignant (hi-conf)
+TACCCACAGCGCCGTT	malignant (hi-conf)
+TACCCACCAGTCCGTG	ambiguous
+TACCCACGTCTTGCTC	ambiguous
+TACCCACTCGGCTGGT	ambiguous
+TACCCGTAGCCTCTCT	ambiguous
+TACCCGTCAACAAGTA	ambiguous
+TACCCGTCACAAGTTC	normal (hi-conf)
+TACCCGTGTCTACGTA	normal (hi-conf)
+TACCCGTGTTATGACC	normal (hi-conf)
+TACCCGTTCAACCTCC	ambiguous
+TACCCGTTCATTCGGA	ambiguous
+TACCCGTTCCATCCGT	ambiguous
+TACCGAAAGATTGGGC	ambiguous
+TACCGAAAGGCCTGAA	normal (hi-conf)
+TACCGAAAGTACGAGC	ambiguous
+TACCGAACATGTGGCC	ambiguous
+TACCGAAGTGGTACAG	normal (hi-conf)
+TACCGGGCAAGCCATT	normal (hi-conf)
+TACCGGGCACAAAGTA	ambiguous
+TACCGGGTCAACTACG	ambiguous
+TACCGGGTCCGACGGT	normal (hi-conf)
+TACCGGGTCGCCCAGA	ambiguous
+TACCGGGTCGCTAAAC	ambiguous
+TACCGGGTCTCGGTCT	normal (hi-conf)
+TACCTCGAGGAACGAA	ambiguous
+TACCTCGAGGTTGCCC	malignant (hi-conf)
+TACCTCGCAAAGGCTG	ambiguous
+TACCTCGCAGTAACGG	malignant (hi-conf)
+TACCTCGGTCATGGCC	malignant (hi-conf)
+TACCTCGTCCGAGTGC	malignant (hi-conf)
+TACCTCGTCGGTAGAG	normal (hi-conf)
+TACCTCGTCGGTGTAT	ambiguous
+TACCTCGTCGTTCCCA	ambiguous
+TACCTGCAGGATGGCT	malignant (hi-conf)
+TACCTGCAGTGTCATC	malignant (hi-conf)
+TACCTGCCACAAAGCG	normal (hi-conf)
+TACCTGCGTAGCTGAG	ambiguous
+TACCTGCGTGCGTCGT	normal (hi-conf)
+TACGCTCAGCATCTTG	ambiguous
+TACGCTCAGGGCAGTT	ambiguous
+TACGCTCAGGTTGACG	normal (hi-conf)
+TACGCTCCAAACCGGA	normal (hi-conf)
+TACGCTCCAATTTCTC	malignant (hi-conf)
+TACGCTCCACCAAAGG	ambiguous
+TACGGGCCAATCGCGC	malignant (hi-conf)
+TACGGGCGTTTGGGAG	normal (hi-conf)
+TACGGGCTCAAGCCAT	malignant (hi-conf)
+TACGGGCTCCATAGAC	malignant (hi-conf)
+TACGGTAAGGGCAACT	ambiguous
+TACGGTACACCTCAGG	malignant (hi-conf)
+TACGGTAGTAGACTGG	ambiguous
+TACGGTAGTAGTAAGT	normal (hi-conf)
+TACGGTATCTTCCGTG	ambiguous
+TACGTCCAGAGCATCG	ambiguous
+TACGTCCAGCCATTGT	malignant (hi-conf)
+TACGTCCAGTACCATC	normal (hi-conf)
+TACGTCCAGTGAATAC	normal (hi-conf)
+TACGTCCAGTGACACG	ambiguous
+TACGTCCGTAAGAACT	ambiguous
+TACGTCCTCATGTCAG	ambiguous
+TACGTCCTCCGCAAAT	normal (hi-conf)
+TACTGCCAGACGACTG	ambiguous
+TACTGCCAGGCATCGA	normal (hi-conf)
+TACTGCCAGTTGAAGT	ambiguous
+TACTGCCCAGTCTACA	malignant (hi-conf)
+TACTGCCCATCCGTGG	malignant (hi-conf)
+TACTGCCCATCTAACG	ambiguous
+TACTGCCTCATGGATC	normal (hi-conf)
+TACTTACAGAAACCAT	ambiguous
+TACTTACAGTAGAGTT	ambiguous
+TACTTACCAAATGGAT	ambiguous
+TACTTACGTTTGTTCT	malignant (hi-conf)
+TACTTACTCGCAACAT	normal (hi-conf)
+TACTTACTCGCATAGT	ambiguous
+TACTTACTCTTGAGCA	ambiguous
+TACTTCAAGGCCCGTT	malignant (hi-conf)
+TACTTCACATAATCCG	ambiguous
+TACTTCAGTAAGGCCA	ambiguous
+TACTTGTAGTCATCCA	ambiguous
+TACTTGTTCGCCACTT	malignant (hi-conf)
+TAGACCACATTGCTGA	ambiguous
+TAGACCAGTTAAGCAA	malignant (hi-conf)
+TAGACCAGTTATGTGC	ambiguous
+TAGACCATCGGCATTA	malignant (hi-conf)
+TAGACCATCTTAGCTT	ambiguous
+TAGACTGCAAATTGCC	ambiguous
+TAGACTGCAACCAATC	malignant (hi-conf)
+TAGACTGCACAAATCC	ambiguous
+TAGACTGCATTGGCAT	ambiguous
+TAGACTGGTATCGGTT	ambiguous
+TAGACTGGTCACTCTC	normal (hi-conf)
+TAGACTGGTCCGGTGT	ambiguous
+TAGACTGTCAGCTTGA	ambiguous
+TAGAGTCAGTACGTCT	ambiguous
+TAGAGTCAGTGCAGCA	ambiguous
+TAGAGTCTCCTTATGT	normal (hi-conf)
+TAGATCGCAGGCGTTC	malignant (hi-conf)
+TAGATCGGTAAGGCTG	malignant (hi-conf)
+TAGATCGGTATGGGAC	malignant (hi-conf)
+TAGATCGTCGCATAGT	ambiguous
+TAGATCGTCTAGGAAA	malignant (hi-conf)
+TAGCACAAGTAAACTG	malignant (hi-conf)
+TAGCACAGTGCGTGCT	ambiguous
+TAGCACAGTTCGGCTG	malignant (hi-conf)
+TAGGAGGAGTTCCTGA	normal (hi-conf)
+TAGGAGGGTGGATGAC	malignant (hi-conf)
+TAGGAGGGTTCTGAGT	ambiguous
+TAGGGTTGTGCTCTCT	normal (hi-conf)
+TAGGGTTTCGTGTGGC	ambiguous
+TAGGGTTTCGTTCCCA	ambiguous
+TAGGTACAGATCGCTT	ambiguous
+TAGGTACAGTTGCCTA	normal (hi-conf)
+TAGGTACCACCTCGTT	ambiguous
+TAGGTACGTGAATGAT	malignant (hi-conf)
+TAGGTACTCCGTAGGC	normal (hi-conf)
+TAGGTACTCTATACGG	ambiguous
+TAGGTTGCATTCTGTT	malignant (hi-conf)
+TAGTGCAAGCATTGAA	malignant (hi-conf)
+TAGTGCAAGTCGGCCT	normal (hi-conf)
+TAGTGCAGTTATCTTC	malignant (hi-conf)
+TAGTGCAGTTGCAACT	malignant (hi-conf)
+TAGTGCATCGCAGTTA	ambiguous
+TAGTGCATCTCTCAAT	malignant (hi-conf)
+TATACCTAGATGCTAA	ambiguous
+TATACCTAGCCTGCCA	ambiguous
+TATACCTCATCCAATG	malignant (hi-conf)
+TATATCCAGGAGCAAA	ambiguous
+TATATCCCACAAATAG	ambiguous
+TATATCCGTAAGCTCT	normal (hi-conf)
+TATATCCGTAGAGCTG	ambiguous
+TATATCCTCACTTCTA	malignant (hi-conf)
+TATATCCTCGACGTCG	malignant (hi-conf)
+TATCAGGTCGCCTAGG	ambiguous
+TATCCTAAGACAAGCC	malignant (hi-conf)
+TATCCTAGTTCTCGTC	ambiguous
+TATCCTATCTAGTCAG	ambiguous
+TATCGCCAGTCAATCC	normal (hi-conf)
+TATCGCCCAAGTGTCT	normal (hi-conf)
+TATCGCCGTAACTGCT	malignant (hi-conf)
+TATCGCCTCTTGTGCC	normal (hi-conf)
+TATCTGTAGAGGGTAA	ambiguous
+TATCTGTAGATTCGCT	ambiguous
+TATCTGTAGGTCGTGA	normal (hi-conf)
+TATCTGTGTCCATACA	ambiguous
+TATCTGTGTTGATGTC	normal (hi-conf)
+TATCTGTGTTTGAACC	malignant (hi-conf)
+TATCTGTTCTGAGTCA	normal (hi-conf)
+TATCTTGAGGTGCTTT	ambiguous
+TATCTTGAGTTCCAGT	ambiguous
+TATCTTGCATGACTAC	malignant (hi-conf)
+TATGTTCCACCGTCTT	ambiguous
+TATGTTCGTAATACCC	malignant (hi-conf)
+TATGTTCGTACCTGTA	normal (hi-conf)
+TATGTTCTCCGCACGA	ambiguous
+TATTCCAAGGAAGAAC	ambiguous
+TATTCCAAGGAGCTGT	ambiguous
+TATTCCAAGTCACGAG	normal (hi-conf)
+TATTCCAGTATGGTAA	ambiguous
+TATTCCATCCGCAAAT	ambiguous
+TATTCCATCGCGCTGA	ambiguous
+TATTCCATCGTTATCT	malignant (hi-conf)
+TATTGCTAGAGAGTGA	ambiguous
+TATTGCTAGATTGACA	normal (hi-conf)
+TATTGCTAGCATTGTC	ambiguous
+TATTGCTAGGCGTTAG	normal (hi-conf)
+TATTGCTTCCCAGCGA	normal (hi-conf)
+TATTGCTTCCGCTTAC	malignant (hi-conf)
+TATTGCTTCCTCGCAT	ambiguous
+TATTGGGAGAGAGTTT	normal (hi-conf)
+TATTGGGAGGTACAAT	ambiguous
+TATTGGGAGGTCATTC	malignant (hi-conf)
+TATTGGGCAACGACAG	normal (hi-conf)
+TATTGGGCAGGGCTTC	normal (hi-conf)
+TATTGGGGTCTTCGAA	ambiguous
+TATTTCGCATCTTAGG	ambiguous
+TATTTCGGTATCGCGC	ambiguous
+TATTTCGGTCATCCGG	malignant (hi-conf)
+TATTTCGGTGCCTTTC	malignant (hi-conf)
+TATTTCGTCTACTATC	normal (hi-conf)
+TCAAGACCAACGTATC	ambiguous
+TCAAGACCAAGTTGGG	ambiguous
+TCAAGACCATGATCTG	ambiguous
+TCAAGACGTAATGATG	ambiguous
+TCAAGACGTCCACGCA	ambiguous
+TCAAGACGTCTCCCTA	normal (hi-conf)
+TCAAGACGTTTACTGG	ambiguous
+TCAAGACTCACCGGGT	normal (hi-conf)
+TCAAGCAAGAAGTCTA	normal (hi-conf)
+TCAAGCAAGCCTCATA	normal (hi-conf)
+TCAAGCACAATAGTGA	ambiguous
+TCAAGCATCCGCTAGG	malignant (hi-conf)
+TCAAGCATCTGTGTGA	malignant (hi-conf)
+TCAAGTGAGGTGATAT	ambiguous
+TCAAGTGCAGAGTGTG	ambiguous
+TCAAGTGGTGGATCGA	ambiguous
+TCAATCTAGAAGGGAT	ambiguous
+TCAATCTAGGTTCACT	malignant (hi-conf)
+TCAATCTCAAGATCCT	normal (hi-conf)
+TCAATCTCAGCCTACG	malignant (hi-conf)
+TCAATCTCAGGTCAGA	ambiguous
+TCAATCTCATCTCCCA	malignant (hi-conf)
+TCAATCTGTAGTCTGT	ambiguous
+TCAATCTGTCGAACGA	normal (hi-conf)
+TCAATCTGTCTGGTTA	normal (hi-conf)
+TCAATCTGTGAAGCGT	ambiguous
+TCAATTCCAACTGAAA	malignant (hi-conf)
+TCAATTCCACTAGAGG	ambiguous
+TCAATTCGTGGCTCTG	ambiguous
+TCAATTCTCATGCATG	normal (hi-conf)
+TCACAAGAGACCTGGA	normal (hi-conf)
+TCACAAGGTAGCGAGT	malignant (hi-conf)
+TCACAAGTCTGTTCAT	ambiguous
+TCACACCAGAAACCAT	ambiguous
+TCACACCAGATCCAAA	normal (hi-conf)
+TCACACCAGTTATGGA	normal (hi-conf)
+TCACACCCACGTCGGT	ambiguous
+TCACACCCACTGTCCT	ambiguous
+TCACACCGTCATGACT	normal (hi-conf)
+TCACACCTCCGTAGTA	ambiguous
+TCACACCTCCTACGAA	malignant (hi-conf)
+TCACATTAGCGACTGA	malignant (hi-conf)
+TCACATTCAGGTCAAG	ambiguous
+TCACATTCATATACCG	normal (hi-conf)
+TCACATTGTCACTACA	normal (hi-conf)
+TCACATTTCCCTGGTT	normal (hi-conf)
+TCACGCTAGATGAACT	malignant (hi-conf)
+TCACGCTAGTCGAGGT	normal (hi-conf)
+TCACGCTAGTGATTCC	malignant (hi-conf)
+TCACGCTCAAGGGCAT	ambiguous
+TCACGCTCATATGAAG	ambiguous
+TCACGCTGTCTCCTGT	ambiguous
+TCACGCTGTTAGAGTA	ambiguous
+TCACGGGAGCTAGTTC	normal (hi-conf)
+TCACGGGAGGAAGTAG	ambiguous
+TCACGGGAGTGTACAA	normal (hi-conf)
+TCACGGGGTCCCTGTT	malignant (hi-conf)
+TCACGGGTCCCTGTTG	ambiguous
+TCACGGGTCGGAGTAG	malignant (hi-conf)
+TCACTATAGGCAGGGA	malignant (hi-conf)
+TCACTATAGTCAGCCC	ambiguous
+TCACTATCACGTGAGA	ambiguous
+TCACTATCAGACCGCT	malignant (hi-conf)
+TCACTATCAGTCGGTC	normal (hi-conf)
+TCACTATCAGTGACCC	malignant (hi-conf)
+TCACTATGTGTTAGCT	ambiguous
+TCACTATTCCAAGGGA	ambiguous
+TCACTCGAGCCTCTCT	ambiguous
+TCACTCGAGCGAGGAG	ambiguous
+TCACTCGCACAAGTTC	malignant (hi-conf)
+TCACTCGGTAACCCTA	normal (hi-conf)
+TCACTCGGTAGCGCCT	ambiguous
+TCACTCGGTTGAAGTA	normal (hi-conf)
+TCACTCGTCCGTCACT	malignant (hi-conf)
+TCACTCGTCGCGATCG	ambiguous
+TCAGCAAAGAACTTCC	ambiguous
+TCAGCAACAAGTCCCG	normal (hi-conf)
+TCAGCAACAGCGGTTC	ambiguous
+TCAGCAAGTTCAGTAC	ambiguous
+TCAGCAAGTTGCGGCT	normal (hi-conf)
+TCAGCAATCACATCAG	malignant (hi-conf)
+TCAGCAATCCCGATCT	ambiguous
+TCAGCAATCGCCAACG	ambiguous
+TCAGCAATCTATCCAT	normal (hi-conf)
+TCAGCCTAGTTTAGGA	normal (hi-conf)
+TCAGCCTCAAAGCTCT	normal (hi-conf)
+TCAGCCTCACTGGAAG	malignant (hi-conf)
+TCAGGGCAGGTAGTCG	malignant (hi-conf)
+TCAGGGCGTAACGATA	normal (hi-conf)
+TCAGGGCGTCGACTGC	ambiguous
+TCAGGGCGTCTCCCTA	ambiguous
+TCAGGGCGTGACTGAG	malignant (hi-conf)
+TCAGGGCGTTAGGACG	normal (hi-conf)
+TCAGGGCTCCACACCT	normal (hi-conf)
+TCAGGTAGTGCCTTCT	normal (hi-conf)
+TCAGGTAGTTCCAGGC	normal (hi-conf)
+TCAGGTATCAGTCACA	normal (hi-conf)
+TCAGGTATCTTTGATC	normal (hi-conf)
+TCAGTCCAGGAAGTAG	malignant (hi-conf)
+TCAGTCCAGTCATAGA	malignant (hi-conf)
+TCAGTCCCAATAAGGT	malignant (hi-conf)
+TCAGTCCCACCGTGAC	normal (hi-conf)
+TCAGTCCGTAGGATAT	ambiguous
+TCAGTCCGTGGTCCCA	ambiguous
+TCAGTCCGTTCGTTCC	ambiguous
+TCAGTCCGTTGTCATG	normal (hi-conf)
+TCAGTCCTCCCGAGAC	ambiguous
+TCAGTCCTCGGTAGAG	malignant (hi-conf)
+TCAGTCCTCTCGTTTA	normal (hi-conf)
+TCAGTGAAGAGCAAGA	ambiguous
+TCAGTGACATATGGCT	normal (hi-conf)
+TCAGTGAGTCTACGAT	ambiguous
+TCAGTGAGTGGCTACC	malignant (hi-conf)
+TCAGTGATCGGAGTGA	malignant (hi-conf)
+TCAGTTTAGTTGGGAC	ambiguous
+TCAGTTTCAATGCTCA	ambiguous
+TCAGTTTCACAAATGA	malignant (hi-conf)
+TCAGTTTCATGAGTAA	normal (hi-conf)
+TCAGTTTCATGTAACC	normal (hi-conf)
+TCAGTTTTCTACACTT	normal (hi-conf)
+TCAGTTTTCTAGTCAG	ambiguous
+TCAGTTTTCTCTCGAC	malignant (hi-conf)
+TCATACTAGAGGTCGT	normal (hi-conf)
+TCATACTCAGTTTCAG	ambiguous
+TCATACTTCAAACTGC	ambiguous
+TCATACTTCGCCGAAC	ambiguous
+TCATACTTCTACACTT	malignant (hi-conf)
+TCATATCAGCCAAGTG	ambiguous
+TCATATCCACAGTCCG	ambiguous
+TCATATCTCAAACGAA	ambiguous
+TCATATCTCATTGCTT	ambiguous
+TCATCATAGAGTGGCT	normal (hi-conf)
+TCATCATAGCTTAAGA	normal (hi-conf)
+TCATCATCAGACCAGA	ambiguous
+TCATCATGTCCTCCAT	ambiguous
+TCATCATGTTTGAACC	ambiguous
+TCATCATTCACCTGGG	normal (hi-conf)
+TCATCATTCAGCTTGA	ambiguous
+TCATCATTCCAAGCAT	normal (hi-conf)
+TCATCATTCGCGTTTC	ambiguous
+TCATCCGAGTCTGGTT	malignant (hi-conf)
+TCATCCGTCGAGCCAC	normal (hi-conf)
+TCATCCGTCTCCGTGT	malignant (hi-conf)
+TCATGAGAGGTTGCCC	normal (hi-conf)
+TCATGAGTCAAGGTGG	ambiguous
+TCATGAGTCTAACACG	ambiguous
+TCATGCCAGGTCCCGT	ambiguous
+TCATGCCCAAGACTGG	normal (hi-conf)
+TCATGCCCACAAACGG	normal (hi-conf)
+TCATGCCCAGTTGTTG	ambiguous
+TCATGCCTCTAGTGAC	ambiguous
+TCATGGAAGACATCAA	ambiguous
+TCATGGAAGAGAAGGT	malignant (hi-conf)
+TCATGGAAGCGAGGAG	malignant (hi-conf)
+TCATGGAAGCTACAAA	malignant (hi-conf)
+TCATGGAAGTCTGTAC	malignant (hi-conf)
+TCATGGACAGTTCACA	ambiguous
+TCATGGACATCTTAGG	ambiguous
+TCATGGAGTCCCGCAA	malignant (hi-conf)
+TCATGGATCTCCCAAC	normal (hi-conf)
+TCATGTTAGACTGGGT	ambiguous
+TCATGTTAGGACTATA	ambiguous
+TCATGTTAGTTGCATC	ambiguous
+TCATGTTCAAACACCT	ambiguous
+TCATGTTCATTCAGCA	malignant (hi-conf)
+TCATGTTGTAGGAGGG	ambiguous
+TCATGTTGTCACTCGG	normal (hi-conf)
+TCATGTTGTGGCAACA	normal (hi-conf)
+TCATGTTGTTCCGCTT	normal (hi-conf)
+TCATGTTTCTTCCAGC	normal (hi-conf)
+TCATTACAGAGCATAT	malignant (hi-conf)
+TCATTACAGGTGAGCT	normal (hi-conf)
+TCATTACGTCCCTGTT	ambiguous
+TCATTACTCGGCAGTC	normal (hi-conf)
+TCATTACTCGTGCGAC	ambiguous
+TCATTACTCGTTCCCA	ambiguous
+TCATTCAAGCTATCTG	ambiguous
+TCATTCATCCTTTGAT	normal (hi-conf)
+TCATTCATCGGATAAA	normal (hi-conf)
+TCATTGTAGCGCCATC	normal (hi-conf)
+TCATTGTAGGTAAAGG	normal (hi-conf)
+TCATTGTCAGACACAG	ambiguous
+TCATTGTTCCTTCTAA	malignant (hi-conf)
+TCATTTGAGATTGCGG	ambiguous
+TCATTTGAGTTTAGGA	normal (hi-conf)
+TCATTTGCAGCAGGAT	normal (hi-conf)
+TCATTTGGTCTTTCAT	malignant (hi-conf)
+TCATTTGTCAACGCTA	ambiguous
+TCCACCACAGATTAAG	normal (hi-conf)
+TCCACCACATGGCGCT	malignant (hi-conf)
+TCCACCAGTAGATTGA	ambiguous
+TCCACCAGTGAGCGAT	ambiguous
+TCCACCAGTTCCACGG	ambiguous
+TCCACCATCGGAAGGT	normal (hi-conf)
+TCCACGTAGAGTCACG	normal (hi-conf)
+TCCACGTAGGCAGGGA	ambiguous
+TCCACGTAGGGATCTG	ambiguous
+TCCACGTCAAGCGCTC	ambiguous
+TCCACGTCACGGCGTT	ambiguous
+TCCACGTCATAATCCG	ambiguous
+TCCACGTCATCCAATG	malignant (hi-conf)
+TCCACGTGTTTCGGCG	normal (hi-conf)
+TCCACGTTCCACATAG	normal (hi-conf)
+TCCAGAAAGAAATCCA	malignant (hi-conf)
+TCCAGAAAGACCCTTA	malignant (hi-conf)
+TCCAGAAAGACGGAAA	malignant (hi-conf)
+TCCAGAAAGAGTGGCT	ambiguous
+TCCAGAACAACGGCCT	ambiguous
+TCCAGAACAAGAGTAT	ambiguous
+TCCAGAACACCGTACG	normal (hi-conf)
+TCCAGAAGTCATATGC	normal (hi-conf)
+TCCAGAAGTTTGCAGT	ambiguous
+TCCATCGAGGTGGTTG	malignant (hi-conf)
+TCCATCGGTGACACAG	normal (hi-conf)
+TCCATCGGTTCTCGCT	normal (hi-conf)
+TCCATCGGTTGCTCCT	normal (hi-conf)
+TCCATCGTCATGGCCG	malignant (hi-conf)
+TCCATCGTCCTTGACC	ambiguous
+TCCATGCCACAACGTT	normal (hi-conf)
+TCCATGCGTAGTCCTA	malignant (hi-conf)
+TCCATGCGTGGTCTCG	normal (hi-conf)
+TCCATGCTCTCTCAAT	normal (hi-conf)
+TCCATGCTCTTGGATG	ambiguous
+TCCCACAAGGAATCGC	ambiguous
+TCCCACACAATCGCGC	malignant (hi-conf)
+TCCCACAGTATGGGAC	malignant (hi-conf)
+TCCCACATCAAGCCAT	malignant (hi-conf)
+TCCCAGTCATCGGAAG	normal (hi-conf)
+TCCCAGTGTGCCGGTT	normal (hi-conf)
+TCCCAGTTCAGAACCT	ambiguous
+TCCCATGAGCCATCCG	ambiguous
+TCCCATGCAAAGCTCT	ambiguous
+TCCCATGCACTTGTCC	ambiguous
+TCCCATGCAGCTGAGA	normal (hi-conf)
+TCCCATGGTGCTGATT	ambiguous
+TCCCATGTCTTGCAAG	normal (hi-conf)
+TCCGAAAGTACCTTCC	normal (hi-conf)
+TCCGAAAGTTCGTTCC	normal (hi-conf)
+TCCGAAATCCATTTCA	ambiguous
+TCCGAAATCTCTCCGA	malignant (hi-conf)
+TCCGATCAGATAGGGA	ambiguous
+TCCGATCAGCCAAGCA	normal (hi-conf)
+TCCGATCAGCTTACGT	malignant (hi-conf)
+TCCGATCAGTTCGGTT	ambiguous
+TCCGATCGTGGTTTGT	ambiguous
+TCCGATCTCGCATTGA	malignant (hi-conf)
+TCCGGGAAGCTCCCTT	normal (hi-conf)
+TCCGGGAAGGATTACA	ambiguous
+TCCGGGACACACCAGC	normal (hi-conf)
+TCCGGGACATAAGATG	ambiguous
+TCCGGGATCGTCGGGT	normal (hi-conf)
+TCCGTGTCACAGTGTT	ambiguous
+TCCGTGTCAGAGGGTT	ambiguous
+TCCTAATAGGATGGCT	normal (hi-conf)
+TCCTAATCAGGACTTT	malignant (hi-conf)
+TCCTAATGTAACATCC	malignant (hi-conf)
+TCCTAATGTCACTTAG	normal (hi-conf)
+TCCTAATGTCTCGGGT	malignant (hi-conf)
+TCCTCCCAGAGCCCAA	normal (hi-conf)
+TCCTCCCAGGACACTG	ambiguous
+TCCTCCCCAAGGTCAG	malignant (hi-conf)
+TCCTCCCCAGGAGGAG	normal (hi-conf)
+TCCTCCCGTTGTGCCG	ambiguous
+TCCTCCCTCAGGAAGC	normal (hi-conf)
+TCCTCCCTCGAGAAGC	ambiguous
+TCCTCGACAACCGATT	ambiguous
+TCCTCGACACACTTAG	ambiguous
+TCCTCGATCTGAATCG	normal (hi-conf)
+TCCTCTTAGGATTTGA	malignant (hi-conf)
+TCCTCTTAGGGCAATC	normal (hi-conf)
+TCCTCTTCAAACCGGA	ambiguous
+TCCTCTTCAACGCCCA	ambiguous
+TCCTCTTCATGAAAGT	normal (hi-conf)
+TCCTCTTGTATACAGA	malignant (hi-conf)
+TCCTCTTGTCCAATCA	ambiguous
+TCCTCTTGTTACCCAA	normal (hi-conf)
+TCCTCTTGTTCAATCG	ambiguous
+TCCTCTTGTTCAGTAC	ambiguous
+TCCTCTTTCTGCTTTA	ambiguous
+TCCTGCAAGAGGTTAT	ambiguous
+TCCTGCAAGTAACAGT	ambiguous
+TCCTGCAAGTACCATC	ambiguous
+TCCTGCAGTTAGAGTA	ambiguous
+TCCTGCATCGAGTACT	normal (hi-conf)
+TCCTTCTAGAGCACTG	malignant (hi-conf)
+TCCTTCTAGCCTCTGG	ambiguous
+TCCTTCTAGTAAACGT	normal (hi-conf)
+TCCTTCTCAAATGGCG	ambiguous
+TCCTTCTCAAGATGGC	ambiguous
+TCCTTCTCAGACGCTC	normal (hi-conf)
+TCCTTCTGTAGTTACC	normal (hi-conf)
+TCCTTCTGTCATTCCC	malignant (hi-conf)
+TCCTTCTGTCGCACAC	normal (hi-conf)
+TCCTTCTGTTCTATCT	ambiguous
+TCCTTTCAGATCCGAG	malignant (hi-conf)
+TCCTTTCAGCAACAGC	ambiguous
+TCCTTTCCAGACGCTC	normal (hi-conf)
+TCCTTTCGTGACTCTA	normal (hi-conf)
+TCCTTTCGTTACCGTA	normal (hi-conf)
+TCCTTTCGTTGCTCAA	normal (hi-conf)
+TCGAACAAGTGGACTG	malignant (hi-conf)
+TCGAACAAGTTCGGTT	normal (hi-conf)
+TCGAACAGTTGCAAGG	ambiguous
+TCGAAGTAGCAACTTC	ambiguous
+TCGAAGTAGCATGGGT	normal (hi-conf)
+TCGAAGTAGCGCCTCA	ambiguous
+TCGAAGTAGCGCTGCT	ambiguous
+TCGAAGTAGGCATTTC	malignant (hi-conf)
+TCGAAGTTCGGTAAGG	ambiguous
+TCGACCTAGCACACAG	ambiguous
+TCGACCTAGCATCAAA	malignant (hi-conf)
+TCGACCTCATTCAGCA	ambiguous
+TCGACCTTCATTCATC	ambiguous
+TCGACCTTCCATTTGT	ambiguous
+TCGACCTTCCGTGGCA	ambiguous
+TCGACCTTCTATTGTC	ambiguous
+TCGACGGAGGGCAAGG	normal (hi-conf)
+TCGACGGCAATGCTCA	normal (hi-conf)
+TCGACGGCAGCTGCCA	malignant (hi-conf)
+TCGACGGTCACTTGTT	malignant (hi-conf)
+TCGATTTAGGTAAACT	ambiguous
+TCGATTTAGTACAGAT	normal (hi-conf)
+TCGATTTCAATTGAGA	normal (hi-conf)
+TCGATTTCATGGCGCT	ambiguous
+TCGATTTGTGAGGCAT	ambiguous
+TCGATTTGTGGTTCTA	ambiguous
+TCGCACTAGATGAATC	normal (hi-conf)
+TCGCACTAGTCATGCT	ambiguous
+TCGCACTCACGCGCAT	ambiguous
+TCGCACTCAGACCTGC	ambiguous
+TCGCACTCATCCCACT	normal (hi-conf)
+TCGCACTGTAGGTCAG	malignant (hi-conf)
+TCGCACTTCATACAGC	normal (hi-conf)
+TCGCACTTCCAAGCAT	normal (hi-conf)
+TCGCACTTCTCATTAC	normal (hi-conf)
+TCGCAGGAGGTTCACT	ambiguous
+TCGCAGGCAGGCGATA	ambiguous
+TCGCAGGGTGGTATGG	malignant (hi-conf)
+TCGCAGGGTTGCTGAT	ambiguous
+TCGCTCAAGATCCAAA	malignant (hi-conf)
+TCGCTCAAGGGTCAAC	malignant (hi-conf)
+TCGCTCAAGTTGGCTT	malignant (hi-conf)
+TCGCTCAGTAGATTGA	ambiguous
+TCGCTCAGTGCTCCGA	ambiguous
+TCGCTCATCACGGGCT	ambiguous
+TCGCTCATCGGAATGG	normal (hi-conf)
+TCGCTCATCTCGGCTT	ambiguous
+TCGCTTGAGAATCGAT	malignant (hi-conf)
+TCGCTTGAGACCAAAT	ambiguous
+TCGCTTGAGTAAACAC	normal (hi-conf)
+TCGCTTGTCGCACGAC	ambiguous
+TCGCTTGTCGCCAACG	ambiguous
+TCGCTTGTCGTGGGAA	ambiguous
+TCGGATAAGAGGCGTT	ambiguous
+TCGGATAAGGATGCGT	normal (hi-conf)
+TCGGATACAACGGTAG	ambiguous
+TCGGATACAATCACGT	malignant (hi-conf)
+TCGGATAGTCAAGGCA	malignant (hi-conf)
+TCGGATAGTGACTCGC	ambiguous
+TCGGATAGTTCCAAAC	malignant (hi-conf)
+TCGGATAGTTGAGAGC	malignant (hi-conf)
+TCGGGACAGAGGCGGA	malignant (hi-conf)
+TCGGGACCACTCCCTA	normal (hi-conf)
+TCGGGACGTTCGGCGT	ambiguous
+TCGGGACGTTTGCAGT	malignant (hi-conf)
+TCGGGCAAGTAACCGG	normal (hi-conf)
+TCGGGCACACTCTAGA	malignant (hi-conf)
+TCGGGCACATATCTGG	normal (hi-conf)
+TCGGGCAGTAACAGTA	ambiguous
+TCGGGCAGTAGAATGT	malignant (hi-conf)
+TCGGGCATCAAACGTC	ambiguous
+TCGGGTGAGGAGAATG	normal (hi-conf)
+TCGGGTGTCGCGAAGA	ambiguous
+TCGGTCTCACGGCGTT	ambiguous
+TCGGTCTTCAATCGGT	ambiguous
+TCGGTCTTCACTCTTA	malignant (hi-conf)
+TCGGTCTTCAGTGTGT	ambiguous
+TCGGTCTTCTACGGTA	ambiguous
+TCGGTCTTCTCCTACG	ambiguous
+TCGTAGAAGAATCGAT	ambiguous
+TCGTAGAAGCAGTCTT	malignant (hi-conf)
+TCGTAGAAGTGGTTGG	malignant (hi-conf)
+TCGTAGACACTTGAGT	malignant (hi-conf)
+TCGTAGAGTCACAGAG	ambiguous
+TCGTAGAGTCTATGAC	normal (hi-conf)
+TCGTAGAGTGGTGATG	normal (hi-conf)
+TCGTCCACAATAGGAT	malignant (hi-conf)
+TCGTCCACATTGAGCT	malignant (hi-conf)
+TCGTCCATCGAGCTGC	ambiguous
+TCGTGCTAGCAAGTGC	ambiguous
+TCGTGCTGTGAATATG	ambiguous
+TCGTGCTGTGTTTACG	ambiguous
+TCGTGGGAGGGTCAAC	normal (hi-conf)
+TCGTGGGCAAGACGGT	ambiguous
+TCGTGGGCATACATCG	ambiguous
+TCGTGGGGTCGAAGCA	ambiguous
+TCGTGGGGTGTATACC	ambiguous
+TCGTGGGTCGCTCTAC	ambiguous
+TCTAACTAGACAGCGT	ambiguous
+TCTAACTCAGACACAG	malignant (hi-conf)
+TCTAACTCATGGGAAC	malignant (hi-conf)
+TCTAACTGTTCAGCTA	malignant (hi-conf)
+TCTAACTTCGACGCTG	ambiguous
+TCTACATAGCTCCATA	malignant (hi-conf)
+TCTACATAGGGAGTTC	ambiguous
+TCTACATCAAGTGGGT	ambiguous
+TCTACATGTAGACAAT	ambiguous
+TCTACATTCGGACTTA	normal (hi-conf)
+TCTACATTCTGCCTCA	normal (hi-conf)
+TCTACCGAGTTCTACG	ambiguous
+TCTACCGCAAGCTGCC	normal (hi-conf)
+TCTACCGCAAGTTGGG	ambiguous
+TCTACCGTCAGTGTGT	malignant (hi-conf)
+TCTACCGTCGTCTACC	ambiguous
+TCTACCGTCTAGCCTC	ambiguous
+TCTATACAGAGAGTGA	ambiguous
+TCTATACAGTTCCATG	ambiguous
+TCTATACGTGCAAGAC	ambiguous
+TCTATCAAGACGGTCA	ambiguous
+TCTATCAAGATACCAA	ambiguous
+TCTATCAAGTTGTACC	ambiguous
+TCTATCACACCGTCGA	malignant (hi-conf)
+TCTATCACATATCGGT	normal (hi-conf)
+TCTATCATCACGGTCG	normal (hi-conf)
+TCTATCATCCAGTTCC	normal (hi-conf)
+TCTATCATCTTCTCAA	normal (hi-conf)
+TCTCACGAGCGACATG	ambiguous
+TCTCACGAGCGCATCC	normal (hi-conf)
+TCTCACGAGGATGGCT	normal (hi-conf)
+TCTCACGAGGGTTAGC	ambiguous
+TCTCACGCAGCCTTCT	malignant (hi-conf)
+TCTCACGTCCCGTAAA	malignant (hi-conf)
+TCTCACGTCGTCCTCA	malignant (hi-conf)
+TCTCAGCAGATTGATG	normal (hi-conf)
+TCTCAGCGTGCCTAAT	normal (hi-conf)
+TCTCAGCGTTGGGTAG	ambiguous
+TCTCAGCTCGGAATGG	normal (hi-conf)
+TCTCAGCTCGTCGATA	malignant (hi-conf)
+TCTCCGAAGGGAGGGT	normal (hi-conf)
+TCTCCGAGTTTACCTT	ambiguous
+TCTCCGATCACTCTTA	normal (hi-conf)
+TCTCCGATCGGTCTAA	ambiguous
+TCTCTGGCACCCTGAG	normal (hi-conf)
+TCTCTGGTCACGAACT	normal (hi-conf)
+TCTGCCAAGTGATAAC	malignant (hi-conf)
+TCTGCCACAGCTGTTA	ambiguous
+TCTGCCAGTTAGGACG	malignant (hi-conf)
+TCTGGCTAGGTTAGTA	ambiguous
+TCTGGCTAGTCATGGG	ambiguous
+TCTGGCTCAGCCATTA	normal (hi-conf)
+TCTGGCTGTGCGCTCA	malignant (hi-conf)
+TCTGGCTGTTATTCTC	malignant (hi-conf)
+TCTGGCTTCTCCGAAA	malignant (hi-conf)
+TCTGTCGCAAGTGTCT	normal (hi-conf)
+TCTGTCGGTACAACGG	normal (hi-conf)
+TCTGTCGTCAGTGTCA	ambiguous
+TCTGTCGTCCGACATA	ambiguous
+TCTTAGTCATTAGGAA	ambiguous
+TCTTAGTGTATCGCGC	normal (hi-conf)
+TCTTAGTGTATGAGGC	ambiguous
+TCTTAGTGTCTCGCGA	malignant (hi-conf)
+TCTTAGTTCAAGAGTA	ambiguous
+TCTTAGTTCACTACTT	normal (hi-conf)
+TCTTCCTAGATCCCAT	malignant (hi-conf)
+TCTTCCTAGTAGGTTA	ambiguous
+TCTTCCTCAAGCTGTT	ambiguous
+TCTTCCTCAATACCTG	normal (hi-conf)
+TCTTCCTCACCGCTAG	normal (hi-conf)
+TCTTCCTCAGGAATAT	ambiguous
+TCTTCCTGTCATGGCC	ambiguous
+TCTTCCTGTGCATTAC	ambiguous
+TCTTCCTGTTACACTG	normal (hi-conf)
+TCTTCCTGTTCAGTAC	normal (hi-conf)
+TCTTCCTTCCTTATGT	malignant (hi-conf)
+TCTTCCTTCGGCATTA	ambiguous
+TCTTGCGAGGAACATT	ambiguous
+TCTTGCGAGGGTGAAA	normal (hi-conf)
+TCTTGCGCACCATTCC	normal (hi-conf)
+TCTTGCGCATACTGTG	malignant (hi-conf)
+TCTTGCGGTCCATAGT	malignant (hi-conf)
+TCTTGCGTCAGTCAGT	normal (hi-conf)
+TCTTGCGTCCACGAAT	ambiguous
+TCTTTGACATGGCTGC	ambiguous
+TCTTTGATCCTACAAG	malignant (hi-conf)
+TCTTTGATCGACGCTG	ambiguous
+TCTTTGATCTCTGCCA	normal (hi-conf)
+TGAACGTAGCGAAACC	malignant (hi-conf)
+TGAACGTCACCCTGAG	normal (hi-conf)
+TGAACGTGTGTTAGCT	ambiguous
+TGAACGTGTTACGGAG	ambiguous
+TGAACGTTCGAAGTGG	normal (hi-conf)
+TGAATCGAGACCAGAC	ambiguous
+TGAATCGAGCTTTCTT	malignant (hi-conf)
+TGAATCGCATGACGTT	malignant (hi-conf)
+TGAATCGGTCCAGCAC	normal (hi-conf)
+TGAATCGGTCTTCTAT	ambiguous
+TGAATCGTCAGATGCT	ambiguous
+TGAATCGTCCACTTCG	normal (hi-conf)
+TGAATCGTCTCTATGT	normal (hi-conf)
+TGAATGCAGTGAGTGC	ambiguous
+TGAATGCTCAACCGAT	malignant (hi-conf)
+TGAATGCTCCGCAAAT	malignant (hi-conf)
+TGACAGTAGACATCAA	ambiguous
+TGACAGTAGCCGATAG	ambiguous
+TGACAGTCATGACTAC	normal (hi-conf)
+TGACAGTGTATCATGC	ambiguous
+TGACAGTGTTTACGTG	ambiguous
+TGACCCTGTGACGCCT	ambiguous
+TGACGCGAGCATTTCG	normal (hi-conf)
+TGACGCGAGCCTAGGA	ambiguous
+TGACGCGAGTTGGCGA	normal (hi-conf)
+TGACGCGCAAGCACCC	malignant (hi-conf)
+TGACGCGCAGGTCAAG	ambiguous
+TGACGCGTCGGAACTT	normal (hi-conf)
+TGACGCGTCTGAGAGG	ambiguous
+TGACGCGTCTGCCTGT	normal (hi-conf)
+TGACTCCAGGTACAGC	malignant (hi-conf)
+TGACTCCTCATTCCTA	ambiguous
+TGAGACTAGCACTCTA	ambiguous
+TGAGACTCAACCACAT	ambiguous
+TGAGACTCACGCCAGT	ambiguous
+TGAGACTCACTAGGCC	ambiguous
+TGAGACTGTCTCAGAT	ambiguous
+TGAGACTGTGGTATGG	ambiguous
+TGAGCATAGTTCCAGT	normal (hi-conf)
+TGAGCATCAACAGAGC	ambiguous
+TGAGCATCAACCAATC	normal (hi-conf)
+TGAGCATCAGAGAATT	ambiguous
+TGAGCATCATATGCGT	malignant (hi-conf)
+TGAGCATGTGAGGATC	ambiguous
+TGAGCATGTGTAACGG	normal (hi-conf)
+TGAGCATTCCGTATAG	malignant (hi-conf)
+TGAGCATTCTACTGCC	malignant (hi-conf)
+TGAGCGCCAAAGGAGA	normal (hi-conf)
+TGAGCGCCACGCCACA	normal (hi-conf)
+TGAGCGCCATTAAAGG	malignant (hi-conf)
+TGAGCGCGTACGACTT	ambiguous
+TGAGCGCGTTATTCCT	ambiguous
+TGAGCGCTCAGTAGGG	ambiguous
+TGAGGAGAGAAGGGAT	ambiguous
+TGAGGAGAGGGATCAC	malignant (hi-conf)
+TGAGGAGAGGTTCCAT	malignant (hi-conf)
+TGAGGAGCAAGGTCGA	ambiguous
+TGAGGAGCACTACACA	normal (hi-conf)
+TGAGGAGCAGTAACCT	malignant (hi-conf)
+TGAGGGAAGCTAAATG	ambiguous
+TGAGGGAAGGGTGAAA	malignant (hi-conf)
+TGAGGGACAATGCTCA	malignant (hi-conf)
+TGAGGGACAATGTGGG	ambiguous
+TGAGGGACATAGATCC	ambiguous
+TGAGGGATCCGGCAAC	normal (hi-conf)
+TGAGGGATCTATTGTC	malignant (hi-conf)
+TGAGGTTCACAGAGAC	normal (hi-conf)
+TGAGTCAAGATTGACA	malignant (hi-conf)
+TGAGTCACAAATGCGG	malignant (hi-conf)
+TGAGTCACAGGTACGA	normal (hi-conf)
+TGAGTCAGTTATTCTC	normal (hi-conf)
+TGAGTCAGTTCGGCTG	malignant (hi-conf)
+TGAGTCATCCGTTGAA	malignant (hi-conf)
+TGATCAGAGCAGTCTT	ambiguous
+TGATCAGAGTTGCATC	ambiguous
+TGATCAGCAGACGGAT	normal (hi-conf)
+TGATCAGCAGGATTCT	ambiguous
+TGATCAGGTGGCTACC	normal (hi-conf)
+TGATCAGGTTCTCTCG	malignant (hi-conf)
+TGATCAGTCGACGCGT	malignant (hi-conf)
+TGATCAGTCGTGACTA	ambiguous
+TGATCAGTCTGCCCTA	ambiguous
+TGATCTTAGTGGACGT	normal (hi-conf)
+TGATCTTAGTGTTGTC	ambiguous
+TGATCTTCATAGAGGC	malignant (hi-conf)
+TGATCTTGTACAACGG	normal (hi-conf)
+TGATCTTGTCATCCGG	ambiguous
+TGATCTTTCCCATAAG	malignant (hi-conf)
+TGATCTTTCGATGCAT	ambiguous
+TGATCTTTCGCTCCTA	ambiguous
+TGATGCAAGCAAGCCA	ambiguous
+TGATGCATCGAACCAT	normal (hi-conf)
+TGATGCATCGAATGCT	normal (hi-conf)
+TGATGGTAGACGCCAA	ambiguous
+TGATGGTAGCGTCTCG	normal (hi-conf)
+TGATGGTCAACACGTT	normal (hi-conf)
+TGATGGTCAAGACGGT	malignant (hi-conf)
+TGATGGTCAGCTACTA	ambiguous
+TGATGGTGTTGATGTC	ambiguous
+TGATGGTTCAACCTTT	ambiguous
+TGATTCTCAGTCGGTC	malignant (hi-conf)
+TGATTCTCATAACTCG	normal (hi-conf)
+TGATTCTCATCGAAGG	normal (hi-conf)
+TGATTCTTCCGTGTCT	malignant (hi-conf)
+TGATTCTTCTAAGGAA	ambiguous
+TGATTTCAGCGTGCCT	malignant (hi-conf)
+TGATTTCAGGCGACAT	ambiguous
+TGATTTCAGGTAGATT	ambiguous
+TGATTTCCAATTGAAG	malignant (hi-conf)
+TGATTTCCATCCGAGC	malignant (hi-conf)
+TGATTTCGTGAGGATC	ambiguous
+TGATTTCGTGTGCCTG	ambiguous
+TGCACGGAGCATTGTC	ambiguous
+TGCACGGAGTCGCCCA	malignant (hi-conf)
+TGCACGGCAGACGCTC	malignant (hi-conf)
+TGCACGGCAGGTATGG	ambiguous
+TGCACGGCATGGAATA	ambiguous
+TGCACGGGTTAGGGTG	normal (hi-conf)
+TGCACGGGTTTAAGGA	ambiguous
+TGCACGGTCAGACCTA	malignant (hi-conf)
+TGCACGGTCATTTCCA	ambiguous
+TGCACGGTCCGAGGCT	malignant (hi-conf)
+TGCACGGTCCTGGCTT	ambiguous
+TGCACGGTCCTTGGAA	malignant (hi-conf)
+TGCAGATAGCGCCTTG	normal (hi-conf)
+TGCAGATCACAATTCG	ambiguous
+TGCAGATCACAGTCCG	malignant (hi-conf)
+TGCAGATCACCAGCGT	ambiguous
+TGCAGATCAGAGCCCT	ambiguous
+TGCAGATGTACTGCGC	ambiguous
+TGCAGATTCAATGTCG	ambiguous
+TGCAGGCAGGCCTTCG	normal (hi-conf)
+TGCAGGCAGTCGAAAT	ambiguous
+TGCAGGCCAAGTCCCG	malignant (hi-conf)
+TGCAGGCCAGCCTACG	malignant (hi-conf)
+TGCAGGCCAGGCACTC	malignant (hi-conf)
+TGCAGGCCATAGACTC	ambiguous
+TGCAGGCCATGCAGGA	ambiguous
+TGCAGGCGTAGGAAAG	ambiguous
+TGCAGTAAGGTGCATG	ambiguous
+TGCAGTACAAGCGGAT	ambiguous
+TGCAGTACACCGGAAA	ambiguous
+TGCAGTAGTGTGAGCA	malignant (hi-conf)
+TGCAGTATCAGATGCT	malignant (hi-conf)
+TGCAGTATCTCCATAT	ambiguous
+TGCATCCAGACACACG	malignant (hi-conf)
+TGCATCCAGCGCCTAC	malignant (hi-conf)
+TGCATCCCATGACAGG	ambiguous
+TGCATCCTCACGTCCT	normal (hi-conf)
+TGCATGACAAAGGCGT	ambiguous
+TGCATGAGTACTAGCT	normal (hi-conf)
+TGCATGAGTGGCGCTT	normal (hi-conf)
+TGCCGAGCAAGCTGTT	ambiguous
+TGCCGAGCACAACATC	ambiguous
+TGCCGAGCAGAGTGTG	ambiguous
+TGCCGAGCATGGCCAC	ambiguous
+TGCCGAGGTATCGAGG	malignant (hi-conf)
+TGCCGAGTCACAAGGG	ambiguous
+TGCCGAGTCTACTATC	ambiguous
+TGCGACGAGCACCGAA	normal (hi-conf)
+TGCGACGGTCGTTGCG	ambiguous
+TGCGACGTCTTCTGTA	malignant (hi-conf)
+TGCGATACAATTAGGA	ambiguous
+TGCGATAGTGATATAG	normal (hi-conf)
+TGCGATATCAGTCTTT	normal (hi-conf)
+TGCGATATCGTGACTA	ambiguous
+TGCGGCAAGATGAATC	malignant (hi-conf)
+TGCGGCAAGCGTCTGC	malignant (hi-conf)
+TGCGGCAAGGTGGGTT	ambiguous
+TGCGGCACACTCTGCT	ambiguous
+TGCGGCAGTGGAAATT	ambiguous
+TGCGGCATCACCTGGG	ambiguous
+TGCGGCATCCTCTCTT	normal (hi-conf)
+TGCGGCATCTCGCGTT	malignant (hi-conf)
+TGCGGGTTCCGAAGGA	malignant (hi-conf)
+TGCGGGTTCCGAGAAG	ambiguous
+TGCGGGTTCGGCATAT	malignant (hi-conf)
+TGCTCCAAGTTCATCG	normal (hi-conf)
+TGCTCCACAAGTGGCA	ambiguous
+TGCTCCACACACCGAC	malignant (hi-conf)
+TGCTCCACATCGATGT	malignant (hi-conf)
+TGCTCCAGTCGAACAG	ambiguous
+TGCTCCAGTCTGTCCT	normal (hi-conf)
+TGCTCCAGTTCTTGTT	normal (hi-conf)
+TGCTCCATCCACACCT	normal (hi-conf)
+TGCTCCATCCCGTTGT	malignant (hi-conf)
+TGCTCCATCGCCAGTG	malignant (hi-conf)
+TGCTCGTAGACGATAT	ambiguous
+TGCTCGTAGGAAACGA	malignant (hi-conf)
+TGCTCGTGTTCAGGTT	normal (hi-conf)
+TGCTCGTTCTTCCGTG	normal (hi-conf)
+TGCTGAAAGGACTAAT	normal (hi-conf)
+TGCTGAAAGTGTGTTC	normal (hi-conf)
+TGCTGAACACCTAAAC	ambiguous
+TGCTGAAGTAGGAGTC	normal (hi-conf)
+TGCTGAAGTGAGCGAT	ambiguous
+TGCTGAAGTGCTAGCC	ambiguous
+TGCTGAATCGTCACCT	normal (hi-conf)
+TGCTGAATCTGGCCTT	ambiguous
+TGCTTCGAGAATCCCT	ambiguous
+TGCTTCGAGAGCCATG	ambiguous
+TGCTTCGAGTAACAGT	ambiguous
+TGCTTCGGTCCACAGC	ambiguous
+TGCTTCGGTGCCGAAA	malignant (hi-conf)
+TGCTTCGGTTCTCGTC	normal (hi-conf)
+TGCTTCGTCGTTATCT	normal (hi-conf)
+TGCTTCGTCTGTAACG	normal (hi-conf)
+TGCTTGCAGGTCCCGT	normal (hi-conf)
+TGCTTGCAGTCATTGC	ambiguous
+TGCTTGCAGTTGCCCG	malignant (hi-conf)
+TGCTTGCGTCAATGGG	normal (hi-conf)
+TGCTTGCGTCTACAAC	malignant (hi-conf)
+TGGAACTAGACGACGT	ambiguous
+TGGAACTAGAGAGCAA	ambiguous
+TGGAACTCACCCAACG	normal (hi-conf)
+TGGAACTCATGTGGCC	ambiguous
+TGGAACTCATTCGATG	malignant (hi-conf)
+TGGAACTGTACCCGCA	normal (hi-conf)
+TGGAACTGTGGGCTCT	normal (hi-conf)
+TGGAACTGTGTGAATA	normal (hi-conf)
+TGGAGAGAGGTCTGGA	ambiguous
+TGGAGAGGTGAAAGTT	normal (hi-conf)
+TGGAGAGTCCCGTGAG	ambiguous
+TGGAGGACAACAGCTT	normal (hi-conf)
+TGGAGGACAACCGCTG	ambiguous
+TGGAGGAGTAGACTGG	malignant (hi-conf)
+TGGAGGATCCCGTAAA	ambiguous
+TGGATCAAGCAACCAG	malignant (hi-conf)
+TGGATCAAGCCTTGAT	ambiguous
+TGGATCACAAGACAAT	ambiguous
+TGGATCACAGCATACT	malignant (hi-conf)
+TGGATCACATAATCGC	normal (hi-conf)
+TGGATCAGTACCCACG	ambiguous
+TGGATCAGTTGCCAAT	normal (hi-conf)
+TGGATCATCACCCTGT	ambiguous
+TGGATCATCCGATAAC	normal (hi-conf)
+TGGATCATCTAAGGAA	ambiguous
+TGGATCATCTAGTGTG	malignant (hi-conf)
+TGGATGTCAACCCTAA	ambiguous
+TGGATGTCACTGGCCA	ambiguous
+TGGATGTGTAGTAAGT	ambiguous
+TGGCGTGCAATGACCT	ambiguous
+TGGCGTGCACCGAATT	ambiguous
+TGGCGTGGTAGAATGT	normal (hi-conf)
+TGGCGTGGTGCAACGA	ambiguous
+TGGCGTGGTGCGTTTA	malignant (hi-conf)
+TGGCGTGTCCAGTACA	malignant (hi-conf)
+TGGCGTGTCCCTTGGT	normal (hi-conf)
+TGGCGTGTCCTTGAAG	ambiguous
+TGGGAAGCAACGATTC	normal (hi-conf)
+TGGGAAGCAGAAGTGC	ambiguous
+TGGGAAGCATTCTTCA	malignant (hi-conf)
+TGGGAAGGTCACTTAG	ambiguous
+TGGGAAGTCGGAAACG	normal (hi-conf)
+TGGGAAGTCGGTCACG	ambiguous
+TGGGAGAAGAGTTCGG	ambiguous
+TGGGAGAAGATCGCTT	ambiguous
+TGGGAGAAGGAATGTT	normal (hi-conf)
+TGGGAGACAGAGCTAG	malignant (hi-conf)
+TGGGAGAGTTACCCTC	malignant (hi-conf)
+TGGGATTAGACCTCAT	normal (hi-conf)
+TGGGATTCAATGCTCA	ambiguous
+TGGGATTCAGCGTATT	normal (hi-conf)
+TGGGATTGTCACATTG	ambiguous
+TGGGCGTAGCGCTTCG	ambiguous
+TGGGCGTAGTGTTGTC	ambiguous
+TGGGCGTCACAATGCT	ambiguous
+TGGGCGTCACTTGGCG	normal (hi-conf)
+TGGGCGTGTTGTATGC	ambiguous
+TGGGCGTTCCATAGGT	ambiguous
+TGGGCGTTCCGCACTT	ambiguous
+TGGGCGTTCGCACTCT	ambiguous
+TGGGCTGAGGAACGAA	malignant (hi-conf)
+TGGGCTGCACAACCGC	ambiguous
+TGGGCTGCACGACAAG	malignant (hi-conf)
+TGGGCTGCAGTTACCA	normal (hi-conf)
+TGGGCTGGTGCTCCGA	ambiguous
+TGGGCTGTCAGCGTCG	ambiguous
+TGGGTTAAGTTCAACC	malignant (hi-conf)
+TGGGTTAGTATCGTGT	malignant (hi-conf)
+TGGGTTAGTTCGAGCC	normal (hi-conf)
+TGGGTTAGTTGACTAC	ambiguous
+TGGGTTAGTTGCGTAT	malignant (hi-conf)
+TGGTACACACGTGAGA	ambiguous
+TGGTACACAGAGTCAG	malignant (hi-conf)
+TGGTACACAGTAGTGG	malignant (hi-conf)
+TGGTACAGTTCGATTG	malignant (hi-conf)
+TGGTACATCCGTGTGG	normal (hi-conf)
+TGGTAGTGTCCCTGAG	ambiguous
+TGGTAGTGTGAACGGT	normal (hi-conf)
+TGGTAGTTCGTTGTTT	normal (hi-conf)
+TGGTAGTTCTTAGTTC	malignant (hi-conf)
+TGGTGATCAACTGGTT	ambiguous
+TGGTGATCAGTGTACT	normal (hi-conf)
+TGGTGATGTCCGACGT	ambiguous
+TGGTTAGAGCAATTCC	normal (hi-conf)
+TGGTTAGAGGAACGTC	ambiguous
+TGGTTAGAGGTACAGC	ambiguous
+TGGTTAGAGTGGTTAA	normal (hi-conf)
+TGGTTAGCACTTACAG	ambiguous
+TGGTTAGCATGAAAGT	malignant (hi-conf)
+TGGTTAGGTAGTCGTT	malignant (hi-conf)
+TGGTTAGTCATTCGGA	malignant (hi-conf)
+TGGTTAGTCCATTTCA	malignant (hi-conf)
+TGTAACGAGCGGGTAT	ambiguous
+TGTAACGCAGAGGGTT	ambiguous
+TGTAACGTCGGAGATG	ambiguous
+TGTAACGTCTGGGCGT	normal (hi-conf)
+TGTAAGCAGTCACTGT	ambiguous
+TGTAAGCGTATGCTTG	ambiguous
+TGTAAGCTCGCTAAAC	normal (hi-conf)
+TGTAAGCTCGTTACCC	normal (hi-conf)
+TGTACAGAGCGTGCCT	malignant (hi-conf)
+TGTACAGAGGCACCAA	malignant (hi-conf)
+TGTACAGAGTTGGCGA	malignant (hi-conf)
+TGTACAGCACAAGCAG	ambiguous
+TGTACAGCACCAATTG	normal (hi-conf)
+TGTACAGGTATACCTG	malignant (hi-conf)
+TGTACAGGTTGAGTCT	ambiguous
+TGTACAGTCACCTACC	ambiguous
+TGTAGACCAAGGTCGA	normal (hi-conf)
+TGTAGACCACAATGTC	malignant (hi-conf)
+TGTAGACCAGGACTAG	ambiguous
+TGTAGACGTACCTGTA	ambiguous
+TGTAGACGTGAGTTTC	normal (hi-conf)
+TGTAGACTCGTTCAGA	ambiguous
+TGTCAGACAGCTGAGA	malignant (hi-conf)
+TGTCAGATCTGGAGAG	ambiguous
+TGTCCACAGCAGCCCT	malignant (hi-conf)
+TGTCCACCAAACGTGG	ambiguous
+TGTCCACCAAAGCTCT	normal (hi-conf)
+TGTCCACCAATTGGTC	normal (hi-conf)
+TGTCCACCACCAGTTA	ambiguous
+TGTCCACGTGAGTCAG	ambiguous
+TGTCCACTCCTGTAAG	malignant (hi-conf)
+TGTCCCAAGACCAGAC	normal (hi-conf)
+TGTCCCAAGACCTCAT	normal (hi-conf)
+TGTCCCACACATTCTT	malignant (hi-conf)
+TGTCCCACAGCGGTTC	ambiguous
+TGTCCCAGTCACCCTT	ambiguous
+TGTCCCAGTGAGATTA	normal (hi-conf)
+TGTCCCATCTACCACC	malignant (hi-conf)
+TGTCCCATCTGGAAGG	ambiguous
+TGTCCTGAGCCGATTT	normal (hi-conf)
+TGTCCTGAGCCTGAGA	normal (hi-conf)
+TGTCCTGAGCGCAATG	ambiguous
+TGTCCTGGTCGATTCA	ambiguous
+TGTGAGTCAAAGGATT	ambiguous
+TGTGAGTTCCTCAGGG	ambiguous
+TGTGATGCAATCGCCG	ambiguous
+TGTGATGCAATTTCCT	ambiguous
+TGTGATGCACACAGAG	ambiguous
+TGTGATGGTGATGAAT	normal (hi-conf)
+TGTGATGTCACAATGC	normal (hi-conf)
+TGTGATGTCACCGGGT	ambiguous
+TGTGCGGAGGCCCACT	ambiguous
+TGTGCGGAGTATAGGT	malignant (hi-conf)
+TGTGCGGGTCGAATGG	malignant (hi-conf)
+TGTGCGGGTGGGACAT	malignant (hi-conf)
+TGTGGCGCATGCCGAC	ambiguous
+TGTGGCGCATTCTGTT	normal (hi-conf)
+TGTGGCGGTTCAGTAC	ambiguous
+TGTGTGAAGCGCCCAT	ambiguous
+TGTGTGACACTACTTT	ambiguous
+TGTGTGACATGAATCC	ambiguous
+TGTGTGAGTTTGCCGG	normal (hi-conf)
+TGTGTGATCTGGAAGG	ambiguous
+TGTTACTCATCACCAA	ambiguous
+TGTTACTGTTGATCGT	ambiguous
+TGTTACTTCATCTCTA	ambiguous
+TGTTCATAGGGTATAT	normal (hi-conf)
+TGTTCATGTAGGACTG	malignant (hi-conf)
+TGTTCATGTGTACGCC	malignant (hi-conf)
+TGTTCATGTTTGGGAG	ambiguous
+TGTTCATTCGATCCAA	ambiguous
+TGTTCCGCAAAGCACG	normal (hi-conf)
+TGTTCCGCAGTTAAAG	ambiguous
+TGTTCCGTCCGTCAAA	ambiguous
+TGTTCCGTCGCTACAA	normal (hi-conf)
+TGTTCTAAGGAGTATT	ambiguous
+TGTTCTACACCAATTG	normal (hi-conf)
+TGTTCTACATGTGCTA	ambiguous
+TGTTCTAGTCTCACAA	normal (hi-conf)
+TGTTGGAAGTTGGCTT	normal (hi-conf)
+TGTTGGACAGACACCC	ambiguous
+TGTTGGATCGCACTCT	ambiguous
+TGTTTGTCACCGGCTA	normal (hi-conf)
+TGTTTGTCATAGTCAC	normal (hi-conf)
+TGTTTGTGTGGCGCTT	ambiguous
+TGTTTGTGTGGGACAT	ambiguous
+TTAATCCAGAGGTCGT	ambiguous
+TTAATCCCACTCCCTA	ambiguous
+TTAATCCCAGGCATGA	ambiguous
+TTAATCCTCAGCGGAA	ambiguous
+TTAATCCTCGAAGCAG	normal (hi-conf)
+TTACAGGAGACAGTCG	ambiguous
+TTACAGGAGGAGTATT	malignant (hi-conf)
+TTACAGGGTAGGAAAG	ambiguous
+TTACAGGTCCTCTCGA	malignant (hi-conf)
+TTACCATAGATGATTG	malignant (hi-conf)
+TTACCATAGATGGGCT	malignant (hi-conf)
+TTACCATCAGGTCCCA	ambiguous
+TTACCATGTAGCTGCC	normal (hi-conf)
+TTACCATTCGAGAGCA	malignant (hi-conf)
+TTACCGCAGACGGAAA	normal (hi-conf)
+TTACCGCCAACCTAAC	ambiguous
+TTACCGCGTGCATCTA	malignant (hi-conf)
+TTACCGCGTGGTCTGC	normal (hi-conf)
+TTACCGCTCATTGCGA	ambiguous
+TTACCGCTCCCTCTCC	ambiguous
+TTACGCCCAGCTCTGG	normal (hi-conf)
+TTACGCCCATAGACTC	ambiguous
+TTACGCCCATCGTGGC	ambiguous
+TTACGCCTCATACAGC	ambiguous
+TTACGCCTCTAGCCAA	ambiguous
+TTACGTTAGGGAGGAC	malignant (hi-conf)
+TTACGTTCACATAGCT	malignant (hi-conf)
+TTACGTTCACGACGTC	normal (hi-conf)
+TTACGTTGTAACTGCT	ambiguous
+TTACGTTGTGTGTCGC	normal (hi-conf)
+TTACGTTTCCGGACTG	ambiguous
+TTACGTTTCTGGACTA	malignant (hi-conf)
+TTACTGTCACCAGCCA	malignant (hi-conf)
+TTACTGTGTACCAGAG	ambiguous
+TTACTGTGTCAAGCCC	ambiguous
+TTACTGTGTCAGATTC	ambiguous
+TTAGGCAAGACCTCCG	normal (hi-conf)
+TTAGGCAAGCCTATCA	ambiguous
+TTAGGCAAGTTGGGAC	ambiguous
+TTAGGCACAGGATCTT	malignant (hi-conf)
+TTAGGCACATGCCATA	normal (hi-conf)
+TTAGGCATCCACTTCG	malignant (hi-conf)
+TTAGGGTAGCTCGAAG	normal (hi-conf)
+TTAGGGTAGGCTGAAC	normal (hi-conf)
+TTAGGGTCACCAGTAT	malignant (hi-conf)
+TTAGGGTTCATAGACC	ambiguous
+TTAGGGTTCGCCCAGA	malignant (hi-conf)
+TTAGGGTTCTCGTCGT	normal (hi-conf)
+TTAGGGTTCTGCCCTA	ambiguous
+TTAGTCTAGAGTGAAG	normal (hi-conf)
+TTAGTCTAGGCTGGAT	ambiguous
+TTAGTCTCAGAGGTAC	ambiguous
+TTAGTCTCATCGGAAG	ambiguous
+TTAGTCTGTACTGTTG	normal (hi-conf)
+TTAGTCTTCTTGCAGA	malignant (hi-conf)
+TTATTGCAGAAACTAC	ambiguous
+TTATTGCCACGACGAA	ambiguous
+TTATTGCCACTGTCCT	malignant (hi-conf)
+TTATTGCGTCACCCTT	ambiguous
+TTATTGCGTGGCTACC	normal (hi-conf)
+TTATTGCTCAACACCA	normal (hi-conf)
+TTATTGCTCAGTCCGG	ambiguous
+TTCAATCCACTCCCTA	malignant (hi-conf)
+TTCAATCCAGGTGTGA	ambiguous
+TTCAATCGTATGTCAC	ambiguous
+TTCAATCTCTTTCCGG	ambiguous
+TTCACCGCAACCGTAT	ambiguous
+TTCACCGCAAGGTTGG	ambiguous
+TTCACCGCACCTGCTT	ambiguous
+TTCACCGCAGCAGTGA	ambiguous
+TTCACCGGTCTAGATC	ambiguous
+TTCACCGGTGAGGAAA	ambiguous
+TTCACCGTCAGCAGAG	ambiguous
+TTCACCGTCCCGAAAT	malignant (hi-conf)
+TTCACCGTCTCAGTCC	normal (hi-conf)
+TTCACGCAGCCAACCC	normal (hi-conf)
+TTCACGCCAAGGACAC	normal (hi-conf)
+TTCACGCCAGACCTAT	ambiguous
+TTCACGCGTGGTCCCA	malignant (hi-conf)
+TTCACGCTCGATTGGT	ambiguous
+TTCACGCTCGGACGTC	ambiguous
+TTCAGGATCGCGATCG	ambiguous
+TTCATGTAGCCTCGTG	ambiguous
+TTCATGTAGGTTCATC	malignant (hi-conf)
+TTCATGTAGTAAGAGG	ambiguous
+TTCATGTAGTCGGGAT	ambiguous
+TTCATGTGTCTACATG	ambiguous
+TTCATGTTCATTATCC	normal (hi-conf)
+TTCATTGAGCAAGGAA	ambiguous
+TTCATTGCAGCTTTCC	normal (hi-conf)
+TTCATTGTCACTTTGT	ambiguous
+TTCCAATAGCTCCACG	ambiguous
+TTCCAATCAAGCTCTA	malignant (hi-conf)
+TTCCAATCAATGAGCG	malignant (hi-conf)
+TTCCAATCACAGTGAG	ambiguous
+TTCCAATCACTCAGAT	ambiguous
+TTCCAATCATCCTTCG	ambiguous
+TTCCAATCATGTCGTA	ambiguous
+TTCCAATTCCAACACA	ambiguous
+TTCCAATTCTCTAAGG	normal (hi-conf)
+TTCCACGCACGCTATA	malignant (hi-conf)
+TTCCACGGTAGACACG	ambiguous
+TTCCACGGTTCGGCTG	malignant (hi-conf)
+TTCCGGTCACCCAACG	normal (hi-conf)
+TTCCGGTCACCCTTAC	malignant (hi-conf)
+TTCCGGTCACTACACA	ambiguous
+TTCCGGTCATGGAAGC	malignant (hi-conf)
+TTCCGGTGTCTTGAAC	malignant (hi-conf)
+TTCCGTGGTGTAAACA	normal (hi-conf)
+TTCCGTGGTTCAGCGC	malignant (hi-conf)
+TTCCTAAAGCGGTAGT	ambiguous
+TTCCTAACAGCACCCA	ambiguous
+TTCCTAACAGCAGACA	ambiguous
+TTCCTAAGTTGTCAGT	malignant (hi-conf)
+TTCCTCTAGCCTGGAA	ambiguous
+TTCCTCTCAGCTCATA	ambiguous
+TTCCTCTCAGTGCGCT	ambiguous
+TTCCTCTCATATCTCT	malignant (hi-conf)
+TTCCTCTGTCTAGATC	ambiguous
+TTCCTCTGTCTGTGCG	ambiguous
+TTCCTCTTCATCTGTT	ambiguous
+TTCCTCTTCGAAGCAG	ambiguous
+TTCCTTCAGTGTTGTC	malignant (hi-conf)
+TTCCTTCCACAACGCC	malignant (hi-conf)
+TTCCTTCGTAGTCGTT	ambiguous
+TTCCTTCGTCGTATTG	normal (hi-conf)
+TTCCTTCGTTTCGTGA	normal (hi-conf)
+TTCCTTCTCACGATAC	malignant (hi-conf)
+TTCCTTCTCAGAATAG	normal (hi-conf)
+TTCCTTCTCGGCTGTG	ambiguous
+TTCGATTAGACTTCGT	normal (hi-conf)
+TTCGATTCACGTGTGC	ambiguous
+TTCGATTCATTGCTGA	ambiguous
+TTCGATTGTACTCGTA	ambiguous
+TTCGATTGTCAACCAT	malignant (hi-conf)
+TTCGATTGTGCAATAA	ambiguous
+TTCGCTGAGGCAGGGA	malignant (hi-conf)
+TTCGCTGCAACAGCTT	normal (hi-conf)
+TTCGCTGCAAGCCTGC	ambiguous
+TTCGCTGCACCGGTCA	ambiguous
+TTCGCTGTCGATAACC	ambiguous
+TTCGCTGTCGGCCTTT	malignant (hi-conf)
+TTCGCTGTCTATCACT	normal (hi-conf)
+TTCGCTGTCTTCTAAC	ambiguous
+TTCGGTCGTAGGACCA	normal (hi-conf)
+TTCGGTCGTTCATCTT	ambiguous
+TTCGGTCTCAACCTTT	ambiguous
+TTCGGTCTCATTTCGT	malignant (hi-conf)
+TTCGGTCTCCAGCAAT	normal (hi-conf)
+TTCTAACAGGCTCACC	malignant (hi-conf)
+TTCTAACCACGACCTG	malignant (hi-conf)
+TTCTAACGTCCTCATC	normal (hi-conf)
+TTCTAACGTTCAAGTC	malignant (hi-conf)
+TTCTAACTCCGTAGGC	malignant (hi-conf)
+TTCTAGTAGTGGATAT	malignant (hi-conf)
+TTCTAGTAGTTGAATG	ambiguous
+TTCTAGTGTACAGAAT	ambiguous
+TTCTAGTGTTAACCTG	malignant (hi-conf)
+TTCTAGTTCCTGATAG	ambiguous
+TTCTAGTTCTTCCAGC	normal (hi-conf)
+TTCTCTCGTCTGATAC	malignant (hi-conf)
+TTCTCTCTCCGAAGGA	normal (hi-conf)
+TTCTCTCTCGTCCTCA	malignant (hi-conf)
+TTCTGTAAGTTCCATG	normal (hi-conf)
+TTCTGTACAAATCCCA	normal (hi-conf)
+TTCTGTACAAGACCGA	malignant (hi-conf)
+TTCTGTACATCGTGGC	ambiguous
+TTCTTCCCACACGGTC	malignant (hi-conf)
+TTCTTCCGTCCCTGTT	malignant (hi-conf)
+TTCTTCCGTCTCTCTG	ambiguous
+TTCTTCCGTGATACCT	normal (hi-conf)
+TTCTTCCTCCTACGAA	normal (hi-conf)
+TTCTTCCTCTATCGTT	normal (hi-conf)
+TTCTTGAAGTCCTGCG	ambiguous
+TTCTTGAAGTGCAGGT	ambiguous
+TTGAACGCAAGGTCTT	ambiguous
+TTGAACGGTATGAAGT	malignant (hi-conf)
+TTGAACGTCGGCATCG	malignant (hi-conf)
+TTGAACGTCTCGCTTG	ambiguous
+TTGACCCAGTGACCTT	malignant (hi-conf)
+TTGACCCCAAGCACAG	normal (hi-conf)
+TTGACCCCACATGACT	ambiguous
+TTGACCCCAGTTTGGT	ambiguous
+TTGACCCTCTCGCTCA	normal (hi-conf)
+TTGAGTGAGATGTTCC	ambiguous
+TTGAGTGAGGGCTTCC	normal (hi-conf)
+TTGAGTGCAGTGGTGA	ambiguous
+TTGAGTGCATGACTTG	ambiguous
+TTGAGTGTCAGGGTAG	normal (hi-conf)
+TTGAGTGTCCCGAATA	ambiguous
+TTGATGGAGAGTCAGC	malignant (hi-conf)
+TTGATGGCAACTCCCT	ambiguous
+TTGATGGCACCTATCC	ambiguous
+TTGATGGCAGTATGAA	ambiguous
+TTGATGGTCTGAGTCA	malignant (hi-conf)
+TTGATGGTCTTGATTC	malignant (hi-conf)
+TTGCATTAGAAGGGAT	ambiguous
+TTGCATTCAGCTCTGG	normal (hi-conf)
+TTGCATTGTACTAAGA	malignant (hi-conf)
+TTGCATTGTTGGGATG	ambiguous
+TTGCATTTCTTCCGTG	malignant (hi-conf)
+TTGCCTGAGCCAGTAG	normal (hi-conf)
+TTGCCTGCACTAGAGG	ambiguous
+TTGCCTGCACTCAGAT	ambiguous
+TTGCGTCAGACATATG	malignant (hi-conf)
+TTGCGTCAGGGCAATC	normal (hi-conf)
+TTGCGTCCACGCGCAT	ambiguous
+TTGCGTCGTCAGGAGT	ambiguous
+TTGCGTCTCGCGATCG	normal (hi-conf)
+TTGCTGCAGGGCTGAT	malignant (hi-conf)
+TTGCTGCCATTGTAGC	normal (hi-conf)
+TTGCTGCGTGAGTGAC	ambiguous
+TTGCTGCTCACAGAGG	normal (hi-conf)
+TTGGATGCATAAGCAA	ambiguous
+TTGGATGGTTATTCTC	normal (hi-conf)
+TTGGATGGTTGTAGCT	normal (hi-conf)
+TTGGGATAGATTCGAA	ambiguous
+TTGGGATAGCAACAGC	ambiguous
+TTGGGATAGCAGGCTA	ambiguous
+TTGGGATCACAATCTG	malignant (hi-conf)
+TTGGGATTCGATACAC	ambiguous
+TTGGGATTCTGTCTCG	normal (hi-conf)
+TTGGGCGCAAAGAGTT	normal (hi-conf)
+TTGGGCGCAACCTATG	normal (hi-conf)
+TTGGGCGCAATACCCA	ambiguous
+TTGGGCGCAGGTGGAT	ambiguous
+TTGGGCGGTAGGATAT	normal (hi-conf)
+TTGGGCGTCAGTCCGG	normal (hi-conf)
+TTGGGTAAGAGAGGTA	ambiguous
+TTGGGTAAGTATGATG	ambiguous
+TTGGGTACACTTGGGC	malignant (hi-conf)
+TTGGGTACAGGTGTGA	ambiguous
+TTGGGTAGTCACTCGG	ambiguous
+TTGGGTATCCGAGAAG	ambiguous
+TTGGTTTAGTAGTCCT	malignant (hi-conf)
+TTGGTTTCACTAGTAC	normal (hi-conf)
+TTGTGGAAGGTTGCCC	ambiguous
+TTGTGGACAAACACCT	normal (hi-conf)
+TTGTGGACACTTGTCC	ambiguous
+TTGTGGATCCGAGTGC	ambiguous
+TTGTGGATCCGCTGTT	malignant (hi-conf)
+TTGTGGATCTGACAGT	ambiguous
+TTGTGTTAGCGAATGC	normal (hi-conf)
+TTGTGTTAGCTTGTTG	normal (hi-conf)
+TTGTGTTCAGAGGGTT	malignant (hi-conf)
+TTGTGTTGTCGTAATC	ambiguous
+TTGTGTTTCTCCCATG	ambiguous
+TTGTGTTTCTTGAACG	ambiguous
+TTGTTCAAGACGAAGA	normal (hi-conf)
+TTGTTCAGTCTGGTTA	normal (hi-conf)
+TTGTTCAGTGACGTCC	malignant (hi-conf)
+TTGTTCAGTGCATGTT	ambiguous
+TTGTTCAGTGCATTAC	normal (hi-conf)
+TTGTTCAGTTGCGGAA	malignant (hi-conf)
+TTGTTGTTCGCATTAG	malignant (hi-conf)
+TTGTTTGAGCAAATCA	ambiguous
+TTGTTTGAGGAAAGAC	normal (hi-conf)
+TTGTTTGCAACCTATG	malignant (hi-conf)
+TTGTTTGTCATGGATC	ambiguous
+TTGTTTGTCGACCACG	malignant (hi-conf)
+TTTACCAAGACTGAGC	ambiguous
+TTTACCAAGCTGACCC	ambiguous
+TTTACCAAGTTGCCCG	ambiguous
+TTTACCACAGCAGACA	ambiguous
+TTTACCAGTACACTCA	normal (hi-conf)
+TTTACCAGTACAGTCT	normal (hi-conf)
+TTTACCATCAAGTAAG	ambiguous
+TTTACCATCAATCTTC	malignant (hi-conf)
+TTTACCATCGGTCTGG	normal (hi-conf)
+TTTACCATCTTGTGCC	malignant (hi-conf)
+TTTACGTAGTCGCTAT	ambiguous
+TTTACGTCAGGAAGTC	ambiguous
+TTTACGTGTATGAAGT	malignant (hi-conf)
+TTTACGTTCACGGAGA	ambiguous
+TTTACGTTCACTCCGT	ambiguous
+TTTACGTTCATCACTT	malignant (hi-conf)
+TTTACGTTCTTCGTAT	normal (hi-conf)
+TTTACGTTCTTTCAGT	ambiguous
+TTTACTGAGACCGTTT	ambiguous
+TTTACTGCAAGCGGAT	ambiguous
+TTTACTGTCACCATAG	malignant (hi-conf)
+TTTACTGTCGTGCAGC	normal (hi-conf)
+TTTACTGTCGTGGAAG	ambiguous
+TTTAGTCCAAGGTCAG	normal (hi-conf)
+TTTAGTCCATTACGGT	normal (hi-conf)
+TTTAGTCGTCGCACGT	ambiguous
+TTTAGTCGTTGTGGAG	ambiguous
+TTTAGTCTCTCACCCA	normal (hi-conf)
+TTTATGCAGAGCGACT	ambiguous
+TTTATGCAGCTCCACG	malignant (hi-conf)
+TTTATGCAGTATTCCG	malignant (hi-conf)
+TTTATGCCACTGAGGA	ambiguous
+TTTATGCCAGAGACTG	ambiguous
+TTTATGCCAGCGCGTT	ambiguous
+TTTATGCGTGAGATTA	normal (hi-conf)
+TTTATGCGTGTCTAAC	ambiguous
+TTTATGCGTGTGTCCG	ambiguous
+TTTCACAAGTTTGGCT	ambiguous
+TTTCACACACGGATCC	normal (hi-conf)
+TTTCACAGTACGATGG	malignant (hi-conf)
+TTTCACAGTTGTCTAG	malignant (hi-conf)
+TTTCACATCAAACGTC	ambiguous
+TTTCACATCCATATGG	ambiguous
+TTTCACATCCTAGCGG	ambiguous
+TTTCAGTAGTGGAAAG	ambiguous
+TTTCAGTCAATTGCGT	ambiguous
+TTTCAGTCAGGGTCTC	malignant (hi-conf)
+TTTCAGTCATAGGAGC	malignant (hi-conf)
+TTTCATGGTATCCCTC	normal (hi-conf)
+TTTCCTCAGCCGATTT	ambiguous
+TTTCCTCAGCTATCTG	malignant (hi-conf)
+TTTCCTCGTAGAATAC	ambiguous
+TTTCCTCGTCCTACGG	ambiguous
+TTTCCTCTCAATCTTC	malignant (hi-conf)
+TTTCCTCTCCGGGACT	ambiguous
+TTTCGATAGCGTCTCG	ambiguous
+TTTCGATAGTTCGCAT	ambiguous
+TTTCGATCACCAGTAT	ambiguous
+TTTCGATCACGCTGAC	malignant (hi-conf)
+TTTCGATTCCACACAA	normal (hi-conf)
+TTTGACTAGAGAGCAA	malignant (hi-conf)
+TTTGACTAGGCCTGCT	malignant (hi-conf)
+TTTGACTAGGCGTTGA	normal (hi-conf)
+TTTGACTGTCGTAATC	normal (hi-conf)
+TTTGACTGTCTGGTTA	normal (hi-conf)
+TTTGACTTCACCATAG	normal (hi-conf)
+TTTGACTTCATGCAGT	malignant (hi-conf)
+TTTGACTTCCGTACGG	normal (hi-conf)
+TTTGATCAGCCGATCC	ambiguous
+TTTGATCCACTTTAGG	normal (hi-conf)
+TTTGATCCAGAAGCGT	malignant (hi-conf)
+TTTGATCCAGTCCGTG	malignant (hi-conf)
+TTTGGAGAGGCTGTAG	ambiguous
+TTTGGAGCAGCGCGTT	normal (hi-conf)
+TTTGGAGGTACGATTC	normal (hi-conf)
+TTTGGAGGTGTAGCAG	normal (hi-conf)
+TTTGGAGGTTTGAAAG	ambiguous
+TTTGGTTAGTGTTGAA	normal (hi-conf)
+TTTGGTTGTAGGTTTC	ambiguous
+TTTGGTTGTCCACATA	normal (hi-conf)
+TTTGGTTGTGCTTCAA	ambiguous
+TTTGGTTTCACTACGA	ambiguous
+TTTGGTTTCGCTACAA	ambiguous
+TTTGTTGAGGGTACGT	normal (hi-conf)
+TTTGTTGCATCCGGTG	normal (hi-conf)
+TTTGTTGGTCTACACA	malignant (hi-conf)
+TTTGTTGGTTGGTACT	normal (hi-conf)
