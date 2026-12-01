@@ -38,10 +38,10 @@ index 2e8f9d1..bac687f 100644
  
 diff --git a/GPU.md b/GPU.md
 new file mode 100644
-index 0000000..3b6747d
+index 0000000..d0d728c
 --- /dev/null
 +++ b/GPU.md
-@@ -0,0 +1,93 @@
+@@ -0,0 +1,94 @@
 +# gpukallisto
 +
 +`gpukallisto` runs `kallisto bus` and `kallisto quant` pseudoalignment on an
@@ -87,7 +87,8 @@ index 0000000..3b6747d
 +| Single-cell technologies with 2 files per lane: one barcode and one UMI piece in file 0, cDNA in file 1 (10xv2/v3/v4, DropSeq, ...) | unstranded only (`--unstranded`, or `kb count --strand unstranded`); any number of lanes |
 +| Bulk (`-x bulk`; kb also runs SmartSeq2 this way) | single- or paired-end (`--paired`); any number of samples; positional files or a `-B` batch file |
 +
-+Supported options: `-n/--num`, `--no-jump` (the GPU always intersects the
++Supported options: `-n/--num`, `--union` (as CPU kallisto: a read's transcript set is the union of its
++k-mer ECs' transcript sets), `--no-jump` (the GPU always intersects the
 +ECs of every k-mer), `-t`, `--verbose`. Plain and gzip FASTQ are both read;
 +BGZF input is decompressed on the GPU.
 +
@@ -104,8 +105,8 @@ index 0000000..3b6747d
 +## CPU fallback
 +
 +Every other subcommand (`index`, `inspect`, `quant-tcc`, ...) and every
-+unsupported configuration (stranded runs, `--genomebam`, `--long`, `--union`,
-+`--aa`, SmartSeq3/other multi-file technologies, `quant -b`/`--pseudobam`, ...)
++unsupported configuration (stranded runs, `--genomebam`, `--long`, `--aa`,
++`quant --union`, SmartSeq3/other multi-file technologies, `quant -b`/`--pseudobam`, ...)
 +is executed by CPU kallisto with the original arguments. gpukallisto prints
 +the reason on stderr. The CPU binary is found via, in order:
 +

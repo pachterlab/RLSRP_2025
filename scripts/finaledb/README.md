@@ -42,9 +42,9 @@ deviations:
 
 `vk count` passes `--union` to `kallisto bus` by default. gpukallisto did not implement `--union` and
 silently fell back to CPU kallisto. The screen's binary was built from the `gpu` branch of
-pachterlab/kallisto at commit `2a74435` plus `gpukallisto.patch`, which is the exact source of that build. Along
-with `--union`, the patch contains other GPU work that was uncommitted at that commit (128-bit k-mers, index
-loading, FASTQ reading). For `--union`, the transcript set of each read is the union of the transcript sets of its k-mer ECs (as in CPU
+pachterlab/kallisto at commit `2a74435` plus `gpukallisto.patch`. The patch is the source of that build (commit
+`d446d8c`, [pachterlab/kallisto#515](https://github.com/pachterlab/kallisto/pull/515)), with `GPU.md` updated to list
+`--union`. Along with `--union`, it adds 128-bit k-mers, `-B` batch files, plain-FASTQ reading and build fixes. For `--union`, the transcript set of each read is the union of the transcript sets of its k-mer ECs (as in CPU
 `MinCollector::unionECs`), computed by `compute_union_sizes_kernel` + `union_transcripts_kernel`
 (concatenate, in-place heapsort, dedup); unseen sets go through the existing new-EC handler.
 `gpukallisto quant --union` still falls back to CPU (only `bus` was changed).
@@ -70,8 +70,8 @@ pip install varseek==0.2.1 kb_python==0.31.0
 conda install -c bioconda -c conda-forge sra-tools=3.4.1 aria2=1.37.0 bowtie2
 
 # gpukallisto (CUDA toolkit, nvcomp, CMake >= 3.23; see GPU.md in the patched tree)
-git clone -b gpu https://github.com/pachterlab/kallisto.git && cd kallisto
-git checkout 2a74435 && git apply /path/to/scripts/finaledb/gpukallisto.patch
+git clone -b gpu-varseek https://github.com/josephrich98/kallisto.git && cd kallisto   # PR #515 (d446d8c)
+#   equivalently: pachterlab/kallisto at 2a74435 + `git apply scripts/finaledb/gpukallisto.patch`
 mkdir build && cd build && cmake .. && make      # -> build/src/gpukallisto and build/src/kallisto (CPU)
 
 # inputs under ROOT
