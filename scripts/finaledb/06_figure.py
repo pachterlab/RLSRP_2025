@@ -30,7 +30,6 @@ samples = samples[samples.screened]
 calib = pd.read_csv(f"{A}/calibration.tsv", sep="\t")
 summary = json.load(open(f"{A}/summary.json"))
 timing = pd.read_csv(f"{ROOT}/results/timing.tsv", sep="\t")
-bench = json.load(open(f"{ROOT}/warm_benchmark.json"))
 
 fig = plt.figure(figsize=(7.2, 5.6))
 gs = gridspec.GridSpec(2, 2, figure=fig, wspace=0.36, hspace=0.45, left=0.105, right=0.985, top=0.95, bottom=0.085)

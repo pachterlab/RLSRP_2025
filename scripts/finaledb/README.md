@@ -41,29 +41,79 @@ deviations:
 ## GPU kallisto
 
 `vk count` passes `--union` to `kallisto bus` by default. gpukallisto did not implement `--union` and
-silently fell back to CPU kallisto. `gpu_union.patch` adds it: per read, the union of the transcript sets of the read's k-mer ECs (CPU
+silently fell back to CPU kallisto. The screen's binary was built from the `gpu` branch of
+pachterlab/kallisto at commit `2a74435` plus `gpukallisto.patch`, which is the exact source of that build. Along
+with `--union`, the patch contains other GPU work that was uncommitted at that commit (128-bit k-mers, index
+loading, FASTQ reading). For `--union`, the transcript set of each read is the union of the transcript sets of its k-mer ECs (as in CPU
 `MinCollector::unionECs`), computed by `compute_union_sizes_kernel` + `union_transcripts_kernel`
 (concatenate, in-place heapsort, dedup); unseen sets go through the existing new-EC handler.
 `gpukallisto quant --union` still falls back to CPU (only `bus` was changed).
 
-Parity on batch 1 (2 runs, 152.5 M mate reads; `04_gpu_cpu_parity.sh`): 1,689,710 reads pseudoaligned by
+Parity on batch 1 (2 runs, 152.5 M mate reads; `04_gpu_cpu_parity.sh`, which writes `parity_b1/parity.json` and
+`warm_benchmark.json`): 1,689,710 reads pseudoaligned by
 both; 1,689,709 identical ECs; 18,842 / 18,844 run x VCRS entries identical. The one differing read (39 bp)
 shares a 31-mer with all three VCRSs in its GPU union; CPU kallisto reports one, because its k-mer walk
 skips k-mers along a unitig. With a warm page cache, the GPU pipeline processes the 152.5 M reads in 3.5 s
 (~43 M reads/s, ~6 host cores) vs ~15 s for CPU kallisto at 32 threads, plus ~9 s of index setup for either.
 In the screen, genotyping is bound by reading uncompressed FASTQ from disk (~1 GB/s).
 
+## Setup
+
+Software used for the manuscript run (`results/system_info.txt`): varseek 0.2.1, kb_python 0.31.0, sra-tools
+3.4.1, aria2 1.37.0, bowtie2, Python with pandas, pyarrow, scipy and matplotlib (Liberation Sans font for the
+figure), and an NVIDIA RTX 5090 (32 GB) with 32 CPU cores and 182 GB RAM. The screen needs about 2 TB of free disk
+for two batches of uncompressed FASTQ.
+
+```bash
+# varseek and the download tools
+pip install varseek==0.2.1 kb_python==0.31.0
+conda install -c bioconda -c conda-forge sra-tools=3.4.1 aria2=1.37.0 bowtie2
+
+# gpukallisto (CUDA toolkit, nvcomp, CMake >= 3.23; see GPU.md in the patched tree)
+git clone -b gpu https://github.com/pachterlab/kallisto.git && cd kallisto
+git checkout 2a74435 && git apply /path/to/scripts/finaledb/gpukallisto.patch
+mkdir build && cd build && cmake .. && make      # -> build/src/gpukallisto and build/src/kallisto (CPU)
+
+# inputs under ROOT
+gget ref -w dna,gtf -r 114 -d --out_dir ROOT/reference/ensembl_grch38_release114 human && gunzip ROOT/reference/ensembl_grch38_release114/*.gz
+#   COSMIC CMC v104 (licensed): CancerMutationCensus_AllData_v104_GRCh37.tsv from cancer.sanger.ac.uk -> ROOT/cosmic/
+#   (the file also has the GRCh38 positions that 00_cmc_to_hgvs.py uses)
+#   hs37d5 refseq objects for the reference-compressed Snyder .sra files: `prefetch SRR2130005`, then copy every
+#   file in its directory except the .sra into ROOT/sra_refseq/
+```
+
 ## Run
 
 ```bash
-python 00_cmc_to_hgvs.py CancerMutationCensus_AllData_v104_GRCh37.tsv ROOT/cosmic/CMC_v104_GRCh38_seq_id_variant.tsv
-python 01_cohort.py ROOT
-python 02_build_reference.py ROOT 32
-python 03_cmc_annotation.py CMC_TSV ROOT/cosmic/CMC_v104_GRCh38_seq_id_variant.tsv ROOT/cmc_v104_annotation.parquet
-ROOT/launch_screen.sh 0         # env for run_finaledb_screen.sh: REF_INDEX REF_T2G K=31 KALLISTO=.../gpukallisto ...
-python 05_analyze.py ROOT
-python 06_figure.py ROOT OUT_PREFIX
+python 00_cmc_to_hgvs.py ROOT/cosmic/CancerMutationCensus_AllData_v104_GRCh37.tsv ROOT/cosmic/CMC_v104_GRCh38_seq_id_variant.tsv
+python 01_cohort.py ROOT                     # cohort.tsv (60 runs, 16 batches); queries FinaleDB, NCBI SDL and ENA
+python 02_build_reference.py ROOT 32         # vk_ref_cmc104_k31_w27/ (needs bowtie2)
+python adapter_vcrs.py ROOT                  # adapter_vcrs.txt (32 VCRSs)
+python 03_cmc_annotation.py ROOT/cosmic/CancerMutationCensus_AllData_v104_GRCh37.tsv ROOT/cosmic/CMC_v104_GRCh38_seq_id_variant.tsv ROOT/cmc_v104_annotation.parquet
+GPUKALLISTO=/path/to/kallisto/build/src/gpukallisto bash launch_screen.sh ROOT     # results/ (resumable: launch_screen.sh ROOT START_BATCH)
+# optional GPU/CPU parity and warm-cache benchmark on batch 1; needs batch 1's FASTQs (see the header of 04_gpu_cpu_parity.sh)
+REF_INDEX=ROOT/vk_ref_cmc104_k31_w27/vcrs_index.idx REF_T2G=ROOT/vk_ref_cmc104_k31_w27/vcrs_t2g.txt K=31 \
+  KALLISTO=/path/to/kallisto/build/src/gpukallisto bash 04_gpu_cpu_parity.sh ROOT 1
+python 05_analyze.py ROOT                    # analysis/{samples.tsv,calibration.tsv,association.parquet,hotspot_calls.tsv,summary.json}
+python 06_figure.py ROOT OUT_PREFIX          # OUT_PREFIX.pdf/.png = manuscript Figures/finaledb_cosmic_screen.pdf
 ```
+
+05 and 06 need only `cohort.tsv`, `cmc_v104_annotation.parquet`, `adapter_vcrs.txt`, `vk_ref_*/vcrs_t2g.txt`,
+`results/b*.counts.parquet`, `results/b*.run_info.txt` and `results/timing.tsv`, and they finish in under a
+minute. Run on the outputs of the manuscript screen, they reproduce `summary.json` and the figure exactly.
+
+### Where the manuscript numbers come from
+
+| Manuscript value | Source |
+|---|---|
+| 2,579 FinaleDB runs, 60 public | `01_cohort.py` output, `finaledb_runs_access.tsv` |
+| 12.4 B read pairs, 1.54 Tb, groups, depths | `analysis/summary.json` (`read_pairs`, `bases`), `analysis/samples.tsv` |
+| 5.63 M VCRSs, 0.83 GB index, 24 min build | `vk_ref_cmc104_k31_w27/vcrs_t2g.txt`, `vcrs_index.idx` size, `build_time.json` |
+| 22.3 B mate reads in 1.1 h (16 batches) | `summary.json`: `reads_processed_by_kallisto`, `seconds.vk_count` |
+| deepest run: 3.1 B reads, 12 min, 4.1 GB | `summary.json`: `deepest_run` (from `results/b0.run_info.txt`) |
+| 5.0 h end to end | `summary.json`: `end_to_end_seconds` |
+| 1,427 hotspots, 236 genes, 708 tests, FWER 0.015, KRAS 3/8 vs 0.02, P = 5.5e-4 | `summary.json`: `hotspot_scan`; calls in `analysis/hotspot_calls.tsv` |
+| calibration r = 0.998, slope 1.00, median relative error 4.8% | `summary.json`: `calibration` |
 
 `run_finaledb_screen.sh` follows the varseek-examples `sra_screens/common/run_screen.sh`: runs are multiplexed through `vk count -x SMARTSEQ2`
 and per-run, per-mate counts are read from the raw BUS file. Downloads use aria2c against the NCBI public S3

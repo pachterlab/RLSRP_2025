@@ -249,6 +249,23 @@ proc = {}
 for f in glob.glob(f"{ROOT}/results/b*.run_info.txt"):
     b = int(re.search(r"/b(\d+)\.run_info", f).group(1)); txt = open(f).read()
     m = re.search(r'"n_processed":\s*(\d+)', txt); proc[b] = int(m.group(1)) if m else np.nan
+# end-to-end elapsed time: first batch download to final BUS extraction (stage durations overlap, so
+# they are not summed). Rows without epoch timestamps (batch 1 of the manuscript run was resumed and logged
+# relative times starting at 0) are skipped.
+st = timing[(timing.batch.astype(str) != "all") & (timing.start > 1e9)] if len(timing) else timing
+end_to_end = int(st.end.max() - st.start.min()) if len(st) else None
+# largest single-run batch (the deepest run): wall time and peak memory of its vk count call
+deepest = None
+nrun = cohort.groupby("batch").size()
+single = [b for b in proc if nrun.get(b, 0) == 1 and not np.isnan(proc[b])]
+if single:
+    b = max(single, key=lambda b: proc[b]); txt = open(f"{ROOT}/results/b{b}.run_info.txt").read()
+    w = re.search(r"Elapsed \(wall clock\) time \(h:mm:ss or m:ss\): (\S+)", txt)
+    rss = re.search(r"Maximum resident set size \(kbytes\): (\d+)", txt)
+    deepest = {"batch": int(b), "run_accession": cohort.loc[cohort.batch == b, "run_accession"].iloc[0],
+               "reads_processed": int(proc[b]),
+               "wall_s": sum(float(x) * 60 ** i for i, x in enumerate(reversed(w.group(1).split(":")))) if w else None,
+               "maxrss_gb": int(rss.group(1)) / 1e6 if rss else None}
 summary = {
     "runs_screened": len(runs), "read_pairs": int(cohort.loc[cohort.screened, "read_pairs"].sum()),
     "bases": int(cohort.loc[cohort.screened, "base_count"].sum()),
@@ -256,6 +273,7 @@ summary = {
     "vcrs_in_reference": int(len(t2g)), "adapter_vcrs_excluded": len(adapter),
     "calibration": calib_stats,
     "seconds": timing.groupby("stage").seconds.sum().to_dict() if len(timing) else {},
+    "end_to_end_seconds": end_to_end, "deepest_run": deepest,
     "tissues_tested": tissues, "hotspot_scan": assoc_stats,
 }
 cohort.to_csv(f"{OUT}/samples.tsv", sep="\t", index=False)

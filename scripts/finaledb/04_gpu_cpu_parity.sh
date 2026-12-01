@@ -1,8 +1,13 @@
 #!/usr/bin/env bash
 # GPU vs CPU kallisto on the same batch: identical vk count call (SMARTSEQ2 multiplexing, 32 threads),
 # once with --kallisto <gpukallisto> and once with kb's bundled CPU kallisto 0.52.0. Records wall time
-# and peak memory and compares the per-run, per-VCRS counts extracted from each raw BUS file.
-# usage: 04_gpu_cpu_parity.sh ROOT BATCH       env: REF_INDEX REF_T2G K KALLISTO
+# and peak memory and compares the per-run, per-VCRS counts extracted from each raw BUS file (parity.json).
+# Then runs `kallisto bus` directly (no kb/vk wrapper) with a warm page cache, once with gpukallisto and
+# once with the CPU kallisto from the same build, and compares the transcript set of every read
+# (ROOT/warm_benchmark.json, via warm_benchmark.py). Manuscript run: batch 1.
+# The batch's FASTQs must be present: run_finaledb_screen.sh deletes them after genotyping, so run this
+# after `prep` of the batch and before its `count` (or prepare the batch again).
+# usage: 04_gpu_cpu_parity.sh ROOT BATCH       env: REF_INDEX REF_T2G K KALLISTO [KALLISTO_CPU]
 set -euo pipefail
 HERE=$(cd "$(dirname "$0")" && pwd)
 ROOT=$1; b=$2; B=$ROOT/work/b$b; P=$ROOT/parity_b$b; mkdir -p $P
@@ -40,3 +45,15 @@ for mode in ("gpu", "cpu"):
 json.dump(res, open(f"{P}/parity.json", "w"), indent=1)
 print(json.dumps(res, indent=1))
 EOF
+
+# ---- direct kallisto bus, warm page cache: GPU pipeline timing and per-read transcript-set parity ----
+KALLISTO_CPU=${KALLISTO_CPU:-$(dirname $KALLISTO)/kallisto}   # CPU kallisto from the same build
+FQ=$(cat $P/fastq_list.txt)
+cat $FQ > /dev/null; cat $FQ > /dev/null
+for mode in gpu cpu; do
+  T=$P/warm_$mode; rm -rf $T; mkdir -p $T
+  BIN=$KALLISTO; [ $mode = cpu ] && BIN=$KALLISTO_CPU
+  /usr/bin/time -f "WALL %e RSS %M CPU %P" $BIN bus -i $REF_INDEX -o $T -x BULK -t 32 --num --union $FQ > $P/warm_$mode.log 2>&1
+  grep -E "WALL|Pipeline wall|Total Setup" $P/warm_$mode.log
+done
+python $HERE/warm_benchmark.py $P $ROOT/warm_benchmark.json
