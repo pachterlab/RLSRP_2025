@@ -42,6 +42,8 @@ pip install .
 `RLSRP_2025/`: Core functions used within notebooks
 `scripts/`: Long scripts for generating variant indices or running variant calling with varseek and other tools
 
+The FinaleDB cfDNA screen, analysis, and figure code are in [`scripts/finaledb/`](scripts/finaledb/README.md).
+
 ## Reproducing Figures
 
 TODO
